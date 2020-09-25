@@ -1,8 +1,5 @@
-# Project Requirement and Specification
-
-**Almanac**
-
-Requirements and Specification Document
+# Almanac
+Project Requirement and Specification Document
 
 2020/09/25 version 1.0
 
