@@ -1,6 +1,6 @@
 # Welcome to the swpp2020-team2 wiki!
 
-**Our project is Almanac, university events promotion and management website**
+**Our project is Almanac, university events promotion and scheduling website**
 
 ### Team member:
 Kim Jaewoo
