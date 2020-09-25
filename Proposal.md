@@ -1,8 +1,9 @@
 # Almanac
 
 ## Target customer
-	University students who are interested in student-hosting events
-	Event organizers who want to post their events
+University students who are interested in student-hosting events
+
+Event organizers who want to post their events
 
 ## Description
 ### What is Almanac?
