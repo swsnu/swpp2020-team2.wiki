@@ -12,6 +12,8 @@ A one paragraph summary (about 200 words) of what the software will do. (Must in
 ## Document Revision History
 A brief description of the customer for this software, both in general (the population who might eventually use such a system) and specifically for this document (the customer(s) who informed this document). (Must include in the first version)
 
+> Rev. 1.0 YYYY-MM-DD - initial version
+
 ## Customer
 A brief description of the customer for this software, both in general (the population who might eventually use such a system) and specifically for this document (the customer(s) who informed this document). (Must include in the first version)
 
