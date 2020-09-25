@@ -4,7 +4,7 @@ Project Requirement and Specification Document
 2020/09/25 version 1.0
 
 ## Project Abstract
-Our service, "Almanac," integrates all types of student-hosting events, posted by groups of students. They are displayed on the public calendar. A student, the user, gets information and recommendations about the events. One can bring an event to one’s private calendar, or subscribe to groups such as university clubs and bring events at once.
+A one paragraph summary (about 200 words) of what the software will do. (Must include in the first version.)
 
 ## Document Revision History
 A brief description of the customer for this software, both in general (the population who might eventually use such a system) and specifically for this document (the customer(s) who informed this document). (Must include in the first version)
