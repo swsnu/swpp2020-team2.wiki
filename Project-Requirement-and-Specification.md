@@ -25,9 +25,10 @@ Initially, Almanac will only target Seoul National University students. This ser
 
 ## User Stories
 ### Actors
-* SNU students
-* SNU hosts
-* SNU observers
+* SNU students: SNU hosts + SNU observers
+* SNU hosts: host and register events
+* SNU observers: see and bring events
+* Administrators: take care of reports
 
 ### Story #1: Sign up
 * 🏁 Feature: Sign up (make a new account)
@@ -421,10 +422,10 @@ Initially, Almanac will only target Seoul National University students. This ser
   8. The user selects “AI recommendation” from a dropdown menu for sorting options.
   9. The events should be sorted by AI recommendation.
 * Acceptance Test:
-  1. Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
-  2. Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
-  3. Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
-  4. Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
+  1. **Given** three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020 **When** the user selects “recent first” for sorting options **Then** the events should be displayed in order as follows B, A, C.
+  2. **Given** three events A, B, C, whose like counts are respectively 100, 5, 20 **When** the user selects “most liked first” for sorting options **Then** the events should be displayed in order as follows A, C, B.
+  3. **Given** three events A, B, C, which were brought by respectively 10, 20, 30 users **When** the user selects “most brought first” for sorting options **Then** the events should be displayed in order as follows C, B, A.
+  4. **Given** the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터” **When** the user selects “AI recommendation” for sorting options **Then** the former event should have higher possibility to come first.
 ### Story #9-5: Date in Private Calendar
 * Feature: Shows all events in a specific date in Private Calendar
 * Actors: SNU students
