@@ -65,7 +65,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. There is no user matching the provided ID and password.
   2. The user does not fill ID or password.
 * Acceptance Test:
-  1. **Given** the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										**When** the user clicks sign in button			         			**Then** the user should be logged in with the corresponding account and redirected to the public calendar page.
+  1. **Given** the user has created an account of which ID is `exampleid`, password is `examplepw` and filled out the form (`exampleid` and `examplepw` respectively) **When** the user clicks sign in button **Then** the user should be logged in with the corresponding account and redirected to the public calendar page.
 ### Story #3: Change password when forgotten
 * Feature: Change password when the user forgets his/her own password
 * Actors: SNU students
@@ -79,8 +79,8 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. There is no user matching the provided ID and email.
   2. The user does not fill ID or email.
 * Acceptance Test:
-  1. Given the user has not logged in yet						When the user clicks “Forgot Password?” link in the main page 		Then the user should be redirected to reset password page.
-  2. Given the user has created an account of which ID is “exampleid” and email is “example@snu.ac.kr” and filled out the form (“exampleid” and “example@snu.ac.kr” respectively) in the reset password page		When the user clicks the submit button 						Then the mail that contains temporary new password should be sent to “example@snu.ac.kr”
+  1. **Given** the user has not logged in yet **When** the user clicks “Forgot Password?” link in the main page **Then** the user should be redirected to reset password page.
+  2. **Given** the user has created an account of which ID is `exampleid` and email is `example@snu.ac.kr` and filled out the form (`exampleid` and `example@snu.ac.kr` respectively) in the reset password page **When** the user clicks the submit button **Then** the mail that contains temporary new password should be sent to `example@snu.ac.kr`
 ### Story #4: Sign in as guest
 * Feature: Sign in as guest
 * Actors: Anyone interested in university events
@@ -93,8 +93,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user does not choose a university.
 * Acceptance Test:
-  1. **Given** the user has not been signed in yet					**When** the user clicks sign in as a guest button			         	         **Then** the user should be redirected to the sign in as a guest page.
-  2. **Given** the user choose SNU from dropdown menu 				**When** the user clicks sign in button 						**Then** the user should be logged in as a guest and redirected to the public calendar page
+  1. **Given** the user has not been signed in yet **When** the user clicks sign in as a guest button **Then** the user should be redirected to the sign in as a guest page.
+  2. **Given** the user choose SNU from dropdown menu **When** the user clicks sign in button **Then** the user should be logged in as a guest and redirected to the public calendar page
 ### Story #5: Log out
 * Feature: Log out
 * Actors: SNU students
@@ -135,9 +135,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user leaves blank in name.
 * Acceptance Test:
-  1. Given the user has signed in 							When the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button 								Then the user’s name should become “Park Jisung” 	
-  2. Given the user has signed in 							When the user modify profile image from an apple image to an orange image and clicks the “Complete” button 							Then the user’s profile image should become an orange image.	
-  3. Given the user has signed in 							When the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button 			Then the user’s department should become Mathematical Sciences.
+  1. **Given** the user has signed in 							**When** the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button 								**Then** the user’s name should become “Park Jisung” 	
+  2. **Given** the user has signed in 							**When** the user modify profile image from an apple image to an orange image and clicks the “Complete” button 							**Then** the user’s profile image should become an orange image.	
+  3. **Given** the user has signed in 							**When** the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button 			**Then** the user’s department should become Mathematical Sciences.
 ### Story #6-3: Change password
 * Feature: Change password
 * Actors: SNU students
