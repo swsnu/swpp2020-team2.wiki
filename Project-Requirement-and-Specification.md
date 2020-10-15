@@ -660,7 +660,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 ### Relation of Pages
 | Page | Buttons |
 | --- | --- |
-| 1.1 | |
+| 1.1 | 21 (1.2), 22 (1.3), 23 (2.1), 24 (1.4) |
 | 1.2 | |
 | 1.3 | |
 | 1.4 | |
