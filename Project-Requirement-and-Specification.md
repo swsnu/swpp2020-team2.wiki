@@ -619,11 +619,11 @@ Given the user who has signed in 						When the user fills out the form of repor
 
 ## User Interface Requirements
 * 1.1 Home Page
-
+![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.1%20home.jpg)
 * 1.2 Reset Password Page
-
+![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.4%20reset%20password%20-%20valid.jpg)
 * 1.3 Sign in as Guest Page
-
+![Sign in as Guest Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.6%20sign%20in%20as%20a%20guest.jpg)
 * 2.1 Sign up Page
 
 * 3.1 My Page
