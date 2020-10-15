@@ -24,6 +24,11 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **Google calendar** is a calendar service with many users due to the popularity of Google and Android. It provides many functions such as sharing events through calendars. The sharing function is mainly for individual-individual interactions, so it does not fit to advertising university events to all students.
 
 ## User Stories
+### Actors
+* SNU students
+* SNU hosts
+* SNU observers
+
 ### Story #1: Sign up
 * Feature: Sign up (make a new account)
 * Actors: SNU students
@@ -45,8 +50,8 @@ Initially, Almanac will only target Seoul National University students. This ser
   5. The user does not fill all forms in the sign up page.
   6. Values in Password and Password confirmation are different.
 * Acceptance Test:
-  1. Given the user has chosen “Seoul National University” and written “example@snu.ac.kr” in an email address form 				When the user clicks sign up button			         			Then the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to “example@snu.ac.kr”.
-  1. Given the user has given ID not already taken, same password to password and password confirmation, name, department to create an account		 When the user clicks a submit button 						Then the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
+  1. **Given** the user has chosen “Seoul National University” and written “example@snu.ac.kr” in an email address form 				**When** the user clicks sign up button			         			**Then** the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to “example@snu.ac.kr”.
+  2. **Given** the user has given ID not already taken, same password to password and password confirmation, name, department to create an account		 **When** the user clicks a submit button 						**Then** the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
 ### Story #2: Sign in
 * Feature: Sign in
 * Actors: SNU students
@@ -60,7 +65,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. There is no user matching the provided ID and password.
   2. The user does not fill ID or password.
 * Acceptance Test:
-  1. Given the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										When the user clicks sign in button			         			Then the user should be logged in with the corresponding account and redirected to the public calendar page.
+  1. **Given** the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										**When** the user clicks sign in button			         			**Then** the user should be logged in with the corresponding account and redirected to the public calendar page.
 ### Story #3: Change password when forgotten
 * Feature: Change password when the user forgets his/her own password
 * Actors: SNU students
