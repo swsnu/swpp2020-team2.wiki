@@ -235,35 +235,35 @@ The public calendar shows the events of the corresponding year and month.
 * Precondition: User has signed in and is in the Public Calendar page.
 * Trigger: User clicks List button in the public calendar page.
 * Scenario:
-When no option is selected, all the events (of the month if in the calendar view) are displayed in the public calendar.
-The user selects “recent first” from a dropdown menu for sorting options.
-The events should be sorted by the date.
-The user selects “most liked first” from a dropdown menu for sorting options.
-The events should be sorted by the like count.
-The user selects “most brought first” from a dropdown menu for sorting options.
-The events should be sorted by the bring count.
-The user selects “AI recommendation” from a dropdown menu for sorting options.
-The events should be sorted by AI recommendation.
+  1. When no option is selected, all the events (of the month if in the calendar view) are displayed in the public calendar.
+  2. The user selects “recent first” from a dropdown menu for sorting options.
+  3. The events should be sorted by the date.
+  4. The user selects “most liked first” from a dropdown menu for sorting options.
+  5. The events should be sorted by the like count.
+  6. The user selects “most brought first” from a dropdown menu for sorting options.
+  7. The events should be sorted by the bring count.
+  8. The user selects “AI recommendation” from a dropdown menu for sorting options.
+  9. The events should be sorted by AI recommendation.
 * Acceptance Test:
-Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
-Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
-Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
-Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
+  1. Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
+  2. Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
+  3. Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
+  4. Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
 ### Story #7-5: Date in Public Calendar
 * Feature: Shows all events in a specific date in Public Calendar
 * Actors: SNU students
 * Precondition: User has signed in and is in the Calendar view of the Public Calendar tab.
 * Trigger: User clicks a date in the calendar view of the public calendar page.
 * Scenario:
-The modal window shows the list of events of the chosen date maintaining filtering and sorting options. Each event has buttons for like/unlike, bring/unbring and report. Like and bring buttons have numbers to show how many liked/brought the events.
-The user, who has not liked the event, clicks “like” button of the event.
-The user’s like is saved and the like count of the event increases by one.
-The user, who has liked the event, clicks “unlike” button of the event.
-The user’s unlike is saved and the like count of the event decreases by one.
-The user, who has not brought the event, clicks “bring” button of the event.
-The bring count of the event increases by one and the event is brought to the user’s private calendar.
-The user, who has brought the event, clicks “unbring” button of the event.
-The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
+  1. The modal window shows the list of events of the chosen date maintaining filtering and sorting options. Each event has buttons for like/unlike, bring/unbring and report. Like and bring buttons have numbers to show how many liked/brought the events.
+  2. The user, who has not liked the event, clicks “like” button of the event.
+  3. The user’s like is saved and the like count of the event increases by one.
+  4. The user, who has liked the event, clicks “unlike” button of the event.
+  5. The user’s unlike is saved and the like count of the event decreases by one.
+  6. The user, who has not brought the event, clicks “bring” button of the event.
+  7. The bring count of the event increases by one and the event is brought to the user’s private calendar.
+  8. The user, who has brought the event, clicks “unbring” button of the event.
+  9. The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
 * Acceptance Test: 
   1. Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
   2. Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
@@ -652,13 +652,14 @@ Given the user “Park Jisung” who is an administrator of the group “Zero”
 * **6.1** Private Calendar Calendar View
 ![Private Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
 * **7.1** Group Search Page View Groups
-
+![Group Search Page View Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.1%20group%20home.jpg)
 * **7.2** Group Search Page Search Groups
-
+![Group Search Page Search Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.2%20gruop%20search.jpg)
 * **8.1** Group Details Page
-
+![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.3%20group%20detail1.jpg)
+![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.4%20group%20detail2.jpg)
 * **9.1** Create Group Page
-
+![Create Group Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
 * **9.2** Group Setting Page Modify Profile
 
 * **9.3** Group Setting Page Manage Members
