@@ -613,9 +613,9 @@ Given the user “Park Jisung” who is an administrator of the group “Zero”
   3. The user fills out the form and clicks “report” button.
   4. The report is sent to an administrator of Almanac.
 * Exception:
-The user leaves blank in the reason for reporting.
-Acceptance Test: 
-Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
+  1. The user leaves blank in the reason for reporting.
+* Acceptance Test: 
+  1. Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
 
 ## User Interface Requirements
 ### Buttons
@@ -632,12 +632,12 @@ Given the user who has signed in 						When the user fills out the form of repor
 ![Sign up Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/2.%20sign%20up.jpg)
 * **3.1** My Page
 ![My Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.1%20my%20page.jpg)
-* **3.2** My page Profile
-
+* **3.2** My Page Profile
+![My Page Profile](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.2%20setting%20-%20profile.jpg)
 * **3.3** My Page Change password
-
+![My Page Change password](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.3%20setting%20-%20change%20password.jpg)
 * **3.4** My Page Preference
-
+![My Page Preference](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.4%20setting%20-%20preference.jpg)
 * **4.1** Public Calendar Calendar View
 
 * **4.2** Public Calendar Day
