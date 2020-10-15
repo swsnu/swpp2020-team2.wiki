@@ -602,7 +602,7 @@ Given the user who is a king of the group “Zero” of which members includes a
   3. The user changes the privacy setting.
   4. The change is saved.
 * Acceptance Test: 
-Given the user “Park Jisung” who is an administrator of the group “Zero”, and the user “Son Heungmin” who is not a member of the group “Zero”		 When “Park Jisung” changes the privacy setting to “Only members”		Then “Park Jisung” should be able to see the members of the group and “Son Heungmin” should not be able to see the members of the group.
+  1. **Given** the user “Park Jisung” who is an administrator of the group “Zero”, and the user “Son Heungmin” who is not a member of the group “Zero”		 **When** “Park Jisung” changes the privacy setting to “Only members”		**Then** “Park Jisung” should be able to see the members of the group and “Son Heungmin” should not be able to see the members of the group.
 ### Story #13: Report Page
 * Feature: Report an event or a group
 * Actors: SNU students
@@ -616,7 +616,7 @@ Given the user “Park Jisung” who is an administrator of the group “Zero”
 * Exception:
   1. The user leaves blank in the reason for reporting.
 * Acceptance Test: 
-  1. Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
+  1. **Given** the user who has signed in 						**When** the user fills out the form of report and clicks “report” button		**Then** the report should be sent to an administrator of Almanac.
 
 ## User Interface Requirements
 ### Relation of Pages
