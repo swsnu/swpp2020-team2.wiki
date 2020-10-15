@@ -4,7 +4,7 @@ Project Requirement and Specification Document
 2020/10/15 version 1.0
 
 ## Project Abstract
-Almanac integrates all types of student-hosting events, posted to the page by groups. Almanac consists of three tabs, the highest logical divisions: **public calendar**, **private calendar** and **group**. Any university member can make an Almanac account using email, and access to the according university’s public calendar. The registered events are classified in 8 categories, such as performance, market, competition or seminar. Public calendar has two view styles, calendar view and list view. In calendar view, each event is expressed as a colored icon of categories on its date. In list view, the events are displayed as a list. The events can be filtered or sorted by the options chosen by the user. They can access the detail pages of events, containing title, group, place and contents, by clicking the date and the event sequentially. Also, on the right side, events of the week are displayed in order of popularity. One can like an event or bring an event to one’s private calendar. Users as hosts can organize groups, such as clubs and student councils, in order to post events. Users as observers can like groups and notice hosting events in group pages. Almanac has a recommendation system for suggesting groups or events to users.
+Almanac integrates all types of student-hosting events, posted to the page by groups. Almanac consists of three main highest logical divisions: **public calendar**, **private calendar** and **group**. Any university member can make an Almanac account using email, and access to the according university’s public calendar. The registered events are classified in 8 categories, such as performance, market, competition or seminar. Public calendar has two view styles, calendar view and list view. In calendar view, each event is expressed as a colored icon of categories on its date. In list view, the events are displayed as a list. The events can be filtered or sorted by the options chosen by the user. They can access the detail pages of events, containing title, group, place and contents, by clicking the date and the event sequentially. Also, on the right side, events of the week are displayed in order of popularity. One can like an event or bring an event to one’s private calendar. Users as hosts can organize groups, such as clubs and student councils, in order to post events. Users as observers can like groups and notice hosting events in group pages. Almanac has a recommendation system for suggesting groups or events to users.
 
 ## Document Revision History
 
@@ -374,10 +374,10 @@ Initially, Almanac will only target Seoul National University students. This ser
   11. The user changes month in the month box.
   12. The private calendar shows the events of the corresponding year and month.
 * Acceptance Test:
-  1. Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
-  2. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
-  3. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
-  4. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
+  1. **Given** the user is in Calendar view which shows September, 2020                                                            **When** the user clicks the next month button                                                                **Then** the user should see the events of October, 2020.
+  2. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the previous month button                                                                **Then** the user should see the events of August, 2020.
+  3. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the year box and changes year to 2018                                                               **Then** the user should see the events of September, 2018.
+  4. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the month box and changes month to January                                                               **Then** the user should see the events of January, 2020.
 ### Story #9-3: Filtering in Private Calendar
 * Feature: Filter in Private Calendar
 * Actors: SNU students
@@ -625,6 +625,30 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. **Given** the user who has signed in 						**When** the user fills out the form of report and clicks “report” button		**Then** the report should be sent to an administrator of Almanac.
 
 ## User Interface Requirements
+### Pages
+* **1.1** Home Page
+* **1.2** Reset Password Page
+* **1.3** Sign in as Guest Page
+* **2.1** Sign up Page
+* **3.1** My Page
+* **3.2** My Page Profile
+* **3.3** My Page Change password
+* **3.4** My Page Preference
+* **4.1** Public Calendar Calendar View
+* **4.2** Public Calendar Day
+* **4.3** Public Calendar List View
+* **5.1** Details Page
+* **5.2** Details Page Modify
+* **6.1** Private Calendar Calendar View
+* **7.1** Group Search Page View Groups
+* **7.2** Group Search Page Search Groups
+* **8.1** Group Details Page
+* **9.1** Create Group Page
+* **9.2** Group Setting Page Modify Profile
+* **9.3** Group Setting Page Manage Members
+* **9.4** Group Setting Page Privacy
+* **10.1** Report Page
+
 ### Relation of Pages
 
 
