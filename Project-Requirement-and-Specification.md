@@ -271,6 +271,352 @@ Given an event whose like count is 3, and the user who has not liked the event y
 Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
 Given an event whose bring count is 6, and the user who has not brought the event 						               				When the user clicks “bring” button of the event 				Then the user’s bring should be saved and the bring count of the event should be 7.
 Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
+Story #8: Details Page
+Story #8-1: See event details
+Feature: See details of events
+Actors: SNU observers
+Precondition: User has signed in
+Trigger: User clicks the event in the list view or date modal window or events of the week of the public calendar page.
+Scenario:
+The user clicks the event.
+The user is redirected to an event detail page.
+The event detail page shows title, category, group, place, date, time, content, image, tag, and the last editor of the event and like/unlike, bring/unbring, report buttons.
+Acceptance Test: 
+Given the user who has signed in	 and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”			                         When the user clicks the event A					                         Then the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+Story #8-2: Post new event
+Feature: Posts new event in Public Calendar
+Actors: SNU event hosts
+Precondition: User has signed in and is a member of at least one group
+Trigger: User clicks Post Button in the calendar/list view or date modal window of the public calendar page.
+Scenario:
+The user clicks Post Button.
+The user is redirected to an upload event page.
+The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
+The user fills the form. The category and group form is a dropdown menu so that the user can only choose valid options.
+The user clicks the Save button.
+The new event is saved.
+The user is redirected to the saved event’s detail page.
+The new event is displayed in the public calendar.
+Exception:
+The user does not fill out one of the following: title, category, group, and date. 
+Acceptance Test: 
+Given the user “Son Heungmin” who is a member of group “Zero”               When the user fills out the form(title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020) and clicks Post button 	           Then the user should be redirected to the new event’s detail page and the event should be displayed in the public calendar and the detail of event should be as follows - title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020, last editor : “Son Heungmin”.
+Story #8-3: Edit event
+Feature: Edit a detail of an event
+Actors: SNU event hosts
+Precondition: User has signed in and is a member of at least one group that has posted an event.
+Trigger: User is in the event detail page of an event posted by the user’s group and clicks the “edit” button.
+Scenario:
+The user clicks the Edit button.
+The user is redirected to the upload event page.
+The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
+The user modifies some detail of the event except the group.
+The user clicks the Save button.
+The modification is saved.
+Exception:
+The user does not fill out one of the following: title, category, and date. 
+Acceptance Test:
+Given the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00~17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	When the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00~19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											Then the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+Story #8-4: Like/Unlike event
+Feature: Like/Unlike an event
+Actors: SNU observers
+Precondition: User has signed in
+Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks like/unlike button.
+Exception:
+The user has signed in as a guest.
+Scenario:
+The user, who has not liked the event, clicks “like” button of the event.
+The user’s like is saved and the like count of the event increases by one.
+The user, who has liked the event, clicks “unlike” button of the event.
+The user’s unlike is saved and the like count of the event decreases by one.
+Exception:
+The user has signed in as a guest.
+Acceptance Test:
+Given an event whose like count is three, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be four.
+Given an event whose like count is four, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be three.
+Story #9: Private Calendar Page
+Story #9-1: Change view in Private Calendar 
+Feature: Change view in Private Calendar
+Actors: SNU students
+Precondition: User has signed in, not as a guest, and is in the private calendar page
+Trigger: User clicks private calendar tab
+Scenario:
+The private calendar page shows “options” on the left, calendar in the middle and “Upcoming events” on the right. The calendar only shows the events the user brought.
+The user clicks “Calendar” button in the View menu on the left.
+The private calendar page shows events in Calendar view.
+The user clicks “List” button in the View menu on the left.
+The private calendar page shows events in List view.
+Acceptance Test:
+Given the user is in Calendar view                                                               When the user clicks the List view                                                                Then the user should see the List view of the private calendar
+Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the private calendar
+Story #9-2: Change month in Private Calendar 
+Feature: Change month in Private Calendar
+Actors: SNU students
+Precondition: User has signed in, not as a guest, and is in the Calendar view of the private calendar page
+Trigger: User signs in or clicks private calendar tab
+Scenario:
+The user clicks the next month button.
+The private calendar shows the events of the next month.
+The user clicks the previous month button.
+The private calendar shows the events of the previous month.
+The user clicks the year number.
+The private calendar shows the year box.
+The user changes year in the year box.
+The private calendar shows the events of the corresponding year and month.
+The user clicks the month number.
+The private calendar shows the month box.
+The user changes month in the month box.
+The private calendar shows the events of the corresponding year and month.
+Acceptance Test:
+Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
+Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
+Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
+Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
+Story #9-3: Filtering in Private Calendar
+Feature: Filter in Private Calendar
+Actors: SNU students
+Precondition: User has signed in, not as a guest and is in the Privacy Calendar page.
+Trigger: User clicks private calendar tab.
+Scenario:
+The user writes single or multiple words for Including.
+The private calendar filters the events of which details include the words in Including form.
+The user selects several tags such as “춤” or “그림”. Tags include classification tags such as “공연”, “전시회” or “일일호프”.
+The private calendar filters the events of which tags include every selected tag.
+The user selects single or multiple group options for Group.
+The private calendar shows only the events matching with the conditions. If the user selects “like”, it should show only the events from the group he/she liked.
+The user selects the “like” option for Event.
+The private calendar shows only the events the user liked.
+The user clicks the “List” button in the View menu on the left.
+The private calendar page shows events in List view.
+The user selects date range for filtering options.
+The private calendar shows only the events in the corresponding date range.
+Acceptance Test:
+Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “apple” in Including form 					Then only the former event should be displayed.
+Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “Hi” and ”apple” in Including form 			Then only the former event should be displayed.
+Given three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    When the user writes “Hi” in Including form 		                       	Then only events A and C should be displayed.
+Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “와플”, “장터”                                                                                                         When the user selects “그림” in tags form 					Then only the former event should be displayed.
+Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “그림”, “장터”                                                                                                         When the user selects “그림” and “전시회" in tags form 		              	Then only the former event should be displayed.
+Given the user liked the group “Zero” but not “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “like” option in Group form 				Then only the former event should be displayed.
+Given the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “my” option in Group form 				Then only the former event should be displayed.
+Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
+Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
+Story #9-4: Sorting in Private Calendar 
+Feature: Sort in Private Calendar
+Actors: SNU students
+Precondition: User has signed in, not as a guest and is in the Private Calendar page.
+Trigger: User clicks the private calendar page.
+Scenario:
+When no option is selected, all the brought events (of the month if in the calendar view) are displayed in the private calendar.
+The user selects “recent first” from a dropdown menu for sorting options.
+The events should be sorted by the date.
+The user selects “most liked first” from a dropdown menu for sorting options.
+The events should be sorted by the like count.
+The user selects “most brought first” from a dropdown menu for sorting options.
+The events should be sorted by the bring count.
+The user selects “AI recommendation” from a dropdown menu for sorting options.
+The events should be sorted by AI recommendation.
+Acceptance Test:
+Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
+Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
+Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
+Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
+Story #9-5: Date in Private Calendar
+Feature: Shows all events in a specific date in Private Calendar
+Actors: SNU students
+Precondition: User is signed in, not as a guest, and is in the Calendar view of the Private Calendar tab.
+Trigger: User clicks a date in the calendar view of the private calendar page.
+Scenario:
+The modal window shows the list of events of the chosen date maintaining filtering and sorting options. Each event has buttons for like/unlike, unbring and report. Like and bring buttons have numbers to show how many liked/brought the events.
+The user, who has not liked the event, clicks “like” button of the event.
+The user’s like is saved and the like count of the event increases by one.
+The user, who has liked the event, clicks “unlike” button of the event.
+The user’s unlike is saved and the like count of the event decreases by one.
+The user, who has brought the event, clicks “unbring” button of the event.
+The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
+Acceptance Test: 
+Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
+Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
+Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
+Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved, which eliminates the event from the private calendar, and the bring count of the event should be 6.
+Story #9-6: Bring/Unbring event
+Feature: Bring/Unbring an event
+Actors: SNU observers
+Precondition: User has signed
+Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks bring/unbring button.
+Scenario:
+The user, who has not brought the event, clicks “bring” button of the event.
+The bring count of the event increases by one and the event is brought to the user’s private calendar.
+The user, who has brought the event, clicks “unbring” button of the event.
+The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
+Exception:
+The user has signed in as a guest.
+Acceptance Test:
+Given an event whose bring count is 6, and the user who has not brought the event 						               				When the user clicks “bring” button of the event 				Then the user’s bring should be saved and the bring count of the event should be 7.
+Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
+Story #10: Group Search Page
+Story #10-1: View Groups
+Feature: Shows groups
+Actors: SNU students
+Precondition: User has signed in.
+Trigger: User clicks the group tab.
+Scenario:
+The user clicks the group tab.
+The user is redirected to the group search page.
+The group search page shows search input bar, My Groups, Liked Groups, Other Recommended Groups, and Create group button.
+Acceptance Test: 
+Given the user is a member of group “UPnL”  and liked the group, and is a member of group “Zero” but did not like the group, and is not a member of “wafflestudio” but liked the group, and is not a member of “HIS” and not liked the group										When the user clicks the group tab	 					Then the user should be redirected to the group home page and the group home page should show “UPnL” and “Zero” in My Groups, “UPnL” and “wafflestudio” in Liked Groups and “HIS” in Other Recommended Groups.
+Story #10-2: Search Groups
+Feature: Search groups
+Actors: SNU students
+Precondition: User has signed in and in the group search page.
+Trigger: User writes single or multiple words in the search bar and types Enter or clicks the Search button.
+Scenario:
+The user writes single or multiple words in the search bar and types Enter or clicks the Search button.
+The user is redirected to the group search page.
+The group search page shows the groups of which title or description includes all of the words.
+Acceptance Test: 
+Given the group “Zero” of which description is “this is automated driving club”, and the group “wafflestudio” of which description is “this is wafflestudio zero”, and the group “HIS” of which description is “the dance club one”   When the user searches “zero” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
+Given the group “Zero” of which description is “Everyone come for waffles”, and the group “wafflestudio” of which description is “this is an app dev club”, and the group “HIS” of which description is “the dance club one”             When the user searches “waffle” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
+Story #11: Group Details Page
+Story #11-1: View group details
+Feature: Shows details of groups
+Actors: SNU students
+Precondition: User has signed in and is in the group tab
+Trigger: User clicks a group in the group home page or the group search page.
+Scenario:
+The user clicks a group in the group home page or the group search page.
+The user is redirected to the group detail page of the group.
+The group detail page shows group name, description, profile image, calendar, members, upcoming events, and Setting, Like/Unlike, Notification, Join, Report buttons.
+Exception:
+The group’s privacy setting does not accept the user to see group members.
+Acceptance Test:  
+Given the group “Zero” of which description is “This is zero”, profile image is “Zero.jpg”, members are “Son Heungmin”, “Park Jisung”, and events are “Car Seminar” and “Robot Seminar”							When the user clicks the group “Zero”	 					Then the details of the group should be displayed.
+Story #11-2: Join group
+Feature: Join a group
+Actors: SNU students
+Precondition: User has signed in and is not a member of the group
+Trigger: User is in the group detail page of a group and clicks the Join button.
+Scenario:
+The user clicks “join” button of the group.
+The join application is sent to the group.
+Acceptance Test:
+Given a group “Zero” and the user who is not a member of the group “Zero”                                            When the user clicks “join” button of the group detail page of “Zero”		Then the join application is sent to the group “Zero”.
+Story #11-3: Like/Unlike group
+Feature: Like/Unlike a group
+Actors: SNU students
+Precondition: User has signed in
+Trigger: User is in the group detail page of a group and clicks the Like/Unlike button.
+Scenario:
+The user, who has not liked the group, clicks “like” button of the group.
+The user’s like is saved and the like count of the group increases by one.
+The user, who has liked the group, clicks “unlike” button of the group.
+The user’s unlike is saved and the like count of the group decreases by one.
+Exception:
+The user has signed in as a guest.
+Acceptance Test:
+Given a group whose like count is three, and the user who has not liked the group yet                                            						When the user clicks “like” button of the group 					Then the user’s like should be saved and the like count of the group should be four.
+Given an group whose like count is four, and the user who has liked the group When the user clicks “unlike” button of the group 				Then the user’s unlike should be saved and the like count of the group should be three.
+Story #11-4: Group Notification
+Feature: Get or Do not get notifications from the group
+Actors: SNU students
+Precondition: User has signed in
+Trigger: User is in the group detail page of a group and clicks the Notify/Unnotify button.
+Scenario:
+The user, who has not gotten notifications from the group, clicks the Notify button of the group.
+The user gets notifications from the group and the notification count of the group increases by one.
+The user, who has not gotten notifications from the group, clicks the Unnotify button of the group.
+The user stops getting notifications from the group and the notification count of the group decreases by one.
+Exception:
+The user has signed in as a guest.
+Acceptance Test:
+Given the user who does not get notification from the group “Zero” of which notification count is 3  			                                                   When the user clicks the notify button of the group and the group post an event											Then the notification count of the group should be 4 and the user gets notified about the event.
+Given the user who gets notification from the group “Zero” of which notification count is 4                                                                                      When the user clicks the unnotify button of the group and the group post an event											Then the notification count of the group should be 3 and the user does not get notified about the event.
+Story #12: Group Setting Page
+Story #12-1: Create group
+Feature: Creates new group
+Actors: SNU students
+Precondition: User has signed in and is in the group search page
+Trigger: User clicks the Create group button.
+Scenario:
+The user clicks the Create group button.
+The user is redirected to the make group page.
+The make group page shows a form for group name, description and profile image.
+The user fills out the form and clicks the Create group button.
+The group of which king is the user is created and the user is redirected to the group detail page of the group.
+Exception:
+The user has signed in as a guest.
+The user does not fill out the group name.
+The group name already exists.
+Acceptance Test:
+Given the user has signed in not as a guest                                                             When the user fills out the group name, description, and profile image as “Example”, “This is example”, “example.jpg”					Then the new group should be created and the user should be redirected to the group detail page which shows as follows - group name : “Example”, description : “This is example”, profile image : “example.jpg”.
+Story #12-2: Modify Profile
+Feature: Modify Profile of the group
+Actors: SNU students
+Precondition: User has signed in and is a member of the group
+Trigger: User clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
+Scenario:
+The user clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
+The Profile tab of the group setting page shows current group name, description and profile image.
+The user modifies some details of the group and clicks the Complete button.
+The modification is saved.
+Exception:
+The user leaves blank in the group name. 
+Acceptance Test: 
+Given the user who is a member of the group “Zero” of which description is “This is zero”, and profile image is “Zero.jpg”					When the user modifies the group name to “One”, description to “This is one”, and profile image to “One.jpg”		 					Then the details of the group is modified as follows - name : “One”, description : “This is one”, profile image : “One.jpg”
+Story #12-3: Accept/Reject join application
+Feature: Accept or reject “join application”
+Actors: SNU students
+Precondition: User is an administrator of the group
+Trigger: User clicks the Manage members tab in the group setting page.
+Scenario:
+The user clicks the Manage members tab in the group setting page.
+The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
+The user clicks “accept” button of a join application.
+The corresponding user of the join application becomes a member of the group.
+The user clicks “reject” button of a join application.
+The join application is rejected.
+Acceptance Test: 
+Given the user who is an administrator of the group which has two join applications from “Park Jisung” and “Son Heungmin”				When the user clicks “accept” button for “Park Jisung” and “reject” button for “Son Heungmin”				 					Then only “Park Jisung” should become a member of the group.
+Story #12-4: Authorization for administrator
+Feature: Make members administrators
+Actors: SNU students
+Precondition: User is a king of the group.
+Trigger: User clicks the Manage members tab in the group setting page
+Scenario:
+The user clicks the Manage members tab in the group setting page.
+The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
+The user clicks “Administrator” button of a member who is not an administrator.
+The corresponding user becomes an administrator.
+The user clicks “Administrator” button of a member who is an administrator.
+The corresponding user is not an administrator anymore.
+Acceptance Test: 
+Given the user who is a king of the group “Zero” of which members includes an administrator “Park Jisung” and a normal member “Son Heungmin”	When the user clicks “administrator” buttons of both members		Then “Park Jisung” should be a normal member and “Son Heungmin” should be an administrator of the group.
+Story #12-5: Change privacy
+Feature: Change privacy settings
+Actors: SNU students
+Precondition: User is an administrator of the group
+Trigger: User clicks the Privacy tab in the group setting page
+Scenario:
+The user clicks the Privacy tab in the group setting page.
+The Privacy tab of the group setting page shows a dropdown menu for “Who can see group members”.
+The user changes the privacy setting.
+The change is saved.
+Acceptance Test: 
+Given the user “Park Jisung” who is an administrator of the group “Zero”, and the user “Son Heungmin” who is not a member of the group “Zero”		 When “Park Jisung” changes the privacy setting to “Only members”		Then “Park Jisung” should be able to see the members of the group and “Son Heungmin” should not be able to see the members of the group.
+Story #13: Report Page
+Feature: Report an event or a group
+Actors: SNU students
+Precondition: User has signed in
+Trigger: User clicks “report” button of the event or the group.
+Scenario:
+The user clicks “report” button of the event or the group.
+The report modal window shows report target and a form for reason for reporting.
+The user fills out the form and clicks “report” button.
+The report is sent to an administrator of Almanac.
+Exception:
+The user leaves blank in the reason for reporting.
+Acceptance Test: 
+Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
 
 
 ## User Interface Requirements
