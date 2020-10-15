@@ -119,10 +119,10 @@ Initially, Almanac will only target Seoul National University students. This ser
   6. The user clicks a Profile tab.
   7. My page shows name, ID, university, department, and email (again).
 * Acceptance Test:
-  1. Given the user has signed in 							When the user clicks “My page” button from the profile menu 		Then the user should be redirected to my page and “Profile” should be chosen as default.
-  2. Given the user has signed in 							When the user clicks a Profile tab in my page	 				Then my page should display name, ID, university, department, and email.
-  3. Given the user has signed in 							When the user clicks a Change password tab in my page	 		Then my page should display a form for current password, new password, confirm new password.
-  4. Given the user has signed in 							When the user clicks a Preference tab in my page		 		Then my page should display a dropdown menu for language and buttons for background color.
+  1. **Given** the user has signed in **When** the user clicks “My page” button from the profile menu **Then** the user should be redirected to my page and “Profile” should be chosen as default.
+  2. **Given** the user has signed in **When** the user clicks a Profile tab in my page	**Then** my page should display name, ID, university, department, and email.
+  3. **Given** the user has signed in **When** the user clicks a Change password tab in my page	**Then** my page should display a form for current password, new password, confirm new password.
+  4. **Given** the user has signed in **When** the user clicks a Preference tab in my page **Then** my page should display a dropdown menu for language and buttons for background color.
 ### Story #6-2: Modify Profile
 * Feature: Modify Profile
 * Actors: SNU students
