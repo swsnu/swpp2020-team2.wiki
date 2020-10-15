@@ -532,50 +532,50 @@ Given the user who does not get notification from the group “Zero” of which 
 Given the user who gets notification from the group “Zero” of which notification count is 4                                                                                      When the user clicks the unnotify button of the group and the group post an event											Then the notification count of the group should be 3 and the user does not get notified about the event.
 ### Story #12: Group Setting Page
 ### Story #12-1: Create group
-Feature: Creates new group
-Actors: SNU students
-Precondition: User has signed in and is in the group search page
-Trigger: User clicks the Create group button.
-Scenario:
-The user clicks the Create group button.
-The user is redirected to the make group page.
-The make group page shows a form for group name, description and profile image.
-The user fills out the form and clicks the Create group button.
-The group of which king is the user is created and the user is redirected to the group detail page of the group.
-Exception:
-The user has signed in as a guest.
-The user does not fill out the group name.
-The group name already exists.
-Acceptance Test:
-Given the user has signed in not as a guest                                                             When the user fills out the group name, description, and profile image as “Example”, “This is example”, “example.jpg”					Then the new group should be created and the user should be redirected to the group detail page which shows as follows - group name : “Example”, description : “This is example”, profile image : “example.jpg”.
+* Feature: Creates new group
+* Actors: SNU students
+* Precondition: User has signed in and is in the group search page
+* Trigger: User clicks the Create group button.
+* Scenario:
+  1. The user clicks the Create group button.
+  2. The user is redirected to the make group page.
+  3. The make group page shows a form for group name, description and profile image.
+  4. The user fills out the form and clicks the Create group button.
+  5. The group of which king is the user is created and the user is redirected to the group detail page of the group.
+* Exception:
+  1. The user has signed in as a guest.
+  2. The user does not fill out the group name.
+  3. The group name already exists.
+* Acceptance Test:
+  1. Given the user has signed in not as a guest                                                             When the user fills out the group name, description, and profile image as “Example”, “This is example”, “example.jpg”					Then the new group should be created and the user should be redirected to the group detail page which shows as follows - group name : “Example”, description : “This is example”, profile image : “example.jpg”.
 ### Story #12-2: Modify Profile
-Feature: Modify Profile of the group
-Actors: SNU students
-Precondition: User has signed in and is a member of the group
-Trigger: User clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
-Scenario:
+* Feature: Modify Profile of the group
+* Actors: SNU students
+* Precondition: User has signed in and is a member of the group
+* Trigger: User clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
+* Scenario:
 The user clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
 The Profile tab of the group setting page shows current group name, description and profile image.
 The user modifies some details of the group and clicks the Complete button.
 The modification is saved.
-Exception:
-The user leaves blank in the group name. 
-Acceptance Test: 
-Given the user who is a member of the group “Zero” of which description is “This is zero”, and profile image is “Zero.jpg”					When the user modifies the group name to “One”, description to “This is one”, and profile image to “One.jpg”		 					Then the details of the group is modified as follows - name : “One”, description : “This is one”, profile image : “One.jpg”
+* Exception:
+  1. The user leaves blank in the group name. 
+* Acceptance Test: 
+  1. Given the user who is a member of the group “Zero” of which description is “This is zero”, and profile image is “Zero.jpg”					When the user modifies the group name to “One”, description to “This is one”, and profile image to “One.jpg”		 					Then the details of the group is modified as follows - name : “One”, description : “This is one”, profile image : “One.jpg”
 ### Story #12-3: Accept/Reject join application
-Feature: Accept or reject “join application”
-Actors: SNU students
-Precondition: User is an administrator of the group
-Trigger: User clicks the Manage members tab in the group setting page.
-Scenario:
-The user clicks the Manage members tab in the group setting page.
-The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
-The user clicks “accept” button of a join application.
-The corresponding user of the join application becomes a member of the group.
-The user clicks “reject” button of a join application.
-The join application is rejected.
-Acceptance Test: 
-Given the user who is an administrator of the group which has two join applications from “Park Jisung” and “Son Heungmin”				When the user clicks “accept” button for “Park Jisung” and “reject” button for “Son Heungmin”				 					Then only “Park Jisung” should become a member of the group.
+* Feature: Accept or reject “join application”
+* Actors: SNU students
+* Precondition: User is an administrator of the group
+* Trigger: User clicks the Manage members tab in the group setting page.
+* Scenario:
+  1. The user clicks the Manage members tab in the group setting page.
+  2. The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
+  3. The user clicks “accept” button of a join application.
+  4. The corresponding user of the join application becomes a member of the group.
+  5. The user clicks “reject” button of a join application.
+  6. The join application is rejected.
+* Acceptance Test: 
+  1. Given the user who is an administrator of the group which has two join applications from “Park Jisung” and “Son Heungmin”				When the user clicks “accept” button for “Park Jisung” and “reject” button for “Son Heungmin”				 					Then only “Park Jisung” should become a member of the group.
 ### Story #12-4: Authorization for administrator
 * Feature: Make members administrators
 * Actors: SNU students
