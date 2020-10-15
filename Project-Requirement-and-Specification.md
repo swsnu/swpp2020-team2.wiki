@@ -103,7 +103,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Scenario:
   1. The user is logged out and redirected to the main page.
 * Acceptance Test:
-  1. **Given** the user has signed in 							**When** the user clicks “Log out” button						 **Then** the user is logged out and redirected to the main page.
+  1. **Given** the user has signed in **When** the user clicks “Log out” button	**Then** the user is logged out and redirected to the main page.
 ### Story #6: My Page
 ### Story #6-1: See My Page
 * Feature: See My page
@@ -135,9 +135,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user leaves blank in name.
 * Acceptance Test:
-  1. **Given** the user has signed in **When** the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button **Then** the user’s name should become “Park Jisung” 	
+  1. **Given** the user has signed in **When** the user modify name from `Son Heungmin` to `Park Jisung` and clicks the “Complete” button **Then** the user’s name should become `Park Jisung`.
   2. **Given** the user has signed in **When** the user modify profile image from an apple image to an orange image and clicks the “Complete” button **Then** the user’s profile image should become an orange image.	
-  3. **Given** the user has signed in **When** the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button **Then** the user’s department should become Mathematical Sciences.
+  3. **Given** the user has signed in **When** the user modify department from 'Computer Science and Engineering' to 'Mathematical Sciences' and clicks the “Complete” button **Then** the user’s department should become Mathematical Sciences.
 ### Story #6-3: Change password
 * Feature: Change password
 * Actors: SNU students
@@ -154,7 +154,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. Values in New password and New password confirmation are different.
   4. Values in Current password and New password are same.
 * Acceptance Test:
-  1. Given the user whose password is “examplepw” has signed in 		When the user fills out the form in Change Password tab (“examplepw”, “examplepw2”, “examplepw2” respectively)					Then the user’s password should become “examplepw2”.
+  1. **Given** the user whose password is `examplepw` has signed in **When** the user fills out the form in Change Password tab (`examplepw`, `examplepw2`, `examplepw2` respectively) **Then** the user’s password should become `examplepw2`.
 ### Story #6-4: Change Preferences
 * Feature: Change preferences
 * Actors: SNU students
