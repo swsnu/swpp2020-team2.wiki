@@ -4,7 +4,7 @@ Project Requirement and Specification Document
 2020/10/15 version 1.0
 
 ## Project Abstract
-Almanac integrates all types of student-hosting events, posted to the page by groups. Almanac consists of three tabs, the highest logical divisions: public calendar, private calendar and group. Any university member can make an Almanac account using email, and access to the according university’s public calendar. The registered events are classified in 8 categories, such as performance, market, competition or seminar. Public calendar has two view styles, calendar view and list view. In calendar view, each event is expressed as a colored icon of categories on its date. In list view, the events are displayed as a list. The events can be filtered or sorted by the options chosen by the user. They can access the detail pages of events, containing title, group, place and contents, by clicking the date and the event sequentially. Also, on the right side, events of the week are displayed in order of popularity. One can like an event or bring an event to one’s private calendar. Users as hosts can organize groups, such as clubs and student councils, in order to post events. Users as observers can like groups and notice hosting events in group pages. Almanac has a recommendation system for suggesting groups or events to users.
+Almanac integrates all types of student-hosting events, posted to the page by groups. Almanac consists of three tabs, the highest logical divisions: **public calendar**, **private calendar** and **group**. Any university member can make an Almanac account using email, and access to the according university’s public calendar. The registered events are classified in 8 categories, such as performance, market, competition or seminar. Public calendar has two view styles, calendar view and list view. In calendar view, each event is expressed as a colored icon of categories on its date. In list view, the events are displayed as a list. The events can be filtered or sorted by the options chosen by the user. They can access the detail pages of events, containing title, group, place and contents, by clicking the date and the event sequentially. Also, on the right side, events of the week are displayed in order of popularity. One can like an event or bring an event to one’s private calendar. Users as hosts can organize groups, such as clubs and student councils, in order to post events. Users as observers can like groups and notice hosting events in group pages. Almanac has a recommendation system for suggesting groups or events to users.
 
 ## Document Revision History
 
@@ -30,37 +30,37 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Precondition: User has not created an account with the university email
 * Trigger: User accesses the main page
 * Scenario:
-The main page shows a form for university and email.
-A user chooses a university from a dropdown menu, writes the university email address and clicks a sign up button.
-The page shows a text, “The link for signing up is sent to your email”. The user gets verification mail through his/her email.
-The user clicks a link in the mail which redirects to sign up page.
-The sign up page shows a form for ID, password, password confirmation, name, and department and a link to terms of service.
-The user fills out the forms and clicks the submit button.
-The user becomes logged in and is redirected to the public calendar page.
+  1. The main page shows a form for university and email.
+  2. A user chooses a university from a dropdown menu, writes the university email address and clicks a sign up button.
+  3. The page shows a text, “The link for signing up is sent to your email”. The user gets verification mail through his/her email.
+  4. The user clicks a link in the mail which redirects to sign up page.
+  5. The sign up page shows a form for ID, password, password confirmation, name, and department and a link to terms of service.
+  6. The user fills out the forms and clicks the submit button.
+  7. The user becomes logged in and is redirected to the public calendar page.
 * Exception:
-The user does not choose a university.
-The email has a different domain compared to the chosen university.
-The email does not exist. 
-The user puts an already existing ID.
-The user does not fill all forms in the sign up page.
-Values in Password and Password confirmation are different.
+  1. The user does not choose a university.
+  2. The email has a different domain compared to the chosen university.
+  3. The email does not exist. 
+  4. The user puts an already existing ID.
+  5. The user does not fill all forms in the sign up page.
+  6. Values in Password and Password confirmation are different.
 * Acceptance Test:
-Given the user has chosen “Seoul National University” and written “example@snu.ac.kr” in an email address form 				When the user clicks sign up button			         			Then the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to “example@snu.ac.kr”.
-Given the user has given ID not already taken, same password to password and password confirmation, name, department to create an account		 When the user clicks a submit button 						Then the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
+  1. Given the user has chosen “Seoul National University” and written “example@snu.ac.kr” in an email address form 				When the user clicks sign up button			         			Then the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to “example@snu.ac.kr”.
+  1. Given the user has given ID not already taken, same password to password and password confirmation, name, department to create an account		 When the user clicks a submit button 						Then the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
 ### Story #2: Sign in
 * Feature: Sign in
 * Actors: SNU students
 * Precondition: User who has an account has not signed in yet
 * Trigger: User accesses the main page
 * Scenario:
-The main page shows a form for ID and password.
-The user fills out ID and password and clicks the sign in button. 
-The user becomes logged in and is redirected to the public calendar page.
+  1. The main page shows a form for ID and password.
+  2. The user fills out ID and password and clicks the sign in button. 
+  3. The user becomes logged in and is redirected to the public calendar page.
 * Exception:
-There is no user matching the provided ID and password.
-The user does not fill ID or password.
+  1. There is no user matching the provided ID and password.
+  2. The user does not fill ID or password.
 * Acceptance Test:
-Given the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										When the user clicks sign in button			         			Then the user should be logged in with the corresponding account and redirected to the public calendar page.
+  1. Given the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										When the user clicks sign in button			         			Then the user should be logged in with the corresponding account and redirected to the public calendar page.
 ### Story #3: Change password when forgotten
 * Feature: Change password when the user forgets his/her own password
 * Actors: SNU students
@@ -645,11 +645,12 @@ Given the user “Park Jisung” who is an administrator of the group “Zero”
 * **4.3** Public Calendar List View
 ![Public Calendar List View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20list.jpg)
 * **5.1** Details Page
-
+![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.4%20public%20calendar%20detail1.jpg)
+![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.5%20public%20calendar%20detail2.jpg)
 * **5.2** Details Page Modify
-
+![Details Page Modify](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.6%20public%20calendar%20upload%20event.jpg)
 * **6.1** Private Calendar Calendar View
-
+![Private Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
 * **7.1** Group Search Page View Groups
 
 * **7.2** Group Search Page Search Groups
