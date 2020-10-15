@@ -197,44 +197,44 @@ The public calendar shows the month box.
 The user changes month in the month box.
 The public calendar shows the events of the corresponding year and month.
 * Acceptance Test:
-Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
-Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
-Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
-Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
+  1. Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
+  2. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
+  3. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
+  4. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
 ### Story #7-3: Filtering in Public Calendar
-Feature: Filter in Public Calendar
-Actors: SNU students
-Precondition: User has signed in and is in the Public Calendar page.
-Trigger: User signs in or clicks public calendar tab.
-Scenario:
-The user writes single or multiple words for Including.
-The public calendar filters the events of which details include the words in Including form.
-The user selects several tags such as “춤” or “그림”. Tags include classification tags such as “공연”, “전시회” or “일일호프”.
-The public calendar filters the events of which tags include every selected tag.
-The user selects single or multiple group options for Group.
-The public calendar shows only the events matching with the conditions. If the user selects “like”, it should show only the events from the group he/she liked.
-The user selects the “like” option for Event.
-The public calendar shows only the events the user liked.
-The user clicks the “List” button in the View menu on the left.
-The public calendar page shows events in List view.
-The user selects date range for filtering options.
-The public calendar shows only the events in the corresponding date range.
-Acceptance Test:
-Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “apple” in Including form 					Then only the former event should be displayed.
-Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “Hi” and ”apple” in Including form 			Then only the former event should be displayed.
-Given three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    When the user writes “Hi” in Including form 		                       	Then only events A and C should be displayed.
-Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “와플”, “장터”                                                                                                         When the user selects “그림” in tags form 					Then only the former event should be displayed.
-Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “그림”, “장터”                                                                                                         When the user selects “그림” and “전시회" in tags form 		              	Then only the former event should be displayed.
-Given the user liked the group “Zero” but not “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “like” option in Group form 				Then only the former event should be displayed.
-Given the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “my” option in Group form 				Then only the former event should be displayed.
-Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
-Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
+* Feature: Filter in Public Calendar
+* Actors: SNU students
+* Precondition: User has signed in and is in the Public Calendar page.
+* Trigger: User signs in or clicks public calendar tab.
+* Scenario:
+  1. The user writes single or multiple words for Including.
+  2. The public calendar filters the events of which details include the words in Including form.
+  3. The user selects several tags such as “춤” or “그림”. Tags include classification tags such as “공연”, “전시회” or “일일호프”.
+  4. The public calendar filters the events of which tags include every selected tag.
+  5. The user selects single or multiple group options for Group.
+  6. The public calendar shows only the events matching with the conditions. If the user selects “like”, it should show only the events from the group he/she liked.
+  7. The user selects the “like” option for Event.
+  8. The public calendar shows only the events the user liked.
+  9. The user clicks the “List” button in the View menu on the left.
+  10. The public calendar page shows events in List view.
+  11. The user selects date range for filtering options.
+  12. The public calendar shows only the events in the corresponding date range.
+* Acceptance Test:
+  1. Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “apple” in Including form 					Then only the former event should be displayed.
+  2. Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “Hi” and ”apple” in Including form 			Then only the former event should be displayed.
+  3. Given three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    When the user writes “Hi” in Including form 		                       	Then only events A and C should be displayed.
+  4. Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “와플”, “장터”                                                                                                         When the user selects “그림” in tags form 					Then only the former event should be displayed.
+  5. Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “그림”, “장터”                                                                                                         When the user selects “그림” and “전시회" in tags form 		              	Then only the former event should be displayed.
+  6. Given the user liked the group “Zero” but not “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “like” option in Group form 				Then only the former event should be displayed.
+  7. Given the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “my” option in Group form 				Then only the former event should be displayed.
+  8. Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
+  9. Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
 ### Story #7-4: Sorting in Public Calendar 
-Feature: Sort in Public Calendar
-Actors: SNU students
-Precondition: User has signed in and is in the Public Calendar page.
-Trigger: User clicks List button in the public calendar page.
-Scenario:
+* Feature: Sort in Public Calendar
+* Actors: SNU students
+* Precondition: User has signed in and is in the Public Calendar page.
+* Trigger: User clicks List button in the public calendar page.
+* Scenario:
 When no option is selected, all the events (of the month if in the calendar view) are displayed in the public calendar.
 The user selects “recent first” from a dropdown menu for sorting options.
 The events should be sorted by the date.
@@ -244,17 +244,17 @@ The user selects “most brought first” from a dropdown menu for sorting optio
 The events should be sorted by the bring count.
 The user selects “AI recommendation” from a dropdown menu for sorting options.
 The events should be sorted by AI recommendation.
-Acceptance Test:
+* Acceptance Test:
 Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
 Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
 Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
 Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
 ### Story #7-5: Date in Public Calendar
-Feature: Shows all events in a specific date in Public Calendar
-Actors: SNU students
-Precondition: User has signed in and is in the Calendar view of the Public Calendar tab.
-Trigger: User clicks a date in the calendar view of the public calendar page.
-Scenario:
+* Feature: Shows all events in a specific date in Public Calendar
+* Actors: SNU students
+* Precondition: User has signed in and is in the Calendar view of the Public Calendar tab.
+* Trigger: User clicks a date in the calendar view of the public calendar page.
+* Scenario:
 The modal window shows the list of events of the chosen date maintaining filtering and sorting options. Each event has buttons for like/unlike, bring/unbring and report. Like and bring buttons have numbers to show how many liked/brought the events.
 The user, who has not liked the event, clicks “like” button of the event.
 The user’s like is saved and the like count of the event increases by one.
@@ -264,7 +264,7 @@ The user, who has not brought the event, clicks “bring” button of the event.
 The bring count of the event increases by one and the event is brought to the user’s private calendar.
 The user, who has brought the event, clicks “unbring” button of the event.
 The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
-Acceptance Test: 
+* Acceptance Test: 
 Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
 Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
 Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
@@ -272,22 +272,22 @@ Given an event whose bring count is 6, and the user who has not brought the even
 Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #8: Details Page
 ### Story #8-1: See event details
-Feature: See details of events
-Actors: SNU observers
-Precondition: User has signed in
-Trigger: User clicks the event in the list view or date modal window or events of the week of the public calendar page.
-Scenario:
+* Feature: See details of events
+* Actors: SNU observers
+* Precondition: User has signed in
+* Trigger: User clicks the event in the list view or date modal window or events of the week of the public calendar page.
+* Scenario:
 The user clicks the event.
 The user is redirected to an event detail page.
 The event detail page shows title, category, group, place, date, time, content, image, tag, and the last editor of the event and like/unlike, bring/unbring, report buttons.
-Acceptance Test: 
+* Acceptance Test: 
 Given the user who has signed in	 and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”			                         When the user clicks the event A					                         Then the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-2: Post new event
-Feature: Posts new event in Public Calendar
-Actors: SNU event hosts
-Precondition: User has signed in and is a member of at least one group
-Trigger: User clicks Post Button in the calendar/list view or date modal window of the public calendar page.
-Scenario:
+* Feature: Posts new event in Public Calendar
+* Actors: SNU event hosts
+* Precondition: User has signed in and is a member of at least one group
+* Trigger: User clicks Post Button in the calendar/list view or date modal window of the public calendar page.
+* Scenario:
 The user clicks Post Button.
 The user is redirected to an upload event page.
 The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
@@ -296,43 +296,43 @@ The user clicks the Save button.
 The new event is saved.
 The user is redirected to the saved event’s detail page.
 The new event is displayed in the public calendar.
-Exception:
+* Exception:
 The user does not fill out one of the following: title, category, group, and date. 
-Acceptance Test: 
+* Acceptance Test: 
 Given the user “Son Heungmin” who is a member of group “Zero”               When the user fills out the form(title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020) and clicks Post button 	           Then the user should be redirected to the new event’s detail page and the event should be displayed in the public calendar and the detail of event should be as follows - title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020, last editor : “Son Heungmin”.
 ### Story #8-3: Edit event
-Feature: Edit a detail of an event
-Actors: SNU event hosts
-Precondition: User has signed in and is a member of at least one group that has posted an event.
-Trigger: User is in the event detail page of an event posted by the user’s group and clicks the “edit” button.
-Scenario:
+* Feature: Edit a detail of an event
+* Actors: SNU event hosts
+* Precondition: User has signed in and is a member of at least one group that has posted an event.
+* Trigger: User is in the event detail page of an event posted by the user’s group and clicks the “edit” button.
+* Scenario:
 The user clicks the Edit button.
 The user is redirected to the upload event page.
 The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
 The user modifies some detail of the event except the group.
 The user clicks the Save button.
 The modification is saved.
-Exception:
-The user does not fill out one of the following: title, category, and date. 
-Acceptance Test:
-Given the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00~17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	When the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00~19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											Then the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+* Exception:
+  1. The user does not fill out one of the following: title, category, and date. 
+* Acceptance Test:
+  1. Given the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00~17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	When the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00~19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											Then the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-4: Like/Unlike event
-Feature: Like/Unlike an event
-Actors: SNU observers
-Precondition: User has signed in
-Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks like/unlike button.
-Exception:
-The user has signed in as a guest.
-Scenario:
-The user, who has not liked the event, clicks “like” button of the event.
-The user’s like is saved and the like count of the event increases by one.
-The user, who has liked the event, clicks “unlike” button of the event.
-The user’s unlike is saved and the like count of the event decreases by one.
-Exception:
-The user has signed in as a guest.
-Acceptance Test:
-Given an event whose like count is three, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be four.
-Given an event whose like count is four, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be three.
+* Feature: Like/Unlike an event
+* Actors: SNU observers
+* Precondition: User has signed in
+* Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks like/unlike button.
+* Exception:
+  1. The user has signed in as a guest.
+* Scenario:
+  1. The user, who has not liked the event, clicks “like” button of the event.
+  2. The user’s like is saved and the like count of the event increases by one.
+  3. The user, who has liked the event, clicks “unlike” button of the event.
+  4. The user’s unlike is saved and the like count of the event decreases by one.
+* Exception:
+  1. The user has signed in as a guest.
+* Acceptance Test:
+  1. Given an event whose like count is three, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be four.
+  2. Given an event whose like count is four, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be three.
 ### Story #9: Private Calendar Page
 ### Story #9-1: Change view in Private Calendar 
 Feature: Change view in Private Calendar
