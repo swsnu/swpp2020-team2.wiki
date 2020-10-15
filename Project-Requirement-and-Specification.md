@@ -626,28 +626,38 @@ Initially, Almanac will only target Seoul National University students. This ser
 
 ## User Interface Requirements
 ### Pages
-* **1.1** Home Page
-* **1.2** Reset Password Page
-* **1.3** Sign in as Guest Page
-* **2.1** Sign up Page
-* **3.1** My Page
-* **3.2** My Page Profile
-* **3.3** My Page Change password
-* **3.4** My Page Preference
-* **4.1** Public Calendar Calendar View
-* **4.2** Public Calendar Day
-* **4.3** Public Calendar List View
-* **5.1** Details Page
-* **5.2** Details Page Modify
-* **6.1** Private Calendar Calendar View
-* **7.1** Group Search Page View Groups
-* **7.2** Group Search Page Search Groups
-* **8.1** Group Details Page
-* **9.1** Create Group Page
-* **9.2** Group Setting Page Modify Profile
-* **9.3** Group Setting Page Manage Members
-* **9.4** Group Setting Page Privacy
-* **10.1** Report Page
+* **1** Home Page
+  * **1.1** Home Page
+  * **1.2** Reset Password Page
+  * **1.3** Sign in as Guest Page
+* **2** Sign up Page
+  * **2.1** Sign up Page
+* **3** My Page
+  * **3.1** My Page
+  * **3.2** My Page Profile
+  * **3.3** My Page Change password
+  * **3.4** My Page Preference
+* **4** Public Calendar Page
+  * **4.1** Public Calendar Page Calendar View
+  * **4.2** Public Calendar Page Day
+  * **4.3** Public Calendar Page List View
+* **5** Details Page
+  * **5.1** Details Page
+  * **5.2** Details Page Modify
+* **6** Private Calendar Page
+  * **6.1** Private Calendar Page Calendar View
+* **7** Group Search Page
+  * **7.1** Group Search Page View Groups
+  * **7.2** Group Search Page Search Groups
+* **8** Group Details Page
+  * **8.1** Group Details Page
+* **9** Create Setting Page
+  * **9.1** Create Group Page
+  * **9.2** Group Setting Page Modify Profile
+  * **9.3** Group Setting Page Manage Members
+  * **9.4** Group Setting Page Privacy
+* **10** Report Page
+  * **10.1** Report Page
 
 ### Relation of Pages
 
@@ -672,18 +682,18 @@ Initially, Almanac will only target Seoul National University students. This ser
 ![My Page Change password](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.3%20setting%20-%20change%20password.jpg)
 * **3.4** My Page Preference
 ![My Page Preference](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.4%20setting%20-%20preference.jpg)
-* **4.1** Public Calendar Calendar View
+* **4.1** Public Calendar Page Calendar View
 ![Public Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.1%20public%20calendar%20main.jpg)
-* **4.2** Public Calendar Day
+* **4.2** Public Calendar Page Day
 ![Public Calendar Day](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.2%20public%20calendar%20-%20day.jpg)
-* **4.3** Public Calendar List View
+* **4.3** Public Calendar Page List View
 ![Public Calendar List View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20list.jpg)
 * **5.1** Details Page
 ![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.4%20public%20calendar%20detail1.jpg)
 ![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.5%20public%20calendar%20detail2.jpg)
 * **5.2** Details Page Modify
 ![Details Page Modify](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.6%20public%20calendar%20upload%20event.jpg)
-* **6.1** Private Calendar Calendar View
+* **6.1** Private Calendar Page Calendar View
 ![Private Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
 * **7.1** Group Search Page View Groups
 ![Group Search Page View Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.1%20group%20home.jpg)
