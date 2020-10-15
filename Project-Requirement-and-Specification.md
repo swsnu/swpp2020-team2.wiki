@@ -50,8 +50,8 @@ Initially, Almanac will only target Seoul National University students. This ser
   5. The user does not fill all forms in the sign up page.
   6. Values in Password and Password confirmation are different.
 * Acceptance Test:
-  1. **Given** the user has chosen “Seoul National University” and written “example@snu.ac.kr” in an email address form 				**When** the user clicks sign up button			         			**Then** the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to “example@snu.ac.kr”.
-  2. **Given** the user has given ID not already taken, same password to password and password confirmation, name, department to create an account		 **When** the user clicks a submit button 						**Then** the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
+  1. **Given** the user has chosen “Seoul National University” and written `example@snu.ac.kr` in an email address form **When** the user clicks sign up button **Then** the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to `example@snu.ac.kr`.
+  2. **Given** the user has given ID not already taken, same password to password and password confirmation, name, department to create an account **When** the user clicks a submit button **Then** the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
 ### Story #2: Sign in
 * Feature: Sign in
 * Actors: SNU students
@@ -286,7 +286,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   2. The user is redirected to an event detail page.
   3. The event detail page shows title, category, group, place, date, time, content, image, tag, and the last editor of the event and like/unlike, bring/unbring, report buttons.
 * Acceptance Test: 
-  1. Given the user who has signed in and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”			                         When the user clicks the event A					                         Then the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+  1. **Given** the user who has signed in and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin” **When** the user clicks the event A **Then** the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-2: Post new event
 * Feature: Posts new event in Public Calendar
 * Actors: SNU event hosts
