@@ -119,49 +119,49 @@ Given the user has signed in 							When the user clicks a Profile tab in my pag
 Given the user has signed in 							When the user clicks a Change password tab in my page	 		Then my page should display a form for current password, new password, confirm new password.
 Given the user has signed in 							When the user clicks a Preference tab in my page		 		Then my page should display a dropdown menu for language and buttons for background color.
 ### Story #6-2: Modify Profile
-Feature: Modify Profile
-Actors: SNU students
-Precondition: User has signed in
-Trigger: User clicks “My page” button from the profile menu or clicks “Profile” tab from My page
-Scenario:
+* Feature: Modify Profile
+* Actors: SNU students
+* Precondition: User has signed in
+* Trigger: User clicks “My page” button from the profile menu or clicks “Profile” tab from My page
+* Scenario:
 The user modifies name or department, or profile image by clicking the pencil icon and choosing a new image.
 The user clicks the “Complete” button.
 The modification is saved.
-Exception:
+* Exception:
 The user leaves blank in name.
-Acceptance Test:
+* Acceptance Test:
 Given the user has signed in 							When the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button 								Then the user’s name should become “Park Jisung” 	
 Given the user has signed in 							When the user modify profile image from an apple image to an orange image and clicks the “Complete” button 							Then the user’s profile image should become an orange image.	
 Given the user has signed in 							When the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button 			Then the user’s department should become Mathematical Sciences.
 ### Story #6-3: Change password
-Feature: Change password
-Actors: SNU students
-Precondition: User has signed in and is in the My page
-Trigger: User clicks “Change password” tab from My page
-Scenario:
+* Feature: Change password
+* Actors: SNU students
+* Precondition: User has signed in and is in the My page
+* Trigger: User clicks “Change password” tab from My page
+* Scenario:
 The page shows a form for the current password, new password, and confirm new password.
 The user fills the current password to the current password box and new password to both the new password and the confirm new password box.
 The user clicks the “Complete” button.
 The modification is saved.
-Exception:
+* Exception:
 The current password is not correct.
 New password or New password confirmation is blank.
 Values in New password and New password confirmation are different.
 Values in Current password and New password are same.
-Acceptance Test:
+* Acceptance Test:
 Given the user whose password is “examplepw” has signed in 		When the user fills out the form in Change Password tab (“examplepw”, “examplepw2”, “examplepw2” respectively)					Then the user’s password should become “examplepw2”.
 ### Story #6-4: Change Preferences
-Feature: Change preferences
-Actors: SNU students
-Precondition: User has signed in and is in the My page
-Trigger: User clicks “Preference” tab from My page
-Scenario:
+* Feature: Change preferences
+* Actors: SNU students
+* Precondition: User has signed in and is in the My page
+* Trigger: User clicks “Preference” tab from My page
+* Scenario:
 The page shows a form for language and background color.
 The user chooses language from a dropdown menu.
 The user chooses a background color.
 The user clicks the “Complete” button.
 The modification is saved.
-Acceptance Test:
+* Acceptance Test:
 Given the user whose language is Korean and background color is white has signed in 										When the user chooses language as English and background color as green Then the user’s language should become English and background color should become green.
 ### Story #7: Public Calendar Page
 ### Story #7-1: Change view in Public Calendar 
@@ -516,21 +516,21 @@ Acceptance Test:
 Given a group whose like count is three, and the user who has not liked the group yet                                            						When the user clicks “like” button of the group 					Then the user’s like should be saved and the like count of the group should be four.
 Given an group whose like count is four, and the user who has liked the group When the user clicks “unlike” button of the group 				Then the user’s unlike should be saved and the like count of the group should be three.
 ### Story #11-4: Group Notification
-Feature: Get or Do not get notifications from the group
-Actors: SNU students
-Precondition: User has signed in
-Trigger: User is in the group detail page of a group and clicks the Notify/Unnotify button.
-Scenario:
+* Feature: Get or Do not get notifications from the group
+* Actors: SNU students
+* Precondition: User has signed in
+* Trigger: User is in the group detail page of a group and clicks the Notify/Unnotify button.
+* Scenario:
 The user, who has not gotten notifications from the group, clicks the Notify button of the group.
 The user gets notifications from the group and the notification count of the group increases by one.
 The user, who has not gotten notifications from the group, clicks the Unnotify button of the group.
 The user stops getting notifications from the group and the notification count of the group decreases by one.
-Exception:
+* Exception:
 The user has signed in as a guest.
-Acceptance Test:
+* Acceptance Test:
 Given the user who does not get notification from the group “Zero” of which notification count is 3  			                                                   When the user clicks the notify button of the group and the group post an event											Then the notification count of the group should be 4 and the user gets notified about the event.
 Given the user who gets notification from the group “Zero” of which notification count is 4                                                                                      When the user clicks the unnotify button of the group and the group post an event											Then the notification count of the group should be 3 and the user does not get notified about the event.
-Story #12: Group Setting Page
+### Story #12: Group Setting Page
 ### Story #12-1: Create group
 Feature: Creates new group
 Actors: SNU students
