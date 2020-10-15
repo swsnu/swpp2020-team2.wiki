@@ -372,24 +372,24 @@ Given the user is in Calendar view which shows September, 2020 	                
 Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
 Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
 ### Story #9-3: Filtering in Private Calendar
-Feature: Filter in Private Calendar
-Actors: SNU students
-Precondition: User has signed in, not as a guest and is in the Privacy Calendar page.
-Trigger: User clicks private calendar tab.
-Scenario:
-The user writes single or multiple words for Including.
-The private calendar filters the events of which details include the words in Including form.
-The user selects several tags such as “춤” or “그림”. Tags include classification tags such as “공연”, “전시회” or “일일호프”.
-The private calendar filters the events of which tags include every selected tag.
-The user selects single or multiple group options for Group.
-The private calendar shows only the events matching with the conditions. If the user selects “like”, it should show only the events from the group he/she liked.
-The user selects the “like” option for Event.
-The private calendar shows only the events the user liked.
-The user clicks the “List” button in the View menu on the left.
-The private calendar page shows events in List view.
-The user selects date range for filtering options.
-The private calendar shows only the events in the corresponding date range.
-Acceptance Test:
+* Feature: Filter in Private Calendar
+* Actors: SNU students
+* Precondition: User has signed in, not as a guest and is in the Privacy Calendar page.
+* Trigger: User clicks private calendar tab.
+* Scenario:
+  1. The user writes single or multiple words for Including.
+  2. The private calendar filters the events of which details include the words in Including form.
+  3. The user selects several tags such as “춤” or “그림”. Tags include classification tags such as “공연”, “전시회” or “일일호프”.
+  4. The private calendar filters the events of which tags include every selected tag.
+  5. The user selects single or multiple group options for Group.
+  6. The private calendar shows only the events matching with the conditions. If the user selects “like”, it should show only the events from the group he/she liked.
+  7. The user selects the “like” option for Event.
+  8. The private calendar shows only the events the user liked.
+  9. The user clicks the “List” button in the View menu on the left.
+  10. The private calendar page shows events in List view.
+  11. The user selects date range for filtering options.
+  12. The private calendar shows only the events in the corresponding date range.
+* Acceptance Test:
 Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “apple” in Including form 					Then only the former event should be displayed.
 Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “Hi” and ”apple” in Including form 			Then only the former event should be displayed.
 Given three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    When the user writes “Hi” in Including form 		                       	Then only events A and C should be displayed.
@@ -618,14 +618,17 @@ Acceptance Test:
 Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
 
 ## User Interface Requirements
+### Buttons
 * **1.1** Home Page
 ![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.1%20home.jpg)
+![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.2%20valid%20sign%20up.jpg)
+![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.3%20invalid%20sign%20up.jpg)
 * **1.2** Reset Password Page
 ![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.4%20reset%20password%20-%20valid.jpg)
 * **1.3** Sign in as Guest Page
 ![Sign in as Guest Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.6%20sign%20in%20as%20a%20guest.jpg)
 * **2.1** Sign up Page
-
+![Sign up Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/2.%20sign%20up.jpg)
 * **3.1** My Page
 
 * **3.2** My page Profile
