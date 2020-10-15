@@ -170,20 +170,20 @@ Given the user whose language is Korean and background color is white has signed
 * Precondition: User has signed in and is in the public calendar page
 * Trigger: User signs in or clicks public calendar tab
 * Scenario:
-The public calendar page shows “options” on the left, calendar in the middle and “Events of the Week” on the right.
-The user clicks “Calendar” button in the View menu on the left.
-The public calendar page shows events in Calendar view.
-The user clicks “List” button in the View menu on the left.
-The public calendar page shows events in List view. like bring
+  1. The public calendar page shows “options” on the left, calendar in the middle and “Events of the Week” on the right.
+  2. The user clicks “Calendar” button in the View menu on the left.
+  3. The public calendar page shows events in Calendar view.
+  4. The user clicks “List” button in the View menu on the left.
+  5. The public calendar page shows events in List view. like bring
 * Acceptance Test:
 Given the user is in Calendar view                                                               When the user clicks the List view                                                                Then the user should see the List view of the public calendar
 Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the public calendar
 ### Story #7-2: Change month in Public Calendar 
-Feature: Change month in Public Calendar
-Actors: SNU students
-Precondition: User has signed in and is in the Calendar view of the public calendar page
-Trigger: User signs in or clicks public calendar tab
-Scenario:
+* Feature: Change month in Public Calendar
+* Actors: SNU students
+* Precondition: User has signed in and is in the Calendar view of the public calendar page
+* Trigger: User signs in or clicks public calendar tab
+* Scenario:
 The user clicks the next month button.
 The public calendar shows the events of the next month.
 The user clicks the previous month button.
@@ -196,7 +196,7 @@ The user clicks the month number.
 The public calendar shows the month box.
 The user changes month in the month box.
 The public calendar shows the events of the corresponding year and month.
-Acceptance Test:
+* Acceptance Test:
 Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
 Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
 Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
@@ -618,27 +618,27 @@ Acceptance Test:
 Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
 
 ## User Interface Requirements
-* 1.1 Home Page
+* **1.1** Home Page
 ![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.1%20home.jpg)
-* 1.2 Reset Password Page
+* **1.2** Reset Password Page
 ![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.4%20reset%20password%20-%20valid.jpg)
-* 1.3 Sign in as Guest Page
+* **1.3** Sign in as Guest Page
 ![Sign in as Guest Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.6%20sign%20in%20as%20a%20guest.jpg)
-* 2.1 Sign up Page
+* **2.1** Sign up Page
 
-* 3.1 My Page
+* **3.1** My Page
 
-* 3.2 My page Profile
+* **3.2** My page Profile
 
-* 3.3 My Page Change password
+* **3.3** My Page Change password
 
-* 3.4 My Page Preference
+* **3.4** My Page Preference
 
-* 4.1 Public Calendar Calendar View
+* **4.1** Public Calendar Calendar View
 
-* 4.2 Public Calendar Day
+* **4.2** Public Calendar Day
 
-* 4.3 Public Calendar List View
+* **4.3** Public Calendar List View
 
 * 5.1 Details Page
 
@@ -654,11 +654,11 @@ Given the user who has signed in 						When the user fills out the form of repor
 
 * 9.1 Create Group Page
 
-* 9.2 Group Setting Page Modify Profile
+* **9.2** Group Setting Page Modify Profile
 
-* 9.3 Group Setting Page Manage Members
+* **9.3** Group Setting Page Manage Members
 
-* 9.4 Group Setting Page Privacy
+* **9.4** Group Setting Page Privacy
 
-* 10.1 Report Page
+* **10.1** Report Page
 
