@@ -281,7 +281,7 @@ Given the user is in List view 	                                                
   2. The user is redirected to an event detail page.
   3. The event detail page shows title, category, group, place, date, time, content, image, tag, and the last editor of the event and like/unlike, bring/unbring, report buttons.
 * Acceptance Test: 
-  1. Given the user who has signed in	 and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”			                         When the user clicks the event A					                         Then the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+  1. Given the user who has signed in and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”			                         When the user clicks the event A					                         Then the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-2: Post new event
 * Feature: Posts new event in Public Calendar
 * Actors: SNU event hosts
@@ -315,7 +315,7 @@ The modification is saved.
 * Exception:
   1. The user does not fill out one of the following: title, category, and date. 
 * Acceptance Test:
-  1. Given the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00~17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	When the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00~19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											Then the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+  1. Given the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00-17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	When the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00-19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											Then the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-4: Like/Unlike event
 * Feature: Like/Unlike an event
 * Actors: SNU observers
@@ -590,7 +590,7 @@ Given a group “Zero” and the user who is not a member of the group “Zero�
   5. The user clicks “Administrator” button of a member who is an administrator.
   6. The corresponding user is not an administrator anymore.
 * Acceptance Test: 
-Given the user who is a king of the group “Zero” of which members includes an administrator “Park Jisung” and a normal member “Son Heungmin”	When the user clicks “administrator” buttons of both members		Then “Park Jisung” should be a normal member and “Son Heungmin” should be an administrator of the group.
+  1. Given the user who is a king of the group “Zero” of which members includes an administrator “Park Jisung” and a normal member “Son Heungmin”	When the user clicks “administrator” buttons of both members		Then “Park Jisung” should be a normal member and “Son Heungmin” should be an administrator of the group.
 ### Story #12-5: Change privacy
 * Feature: Change privacy settings
 * Actors: SNU students
