@@ -88,17 +88,17 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user does not choose a university.
 * Acceptance Test:
-  1. Given the user has not been signed in yet					When the user clicks sign in as a guest button			         	         Then the user should be redirected to the sign in as a guest page.
-  2. Given the user choose SNU from dropdown menu 				When the user clicks sign in button 						Then the user should be logged in as a guest and redirected to the public calendar page
+  1. **Given** the user has not been signed in yet					**When** the user clicks sign in as a guest button			         	         **Then** the user should be redirected to the sign in as a guest page.
+  2. **Given** the user choose SNU from dropdown menu 				**When** the user clicks sign in button 						**Then** the user should be logged in as a guest and redirected to the public calendar page
 ### Story #5: Log out
-Feature: Log out
-Actors: SNU students
-Precondition: User has signed in
-Trigger: User clicks “Log out” button from the profile menu
-Scenario:
-The user is logged out and redirected to the main page.
-Acceptance Test:
-Given the user has signed in 							When the user clicks “Log out” button						 then the user is logged out and redirected to the main page.
+* Feature: Log out
+* Actors: SNU students
+* Precondition: User has signed in
+* Trigger: User clicks “Log out” button from the profile menu
+* Scenario:
+  1. The user is logged out and redirected to the main page.
+* Acceptance Test:
+  1. **Given** the user has signed in 							**When** the user clicks “Log out” button						 **Then** the user is logged out and redirected to the main page.
 ### Story #6: My Page
 ### Story #6-1: See My Page
 * Feature: See My page
@@ -176,8 +176,8 @@ Given the user has signed in 							When the user clicks “Log out” button			
   4. The user clicks “List” button in the View menu on the left.
   5. The public calendar page shows events in List view. like bring
 * Acceptance Test:
-Given the user is in Calendar view                                                               When the user clicks the List view                                                                Then the user should see the List view of the public calendar
-Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the public calendar
+  1. **Given** the user is in Calendar view                                                               **When** the user clicks the List view                                                                **Then** the user should see the List view of the public calendar
+  2. **Given** the user is in List view 	                                                              **When** the user clicks the Calendar view                                                                **Then** the user should see the Calendar view of the public calendar
 ### Story #7-2: Change month in Public Calendar 
 * Feature: Change month in Public Calendar
 * Actors: SNU students
@@ -299,7 +299,7 @@ Given the user is in List view 	                                                
 * Exception:
   1. The user does not fill out one of the following: title, category, group, and date. 
 * Acceptance Test: 
-  1. Given the user “Son Heungmin” who is a member of group “Zero”               When the user fills out the form(title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020) and clicks Post button 	           Then the user should be redirected to the new event’s detail page and the event should be displayed in the public calendar and the detail of event should be as follows - title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020, last editor : “Son Heungmin”.
+  1. **Given** the user “Son Heungmin” who is a member of group “Zero”               **When** the user fills out the form(title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020) and clicks Post button 	           **Then** the user should be redirected to the new event’s detail page and the event should be displayed in the public calendar and the detail of event should be as follows - title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020, last editor : “Son Heungmin”.
 ### Story #8-3: Edit event
 * Feature: Edit a detail of an event
 * Actors: SNU event hosts
