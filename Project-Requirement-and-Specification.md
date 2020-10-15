@@ -135,9 +135,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user leaves blank in name.
 * Acceptance Test:
-  1. **Given** the user has signed in 							**When** the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button 								**Then** the user’s name should become “Park Jisung” 	
-  2. **Given** the user has signed in 							**When** the user modify profile image from an apple image to an orange image and clicks the “Complete” button 							**Then** the user’s profile image should become an orange image.	
-  3. **Given** the user has signed in 							**When** the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button 			**Then** the user’s department should become Mathematical Sciences.
+  1. **Given** the user has signed in **When** the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button **Then** the user’s name should become “Park Jisung” 	
+  2. **Given** the user has signed in **When** the user modify profile image from an apple image to an orange image and clicks the “Complete” button **Then** the user’s profile image should become an orange image.	
+  3. **Given** the user has signed in **When** the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button **Then** the user’s department should become Mathematical Sciences.
 ### Story #6-3: Change password
 * Feature: Change password
 * Actors: SNU students
@@ -167,7 +167,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   4. The user clicks the “Complete” button.
   5. The modification is saved.
 * Acceptance Test:
-  1. Given the user whose language is Korean and background color is white has signed in 										When the user chooses language as English and background color as green Then the user’s language should become English and background color should become green.
+  1. **Given** the user whose language is Korean and background color is white has signed in **When** the user chooses language as English and background color as green **Then** the user’s language should become English and background color should become green.
 ### Story #7: Public Calendar Page
 ### Story #7-1: Change view in Public Calendar 
 * Feature: Change view in Public Calendar
@@ -181,8 +181,8 @@ Initially, Almanac will only target Seoul National University students. This ser
   4. The user clicks “List” button in the View menu on the left.
   5. The public calendar page shows events in List view. like bring
 * Acceptance Test:
-  1. **Given** the user is in Calendar view                                                               **When** the user clicks the List view                                                                **Then** the user should see the List view of the public calendar
-  2. **Given** the user is in List view 	                                                              **When** the user clicks the Calendar view                                                                **Then** the user should see the Calendar view of the public calendar
+  1. **Given** the user is in Calendar view **When** the user clicks the List view **Then** the user should see the List view of the public calendar
+  2. **Given** the user is in List view **When** the user clicks the Calendar view **Then** the user should see the Calendar view of the public calendar
 ### Story #7-2: Change month in Public Calendar 
 * Feature: Change month in Public Calendar
 * Actors: SNU students
