@@ -30,11 +30,11 @@ Initially, Almanac will only target Seoul National University students. This ser
 * SNU observers
 
 ### Story #1: Sign up
-* Feature: Sign up (make a new account)
-* Actors: SNU students
-* Precondition: User has not created an account with the university email
-* Trigger: User accesses the main page
-* Scenario:
+* 🏁 Feature: Sign up (make a new account)
+* 🎭 Actors: SNU students
+* ❔ Precondition: User has not created an account with the university email
+* ⚡ Trigger: User accesses the main page
+* ⏯️ Scenario:
   1. The main page shows a form for university and email.
   2. A user chooses a university from a dropdown menu, writes the university email address and clicks a sign up button.
   3. The page shows a text, “The link for signing up is sent to your email”. The user gets verification mail through his/her email.
@@ -49,7 +49,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   4. The user puts an already existing ID.
   5. The user does not fill all forms in the sign up page.
   6. Values in Password and Password confirmation are different.
-* 🧪  Acceptance Test:
+* 🧪 Acceptance Test:
   1. **Given** the user has chosen “Seoul National University” and written `example@snu.ac.kr` in an email address form **When** the user clicks sign up button **Then** the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to `example@snu.ac.kr`.
   2. **Given** the user has given ID not already taken, same password to password and password confirmation, name, department to create an account **When** the user clicks a submit button **Then** the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
 ### Story #2: Sign in
