@@ -4,7 +4,7 @@ Project Requirement and Specification Document
 2020/10/15 version 1.0
 
 ## Project Abstract
-Almanac integrates all types of student-hosting events, posted to the page by groups. Almanac consists of three tabs, the highest logical divisions: public calendar, private calendar and group. Any university member can make an Almanac account using email, and access to the according university’s public calendar. The registered events are classified in 8 categories, such as performance, market, competition or seminar. Public calendar has two view styles, calendar view and list view. In calendar view, each event is expressed as a colored icon of categories on its date. In list view, the events are displayed as a list.  The events can be filtered or sorted by the options chosen by the user. They can access the detail pages of events, containing title, group, place and contents, by clicking the date and the event sequentially. Also, on the right side, events of the week are displayed in order of popularity. One can like an event or bring an event to one’s private calendar. Users as hosts can organize groups, such as clubs and student councils, in order to post events. Users as observers can like groups and notice hosting events in group pages. Almanac has a recommendation system for suggesting groups or events to users.
+Almanac integrates all types of student-hosting events, posted to the page by groups. Almanac consists of three tabs, the highest logical divisions: public calendar, private calendar and group. Any university member can make an Almanac account using email, and access to the according university’s public calendar. The registered events are classified in 8 categories, such as performance, market, competition or seminar. Public calendar has two view styles, calendar view and list view. In calendar view, each event is expressed as a colored icon of categories on its date. In list view, the events are displayed as a list. The events can be filtered or sorted by the options chosen by the user. They can access the detail pages of events, containing title, group, place and contents, by clicking the date and the event sequentially. Also, on the right side, events of the week are displayed in order of popularity. One can like an event or bring an event to one’s private calendar. Users as hosts can organize groups, such as clubs and student councils, in order to post events. Users as observers can like groups and notice hosting events in group pages. Almanac has a recommendation system for suggesting groups or events to users.
 
 ## Document Revision History
 
@@ -14,7 +14,6 @@ Almanac integrates all types of student-hosting events, posted to the page by gr
 Currently, student-hosting events in the university are announced on the official website or a group chat room of each department. These are shared only through the ear of acquaintances or SNS services. As a result, even if there is an event that one is interested in, one does not know unless one has acquaintances around one. Because of the need to gather information on the student-hosting events in one place, we would like to provide Almanac to:
 * university students who are interested in student-hosting events
 * event organizers who want to post their events.
-
 Initially, Almanac will only target Seoul National University students. This service will later expand to other universities.
 
 ## Competitive Landscape
@@ -26,11 +25,11 @@ Initially, Almanac will only target Seoul National University students. This ser
 
 ## User Stories
 ### Story #1: Sign up
-Feature: Sign up (make a new account)
-Actors: SNU students
-Precondition: User has not created an account with the university email
-Trigger: User accesses the main page
-Scenario:
+* Feature: Sign up (make a new account)
+* Actors: SNU students
+* Precondition: User has not created an account with the university email
+* Trigger: User accesses the main page
+* Scenario:
 The main page shows a form for university and email.
 A user chooses a university from a dropdown menu, writes the university email address and clicks a sign up button.
 The page shows a text, “The link for signing up is sent to your email”. The user gets verification mail through his/her email.
@@ -38,29 +37,29 @@ The user clicks a link in the mail which redirects to sign up page.
 The sign up page shows a form for ID, password, password confirmation, name, and department and a link to terms of service.
 The user fills out the forms and clicks the submit button.
 The user becomes logged in and is redirected to the public calendar page.
-Exception:
+* Exception:
 The user does not choose a university.
 The email has a different domain compared to the chosen university.
 The email does not exist. 
 The user puts an already existing ID.
 The user does not fill all forms in the sign up page.
 Values in Password and Password confirmation are different.
-Acceptance Test:
+* Acceptance Test:
 Given the user has chosen “Seoul National University” and written “example@snu.ac.kr” in an email address form 				When the user clicks sign up button			         			Then the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to “example@snu.ac.kr”.
 Given the user has given ID not already taken, same password to password and password confirmation, name, department to create an account		 When the user clicks a submit button 						Then the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
 ### Story #2: Sign in
-Feature: Sign in
-Actors: SNU students
-Precondition: User who has an account has not signed in yet
-Trigger: User accesses the main page
-Scenario:
+* Feature: Sign in
+* Actors: SNU students
+* Precondition: User who has an account has not signed in yet
+* Trigger: User accesses the main page
+* Scenario:
 The main page shows a form for ID and password.
 The user fills out ID and password and clicks the sign in button. 
 The user becomes logged in and is redirected to the public calendar page.
-Exception:
+* Exception:
 There is no user matching the provided ID and password.
 The user does not fill ID or password.
-Acceptance Test:
+* Acceptance Test:
 Given the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										When the user clicks sign in button			         			Then the user should be logged in with the corresponding account and redirected to the public calendar page.
 ### Story #3: Change password when forgotten
 Feature: Change password when the user forgets his/her own password
