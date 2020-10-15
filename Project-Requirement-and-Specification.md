@@ -639,11 +639,11 @@ Given the user “Park Jisung” who is an administrator of the group “Zero”
 * **3.4** My Page Preference
 ![My Page Preference](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.4%20setting%20-%20preference.jpg)
 * **4.1** Public Calendar Calendar View
-
+![Public Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.1%20public%20calendar%20main.jpg)
 * **4.2** Public Calendar Day
-
+![Public Calendar Day](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.2%20public%20calendar%20-%20day.jpg)
 * **4.3** Public Calendar List View
-
+![Public Calendar List View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20list.jpg)
 * **5.1** Details Page
 
 * **5.2** Details Page Modify
