@@ -62,34 +62,34 @@ The user does not fill ID or password.
 * Acceptance Test:
 Given the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										When the user clicks sign in button			         			Then the user should be logged in with the corresponding account and redirected to the public calendar page.
 ### Story #3: Change password when forgotten
-Feature: Change password when the user forgets his/her own password
-Actors: SNU students
-Precondition: User who has an account has not signed in yet
-Trigger: User clicks “Forgot Password?” link in the main page
-Scenario:
-The reset password page shows a form for ID and email.
-The user fills out the form and clicks the submit button.
-The email which contains the temporary new password is sent to the email.
-Exception:
-There is no user matching the provided ID and email.
-The user does not fill ID or email.
-Acceptance Test:
-Given the user has not logged in yet						When the user clicks “Forgot Password?” link in the main page 		Then the user should be redirected to reset password page.
-Given the user has created an account of which ID is “exampleid” and email is “example@snu.ac.kr” and filled out the form (“exampleid” and “example@snu.ac.kr” respectively) in the reset password page		When the user clicks the submit button 						Then the mail that contains temporary new password should be sent to “example@snu.ac.kr”
+* Feature: Change password when the user forgets his/her own password
+* Actors: SNU students
+* Precondition: User who has an account has not signed in yet
+* Trigger: User clicks “Forgot Password?” link in the main page
+* Scenario:
+  1. The reset password page shows a form for ID and email.
+  2. The user fills out the form and clicks the submit button.
+  3. The email which contains the temporary new password is sent to the email.
+* Exception:
+  1. There is no user matching the provided ID and email.
+  2. The user does not fill ID or email.
+* Acceptance Test:
+  1. Given the user has not logged in yet						When the user clicks “Forgot Password?” link in the main page 		Then the user should be redirected to reset password page.
+  2. Given the user has created an account of which ID is “exampleid” and email is “example@snu.ac.kr” and filled out the form (“exampleid” and “example@snu.ac.kr” respectively) in the reset password page		When the user clicks the submit button 						Then the mail that contains temporary new password should be sent to “example@snu.ac.kr”
 ### Story #4: Sign in as guest
-Feature: Sign in as guest
-Actors: Anyone interested in university events
-Precondition: User has not signed in yet
-Trigger: User clicks “Sign in as guest” link in the main page.
-Scenario:
-The sign in as a guest page shows a dropdown menu for university.
-The user chooses a university and clicks the sign in button. 
-The user becomes logged in as a guest and is redirected to the public calendar page of the chosen university.
-Exception:
-The user does not choose a university.
-Acceptance Test:
-Given the user has not been signed in yet					When the user clicks sign in as a guest button			         	         Then the user should be redirected to the sign in as a guest page.
-Given the user choose SNU from dropdown menu 				When the user clicks sign in button 						Then the user should be logged in as a guest and redirected to the public calendar page
+* Feature: Sign in as guest
+* Actors: Anyone interested in university events
+* Precondition: User has not signed in yet
+* Trigger: User clicks “Sign in as guest” link in the main page.
+* Scenario:
+  1. The sign in as a guest page shows a dropdown menu for university.
+  2. The user chooses a university and clicks the sign in button. 
+  3. The user becomes logged in as a guest and is redirected to the public calendar page of the chosen university.
+* Exception:
+  1. The user does not choose a university.
+* Acceptance Test:
+  1. Given the user has not been signed in yet					When the user clicks sign in as a guest button			         	         Then the user should be redirected to the sign in as a guest page.
+  2. Given the user choose SNU from dropdown menu 				When the user clicks sign in button 						Then the user should be logged in as a guest and redirected to the public calendar page
 ### Story #5: Log out
 Feature: Log out
 Actors: SNU students
@@ -625,12 +625,13 @@ Given the user who has signed in 						When the user fills out the form of repor
 ![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.3%20invalid%20sign%20up.jpg)
 * **1.2** Reset Password Page
 ![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.4%20reset%20password%20-%20valid.jpg)
+![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.5%20reset%20password%20-%20invalid.jpg)
 * **1.3** Sign in as Guest Page
 ![Sign in as Guest Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.6%20sign%20in%20as%20a%20guest.jpg)
 * **2.1** Sign up Page
 ![Sign up Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/2.%20sign%20up.jpg)
 * **3.1** My Page
-
+![My Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.1%20my%20page.jpg)
 * **3.2** My page Profile
 
 * **3.3** My Page Change password
