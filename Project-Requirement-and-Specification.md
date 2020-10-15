@@ -658,7 +658,28 @@ Initially, Almanac will only target Seoul National University students. This ser
   * **10.1** Report Page
 
 ### Relation of Pages
-
+| Page | Buttons |
+| --- | --- |
+| 1.1 | |
+| 1.2 | |
+| 1.3 | |
+| 1.4 | |
+| 2.1 | |
+| 2.2 | |
+| 2.3 | |
+| 2.4 | |
+| 3.1 | |
+| 3.2 | |
+| 4.1 | |
+| 4.2 | |
+| 5.1 | |
+| 6.1 | |
+| 7.1 | |
+| 8.1 | |
+| 9.1 | |
+| 9.2 | |
+| 9.3 | |
+| 10.1 | |
 
 ### Page Designs
 * **1.1** Home Page
