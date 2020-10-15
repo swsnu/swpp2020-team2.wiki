@@ -165,17 +165,17 @@ Acceptance Test:
 Given the user whose language is Korean and background color is white has signed in 										When the user chooses language as English and background color as green Then the user’s language should become English and background color should become green.
 ### Story #7: Public Calendar Page
 ### Story #7-1: Change view in Public Calendar 
-Feature: Change view in Public Calendar
-Actors: SNU students
-Precondition: User has signed in and is in the public calendar page
-Trigger: User signs in or clicks public calendar tab
-Scenario:
+* Feature: Change view in Public Calendar
+* Actors: SNU students
+* Precondition: User has signed in and is in the public calendar page
+* Trigger: User signs in or clicks public calendar tab
+* Scenario:
 The public calendar page shows “options” on the left, calendar in the middle and “Events of the Week” on the right.
 The user clicks “Calendar” button in the View menu on the left.
 The public calendar page shows events in Calendar view.
 The user clicks “List” button in the View menu on the left.
 The public calendar page shows events in List view. like bring
-Acceptance Test:
+* Acceptance Test:
 Given the user is in Calendar view                                                               When the user clicks the List view                                                                Then the user should see the List view of the public calendar
 Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the public calendar
 ### Story #7-2: Change month in Public Calendar 
@@ -577,18 +577,18 @@ The join application is rejected.
 Acceptance Test: 
 Given the user who is an administrator of the group which has two join applications from “Park Jisung” and “Son Heungmin”				When the user clicks “accept” button for “Park Jisung” and “reject” button for “Son Heungmin”				 					Then only “Park Jisung” should become a member of the group.
 ### Story #12-4: Authorization for administrator
-Feature: Make members administrators
-Actors: SNU students
-Precondition: User is a king of the group.
-Trigger: User clicks the Manage members tab in the group setting page
-Scenario:
+* Feature: Make members administrators
+* Actors: SNU students
+* Precondition: User is a king of the group.
+* Trigger: User clicks the Manage members tab in the group setting page
+* Scenario:
 The user clicks the Manage members tab in the group setting page.
 The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
 The user clicks “Administrator” button of a member who is not an administrator.
 The corresponding user becomes an administrator.
 The user clicks “Administrator” button of a member who is an administrator.
 The corresponding user is not an administrator anymore.
-Acceptance Test: 
+* Acceptance Test: 
 Given the user who is a king of the group “Zero” of which members includes an administrator “Park Jisung” and a normal member “Son Heungmin”	When the user clicks “administrator” buttons of both members		Then “Park Jisung” should be a normal member and “Son Heungmin” should be an administrator of the group.
 ### Story #12-5: Change privacy
 Feature: Change privacy settings
@@ -618,47 +618,47 @@ Acceptance Test:
 Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
 
 ## User Interface Requirements
-1.1 Home Page
+* 1.1 Home Page
 
-1.2 Reset Password Page
+* 1.2 Reset Password Page
 
-1.3 Sign in as Guest Page
+* 1.3 Sign in as Guest Page
 
-2.1 Sign up Page
+* 2.1 Sign up Page
 
-3.1 My Page
+* 3.1 My Page
 
-3.2 My page Profile
+* 3.2 My page Profile
 
-3.3 My Page Change password
+* 3.3 My Page Change password
 
-3.4 My Page Preference
+* 3.4 My Page Preference
 
-4.1 Public Calendar Calendar View
+* 4.1 Public Calendar Calendar View
 
-4.2 Public Calendar Day
+* 4.2 Public Calendar Day
 
-4.3 Public Calendar List View
+* 4.3 Public Calendar List View
 
-5.1 Details Page
+* 5.1 Details Page
 
-5.2 Details Page Modify
+* 5.2 Details Page Modify
 
-6.1 Private Calendar Calendar View
+* 6.1 Private Calendar Calendar View
 
-7.1 Group Search Page View Groups
+* 7.1 Group Search Page View Groups
 
-7.2 Group Search Page Search Groups
+* 7.2 Group Search Page Search Groups
 
-8.1 Group Details Page
+* 8.1 Group Details Page
 
-9.1 Create Group Page
+* 9.1 Create Group Page
 
-9.2 Group Setting Page Modify Profile
+* 9.2 Group Setting Page Modify Profile
 
-9.3 Group Setting Page Manage Members
+* 9.3 Group Setting Page Manage Members
 
-9.4 Group Setting Page Privacy
+* 9.4 Group Setting Page Privacy
 
-10.1 Report Page
+* 10.1 Report Page
 
