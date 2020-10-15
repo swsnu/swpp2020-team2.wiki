@@ -626,37 +626,35 @@ Initially, Almanac will only target Seoul National University students. This ser
 
 ## User Interface Requirements
 ### Pages
-* **1** Home Page
+* **1** Sign in/up
   * **1.1** Home Page
   * **1.2** Reset Password Page
   * **1.3** Sign in as Guest Page
-* **2** Sign up Page
-  * **2.1** Sign up Page
-* **3** My Page
-  * **3.1** My Page
-  * **3.2** My Page Profile
-  * **3.3** My Page Change password
-  * **3.4** My Page Preference
-* **4** Public Calendar Page
-  * **4.1** Public Calendar Page Calendar View
-  * **4.2** Public Calendar Page Day
-  * **4.3** Public Calendar Page List View
-* **5** Details Page
-  * **5.1** Details Page
-  * **5.2** Details Page Modify
-* **6** Private Calendar Page
-  * **6.1** Private Calendar Page Calendar View
-* **7** Group Search Page
-  * **7.1** Group Search Page View Groups
-  * **7.2** Group Search Page Search Groups
-* **8** Group Details Page
-  * **8.1** Group Details Page
-* **9** Create Setting Page
-  * **9.1** Create Group Page
-  * **9.2** Group Setting Page Modify Profile
-  * **9.3** Group Setting Page Manage Members
-  * **9.4** Group Setting Page Privacy
-* **10** Report Page
+  * **1.4** Sign up Page
+* **2** My
+  * **2.1** My Page
+  * **2.2** My Profile Page
+  * **2.3** My Change password Page
+  * **2.4** My Preference Page
+* **3** Public Calendar
+  * **3.1** Public Calendar Calendar View Page
+  * **3.2** Public Calendar List View Page
+* **4** Details
+  * **4.1** Details Page
+  * **4.2** Details Modify Page
+* **5** Private Calendar
+  * **5.1** Private Calendar Calendar View Page
+* **6** Group Search
+  * **6.1** Group Search Page
+* **7** Group Details
+  * **7.1** Group Details Page
+* **8** Create Setting Page
+  * **8.1** Create Group Page
+* **9** Create Setting
+  * **9.1** Group Setting Modify Profile Page
+  * **9.2** Group Setting Manage Members Page
+  * **9.3** Group Setting Privacy Page
+* **10** Report
   * **10.1** Report Page
 
 ### Relation of Pages
