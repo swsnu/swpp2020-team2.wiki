@@ -478,18 +478,18 @@ Given the group “Zero” of which description is “this is automated driving 
 Given the group “Zero” of which description is “Everyone come for waffles”, and the group “wafflestudio” of which description is “this is an app dev club”, and the group “HIS” of which description is “the dance club one”             When the user searches “waffle” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
 ### Story #11: Group Details Page
 ### Story #11-1: View group details
-Feature: Shows details of groups
-Actors: SNU students
-Precondition: User has signed in and is in the group tab
-Trigger: User clicks a group in the group home page or the group search page.
-Scenario:
-The user clicks a group in the group home page or the group search page.
-The user is redirected to the group detail page of the group.
-The group detail page shows group name, description, profile image, calendar, members, upcoming events, and Setting, Like/Unlike, Notification, Join, Report buttons.
-Exception:
-The group’s privacy setting does not accept the user to see group members.
-Acceptance Test:  
-Given the group “Zero” of which description is “This is zero”, profile image is “Zero.jpg”, members are “Son Heungmin”, “Park Jisung”, and events are “Car Seminar” and “Robot Seminar”							When the user clicks the group “Zero”	 					Then the details of the group should be displayed.
+* Feature: Shows details of groups
+* Actors: SNU students
+* Precondition: User has signed in and is in the group tab
+* Trigger: User clicks a group in the group home page or the group search page.
+* Scenario:
+  1. The user clicks a group in the group home page or the group search page.
+  2. The user is redirected to the group detail page of the group.
+  3. The group detail page shows group name, description, profile image, calendar, members, upcoming events, and Setting, Like/Unlike, Notification, Join, Report buttons.
+* Exception:
+  1. The group’s privacy setting does not accept the user to see group members.
+* Acceptance Test:  
+  1. Given the group “Zero” of which description is “This is zero”, profile image is “Zero.jpg”, members are “Son Heungmin”, “Park Jisung”, and events are “Car Seminar” and “Robot Seminar”							When the user clicks the group “Zero”	 					Then the details of the group should be displayed.
 ### Story #11-2: Join group
 Feature: Join a group
 Actors: SNU students
@@ -501,35 +501,35 @@ The join application is sent to the group.
 Acceptance Test:
 Given a group “Zero” and the user who is not a member of the group “Zero”                                            When the user clicks the “join” button of the group detail page of “Zero”		Then the join application is sent to the group “Zero”.
 ### Story #11-3: Like/Unlike group
-Feature: Like/Unlike a group
-Actors: SNU students
-Precondition: User has signed in
-Trigger: User is in the group detail page of a group and clicks the Like/Unlike button.
-Scenario:
-The user, who has not liked the group, clicks “like” button of the group.
-The user’s like is saved and the like count of the group increases by one.
-The user, who has liked the group, clicks “unlike” button of the group.
-The user’s unlike is saved and the like count of the group decreases by one.
-Exception:
-The user has signed in as a guest.
-Acceptance Test:
-Given a group whose like count is three, and the user who has not liked the group yet                                            						When the user clicks “like” button of the group 					Then the user’s like should be saved and the like count of the group should be four.
-Given an group whose like count is four, and the user who has liked the group When the user clicks “unlike” button of the group 				Then the user’s unlike should be saved and the like count of the group should be three.
+* Feature: Like/Unlike a group
+* Actors: SNU students
+* Precondition: User has signed in
+* Trigger: User is in the group detail page of a group and clicks the Like/Unlike button.
+* Scenario:
+  1. The user, who has not liked the group, clicks “like” button of the group.
+  2. The user’s like is saved and the like count of the group increases by one.
+  3. The user, who has liked the group, clicks “unlike” button of the group.
+  4. The user’s unlike is saved and the like count of the group decreases by one.
+* Exception:
+  1. The user has signed in as a guest.
+* Acceptance Test:
+  1. Given a group whose like count is three, and the user who has not liked the group yet                                            						When the user clicks “like” button of the group 					Then the user’s like should be saved and the like count of the group should be four.
+  2. Given an group whose like count is four, and the user who has liked the group When the user clicks “unlike” button of the group 				Then the user’s unlike should be saved and the like count of the group should be three.
 ### Story #11-4: Group Notification
 * Feature: Get or Do not get notifications from the group
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User is in the group detail page of a group and clicks the Notify/Unnotify button.
 * Scenario:
-The user, who has not gotten notifications from the group, clicks the Notify button of the group.
-The user gets notifications from the group and the notification count of the group increases by one.
-The user, who has not gotten notifications from the group, clicks the Unnotify button of the group.
-The user stops getting notifications from the group and the notification count of the group decreases by one.
+  1. The user, who has not gotten notifications from the group, clicks the Notify button of the group.
+  2. The user gets notifications from the group and the notification count of the group increases by one.
+  3. The user, who has not gotten notifications from the group, clicks the Unnotify button of the group.
+  4. The user stops getting notifications from the group and the notification count of the group decreases by one.
 * Exception:
-The user has signed in as a guest.
+  1. The user has signed in as a guest.
 * Acceptance Test:
-Given the user who does not get notification from the group “Zero” of which notification count is 3  			                                                   When the user clicks the notify button of the group and the group post an event											Then the notification count of the group should be 4 and the user gets notified about the event.
-Given the user who gets notification from the group “Zero” of which notification count is 4                                                                                      When the user clicks the unnotify button of the group and the group post an event											Then the notification count of the group should be 3 and the user does not get notified about the event.
+  1. Given the user who does not get notification from the group “Zero” of which notification count is 3  			                                                   When the user clicks the notify button of the group and the group post an event											Then the notification count of the group should be 4 and the user gets notified about the event.
+  2. Given the user who gets notification from the group “Zero” of which notification count is 4                                                                                      When the user clicks the unnotify button of the group and the group post an event											Then the notification count of the group should be 3 and the user does not get notified about the event.
 ### Story #12: Group Setting Page
 ### Story #12-1: Create group
 * Feature: Creates new group
@@ -554,10 +554,10 @@ Given the user who gets notification from the group “Zero” of which notifica
 * Precondition: User has signed in and is a member of the group
 * Trigger: User clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
 * Scenario:
-The user clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
-The Profile tab of the group setting page shows current group name, description and profile image.
-The user modifies some details of the group and clicks the Complete button.
-The modification is saved.
+  1. The user clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
+  2. The Profile tab of the group setting page shows current group name, description and profile image.
+  3. The user modifies some details of the group and clicks the Complete button.
+  4. The modification is saved.
 * Exception:
   1. The user leaves blank in the group name. 
 * Acceptance Test: 
@@ -618,7 +618,10 @@ Given the user “Park Jisung” who is an administrator of the group “Zero”
   1. Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
 
 ## User Interface Requirements
-### Buttons
+### Relation of Pages
+
+
+### Page Designs
 * **1.1** Home Page
 ![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.1%20home.jpg)
 ![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.2%20valid%20sign%20up.jpg)
