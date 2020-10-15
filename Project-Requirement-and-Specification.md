@@ -25,7 +25,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **Google calendar** is a calendar service with many users due to the popularity of Google and Android. It provides many functions such as sharing events through calendars. The sharing function is mainly for individual-individual interactions, so it does not fit to advertising university events to all students.
 
 ## User Stories
-Story #1: Sign up
+### Story #1: Sign up
 Feature: Sign up (make a new account)
 Actors: SNU students
 Precondition: User has not created an account with the university email
@@ -48,7 +48,7 @@ Values in Password and Password confirmation are different.
 Acceptance Test:
 Given the user has chosen “Seoul National University” and written “example@snu.ac.kr” in an email address form 				When the user clicks sign up button			         			Then the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to “example@snu.ac.kr”.
 Given the user has given ID not already taken, same password to password and password confirmation, name, department to create an account		 When the user clicks a submit button 						Then the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
-Story #2: Sign in
+### Story #2: Sign in
 Feature: Sign in
 Actors: SNU students
 Precondition: User who has an account has not signed in yet
@@ -62,7 +62,7 @@ There is no user matching the provided ID and password.
 The user does not fill ID or password.
 Acceptance Test:
 Given the user has created an account of which ID is “exampleid”, password is “examplepw” and filled out the form (“exampleid” and “examplepw” respectively)										When the user clicks sign in button			         			Then the user should be logged in with the corresponding account and redirected to the public calendar page.
-Story #3: Change password when forgotten
+### Story #3: Change password when forgotten
 Feature: Change password when the user forgets his/her own password
 Actors: SNU students
 Precondition: User who has an account has not signed in yet
@@ -77,7 +77,7 @@ The user does not fill ID or email.
 Acceptance Test:
 Given the user has not logged in yet						When the user clicks “Forgot Password?” link in the main page 		Then the user should be redirected to reset password page.
 Given the user has created an account of which ID is “exampleid” and email is “example@snu.ac.kr” and filled out the form (“exampleid” and “example@snu.ac.kr” respectively) in the reset password page		When the user clicks the submit button 						Then the mail that contains temporary new password should be sent to “example@snu.ac.kr”
-Story #4: Sign in as guest
+### Story #4: Sign in as guest
 Feature: Sign in as guest
 Actors: Anyone interested in university events
 Precondition: User has not signed in yet
@@ -91,7 +91,7 @@ The user does not choose a university.
 Acceptance Test:
 Given the user has not been signed in yet					When the user clicks sign in as a guest button			         	         Then the user should be redirected to the sign in as a guest page.
 Given the user choose SNU from dropdown menu 				When the user clicks sign in button 						Then the user should be logged in as a guest and redirected to the public calendar page
-Story #5: Log out
+### Story #5: Log out
 Feature: Log out
 Actors: SNU students
 Precondition: User has signed in
@@ -100,8 +100,8 @@ Scenario:
 The user is logged out and redirected to the main page.
 Acceptance Test:
 Given the user has signed in 							When the user clicks “Log out” button						 then the user is logged out and redirected to the main page.
-Story #6: My Page
-Story #6-1: See My Page
+### Story #6: My Page
+### Story #6-1: See My Page
 Feature: See My page
 Actors: SNU students
 Precondition: User has signed in
@@ -119,7 +119,7 @@ Given the user has signed in 							When the user clicks “My page” button fr
 Given the user has signed in 							When the user clicks a Profile tab in my page	 				Then my page should display name, ID, university, department, and email.
 Given the user has signed in 							When the user clicks a Change password tab in my page	 		Then my page should display a form for current password, new password, confirm new password.
 Given the user has signed in 							When the user clicks a Preference tab in my page		 		Then my page should display a dropdown menu for language and buttons for background color.
-Story #6-2: Modify Profile
+### Story #6-2: Modify Profile
 Feature: Modify Profile
 Actors: SNU students
 Precondition: User has signed in
@@ -134,7 +134,7 @@ Acceptance Test:
 Given the user has signed in 							When the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button 								Then the user’s name should become “Park Jisung” 	
 Given the user has signed in 							When the user modify profile image from an apple image to an orange image and clicks the “Complete” button 							Then the user’s profile image should become an orange image.	
 Given the user has signed in 							When the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button 			Then the user’s department should become Mathematical Sciences.
-Story #6-3: Change password
+### Story #6-3: Change password
 Feature: Change password
 Actors: SNU students
 Precondition: User has signed in and is in the My page
@@ -151,7 +151,7 @@ Values in New password and New password confirmation are different.
 Values in Current password and New password are same.
 Acceptance Test:
 Given the user whose password is “examplepw” has signed in 		When the user fills out the form in Change Password tab (“examplepw”, “examplepw2”, “examplepw2” respectively)					Then the user’s password should become “examplepw2”.
-Story #6-4: Change Preferences
+### Story #6-4: Change Preferences
 Feature: Change preferences
 Actors: SNU students
 Precondition: User has signed in and is in the My page
@@ -164,8 +164,8 @@ The user clicks the “Complete” button.
 The modification is saved.
 Acceptance Test:
 Given the user whose language is Korean and background color is white has signed in 										When the user chooses language as English and background color as green Then the user’s language should become English and background color should become green.
-Story #7: Public Calendar Page
-Story #7-1: Change view in Public Calendar 
+### Story #7: Public Calendar Page
+### Story #7-1: Change view in Public Calendar 
 Feature: Change view in Public Calendar
 Actors: SNU students
 Precondition: User has signed in and is in the public calendar page
@@ -179,7 +179,7 @@ The public calendar page shows events in List view. like bring
 Acceptance Test:
 Given the user is in Calendar view                                                               When the user clicks the List view                                                                Then the user should see the List view of the public calendar
 Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the public calendar
-Story #7-2: Change month in Public Calendar 
+### Story #7-2: Change month in Public Calendar 
 Feature: Change month in Public Calendar
 Actors: SNU students
 Precondition: User has signed in and is in the Calendar view of the public calendar page
@@ -202,7 +202,7 @@ Given the user is in Calendar view which shows September, 2020                  
 Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
 Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
 Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
-Story #7-3: Filtering in Public Calendar
+### Story #7-3: Filtering in Public Calendar
 Feature: Filter in Public Calendar
 Actors: SNU students
 Precondition: User has signed in and is in the Public Calendar page.
@@ -230,7 +230,7 @@ Given the user liked the group “Zero” but not “UPnL” and two events are 
 Given the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “my” option in Group form 				Then only the former event should be displayed.
 Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
 Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
-Story #7-4: Sorting in Public Calendar 
+### Story #7-4: Sorting in Public Calendar 
 Feature: Sort in Public Calendar
 Actors: SNU students
 Precondition: User has signed in and is in the Public Calendar page.
@@ -250,7 +250,7 @@ Given three events A, B, C, whose dates are respectively 21st September 2020, 30
 Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
 Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
 Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
-Story #7-5: Date in Public Calendar
+### Story #7-5: Date in Public Calendar
 Feature: Shows all events in a specific date in Public Calendar
 Actors: SNU students
 Precondition: User has signed in and is in the Calendar view of the Public Calendar tab.
