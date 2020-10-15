@@ -306,16 +306,16 @@ Given the user is in List view 	                                                
 * Precondition: User has signed in and is a member of at least one group that has posted an event.
 * Trigger: User is in the event detail page of an event posted by the user’s group and clicks the “edit” button.
 * Scenario:
-The user clicks the Edit button.
-The user is redirected to the upload event page.
-The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
-The user modifies some detail of the event except the group.
-The user clicks the Save button.
-The modification is saved.
+  1. The user clicks the Edit button.
+  2. The user is redirected to the upload event page.
+  3. The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
+  4. The user modifies some detail of the event except the group.
+  5. The user clicks the Save button.
+  6. The modification is saved.
 * Exception:
   1. The user does not fill out one of the following: title, category, and date. 
 * Acceptance Test:
-  1. Given the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00-17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	When the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00-19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											Then the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+  1. **Given** the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00-17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	**When** the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00-19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											**Then** the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-4: Like/Unlike event
 * Feature: Like/Unlike an event
 * Actors: SNU observers
@@ -426,33 +426,33 @@ Then the user should see the List view of the private calendar
 * Precondition: User is signed in, not as a guest, and is in the Calendar view of the Private Calendar tab.
 * Trigger: User clicks a date in the calendar view of the private calendar page.
 * Scenario:
-The modal window shows the list of events of the chosen date maintaining filtering and sorting options. Each event has buttons for like/unlike, unbring and report. Like and bring buttons have numbers to show how many liked/brought the events.
-The user, who has not liked the event, clicks “like” button of the event.
-The user’s like is saved and the like count of the event increases by one.
-The user, who has liked the event, clicks “unlike” button of the event.
-The user’s unlike is saved and the like count of the event decreases by one.
-The user, who has brought the event, clicks “unbring” button of the event.
-The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
+  1. The modal window shows the list of events of the chosen date maintaining filtering and sorting options. Each event has buttons for like/unlike, unbring and report. Like and bring buttons have numbers to show how many liked/brought the events.
+  2. The user, who has not liked the event, clicks “like” button of the event.
+  3. The user’s like is saved and the like count of the event increases by one.
+  4. The user, who has liked the event, clicks “unlike” button of the event.
+  5. The user’s unlike is saved and the like count of the event decreases by one.
+  6. The user, who has brought the event, clicks “unbring” button of the event.
+  7. The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
 * Acceptance Test: 
-Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
-Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
-Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
-Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved, which eliminates the event from the private calendar, and the bring count of the event should be 6.
+  1. Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
+  2. Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
+  3. Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
+  4. Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved, which eliminates the event from the private calendar, and the bring count of the event should be 6.
 ### Story #9-6: Bring/Unbring event
 * Feature: Bring/Unbring an event
 * Actors: SNU observers
 * Precondition: User has signed
 * Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks bring/unbring button.
 * Scenario:
-The user, who has not brought the event, clicks “bring” button of the event.
-The bring count of the event increases by one and the event is brought to the user’s private calendar.
-The user, who has brought the event, clicks “unbring” button of the event.
-The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
+  1. The user, who has not brought the event, clicks “bring” button of the event.
+  2. The bring count of the event increases by one and the event is brought to the user’s private calendar.
+  3. The user, who has brought the event, clicks “unbring” button of the event.
+  4. The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
 * Exception:
-The user has signed in as a guest.
+  1. The user has signed in as a guest.
 * Acceptance Test:
-Given an event whose bring count is 6, and the user who has not brought the event 						               				When the user clicks “bring” button of the event 				Then the user’s bring should be saved and the bring count of the event should be 7.
-Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
+  1. **Given** an event whose bring count is 6, and the user who has not brought the event 						               				**When** the user clicks “bring” button of the event 				**Then** the user’s bring should be saved and the bring count of the event should be 7.
+  2. **Given** an event whose bring count is 7, and the user who has brought the event 											**When** the user clicks “unbring” button of the event 				**Then** the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #10: Group Search Page
 ### Story #10-1: View Groups
 * Feature: Shows groups
@@ -464,7 +464,7 @@ Given an event whose bring count is 7, and the user who has brought the event 		
   2. The user is redirected to the group search page.
   3. The group search page shows search input bar, My Groups, Liked Groups, Other Recommended Groups, and Create group button.
 * Acceptance Test: 
-  1. Given the user is a member of group “UPnL”  and liked the group, and is a member of group “Zero” but did not like the group, and is not a member of “wafflestudio” but liked the group, and is not a member of “HIS” and not liked the group										When the user clicks the group tab	 					Then the user should be redirected to the group home page and the group home page should show “UPnL” and “Zero” in My Groups, “UPnL” and “wafflestudio” in Liked Groups and “HIS” in Other Recommended Groups.
+  1. **Given** the user is a member of group “UPnL”  and liked the group, and is a member of group “Zero” but did not like the group, and is not a member of “wafflestudio” but liked the group, and is not a member of “HIS” and not liked the group										**When** the user clicks the group tab	 					**Then** the user should be redirected to the group home page and the group home page should show “UPnL” and “Zero” in My Groups, “UPnL” and “wafflestudio” in Liked Groups and “HIS” in Other Recommended Groups.
 ### Story #10-2: Search Groups
 * Feature: Search groups
 * Actors: SNU students
@@ -475,8 +475,8 @@ Given an event whose bring count is 7, and the user who has brought the event 		
   2. The user is redirected to the group search page.
   3. The group search page shows the groups of which title or description includes all of the words.
 * Acceptance Test: 
-  1. Given the group “Zero” of which description is “this is automated driving club”, and the group “wafflestudio” of which description is “this is wafflestudio zero”, and the group “HIS” of which description is “the dance club one”   When the user searches “zero” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
-  2. Given the group “Zero” of which description is “Everyone come for waffles”, and the group “wafflestudio” of which description is “this is an app dev club”, and the group “HIS” of which description is “the dance club one”             When the user searches “waffle” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
+  1. **Given** the group “Zero” of which description is “this is automated driving club”, and the group “wafflestudio” of which description is “this is wafflestudio zero”, and the group “HIS” of which description is “the dance club one”   **When** the user searches “zero” in the search bar	 	 		**Then** the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
+  2. **Given** the group “Zero” of which description is “Everyone come for waffles”, and the group “wafflestudio” of which description is “this is an app dev club”, and the group “HIS” of which description is “the dance club one”             **When** the user searches “waffle” in the search bar	 	 		**Then** the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
 ### Story #11: Group Details Page
 ### Story #11-1: View group details
 * Feature: Shows details of groups
@@ -492,15 +492,15 @@ Given an event whose bring count is 7, and the user who has brought the event 		
 * Acceptance Test:  
   1. Given the group “Zero” of which description is “This is zero”, profile image is “Zero.jpg”, members are “Son Heungmin”, “Park Jisung”, and events are “Car Seminar” and “Robot Seminar”							When the user clicks the group “Zero”	 					Then the details of the group should be displayed.
 ### Story #11-2: Join group
-Feature: Join a group
-Actors: SNU students
-Precondition: User has signed in and is not a member of the group
-Trigger: User is in the group detail page of a group and clicks the Join button.
-Scenario:
-The user clicks “join” button of the group.
-The join application is sent to the group.
-Acceptance Test:
-Given a group “Zero” and the user who is not a member of the group “Zero”                                            When the user clicks the “join” button of the group detail page of “Zero”		Then the join application is sent to the group “Zero”.
+* Feature: Join a group
+* Actors: SNU students
+* Precondition: User has signed in and is not a member of the group
+* Trigger: User is in the group detail page of a group and clicks the Join button.
+* Scenario:
+  1. The user clicks “join” button of the group.
+  2. The join application is sent to the group.
+* Acceptance Test:
+  1. **Given** a group “Zero” and the user who is not a member of the group “Zero”                                            **When** the user clicks the “join” button of the group detail page of “Zero”		**Then** the join application is sent to the group “Zero”.
 ### Story #11-3: Like/Unlike group
 * Feature: Like/Unlike a group
 * Actors: SNU students
@@ -529,8 +529,8 @@ Given a group “Zero” and the user who is not a member of the group “Zero�
 * Exception:
   1. The user has signed in as a guest.
 * Acceptance Test:
-  1. Given the user who does not get notification from the group “Zero” of which notification count is 3  			                                                   When the user clicks the notify button of the group and the group post an event											Then the notification count of the group should be 4 and the user gets notified about the event.
-  2. Given the user who gets notification from the group “Zero” of which notification count is 4                                                                                      When the user clicks the unnotify button of the group and the group post an event											Then the notification count of the group should be 3 and the user does not get notified about the event.
+  1. **Given** the user who does not get notification from the group “Zero” of which notification count is 3  			                                                   **When** the user clicks the notify button of the group and the group post an event											**Then** the notification count of the group should be 4 and the user gets notified about the event.
+  2. **Given** the user who gets notification from the group “Zero” of which notification count is 4                                                                                      **When** the user clicks the unnotify button of the group and the group post an event											**Then** the notification count of the group should be 3 and the user does not get notified about the event.
 ### Story #12: Group Setting Page
 ### Story #12-1: Create group
 * Feature: Creates new group
@@ -548,7 +548,7 @@ Given a group “Zero” and the user who is not a member of the group “Zero�
   2. The user does not fill out the group name.
   3. The group name already exists.
 * Acceptance Test:
-  1. Given the user has signed in not as a guest                                                             When the user fills out the group name, description, and profile image as “Example”, “This is example”, “example.jpg”					Then the new group should be created and the user should be redirected to the group detail page which shows as follows - group name : “Example”, description : “This is example”, profile image : “example.jpg”.
+  1. **Given** the user has signed in not as a guest                                                             **When** the user fills out the group name, description, and profile image as “Example”, “This is example”, “example.jpg”					**Then** the new group should be created and the user should be redirected to the group detail page which shows as follows - group name : “Example”, description : “This is example”, profile image : “example.jpg”.
 ### Story #12-2: Modify Profile
 * Feature: Modify Profile of the group
 * Actors: SNU students
