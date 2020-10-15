@@ -331,8 +331,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user has signed in as a guest.
 * Acceptance Test:
-  1. Given an event whose like count is three, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be four.
-  2. Given an event whose like count is four, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be three.
+  1. **Given** an event whose like count is three, and the user who has not liked the event yet                                            						**When** the user clicks “like” button of the event 					**Then** the user’s like should be saved and the like count of the event should be four.
+  2. **Given** an event whose like count is four, and the user who has liked the event **When** the user clicks “unlike” button of the event 				**Then** the user’s unlike should be saved and the like count of the event should be three.
 ### Story #9: Private Calendar Page
 ### Story #9-1: Change view in Private Calendar 
 * Feature: Change view in Private Calendar
@@ -346,9 +346,9 @@ Initially, Almanac will only target Seoul National University students. This ser
   4. The user clicks “List” button in the View menu on the left.
   5. The private calendar page shows events in List view.
 * Acceptance Test:
-  1. Given the user is in Calendar view                                                               When the user clicks the List view                                                                
-Then the user should see the List view of the private calendar
-  2. Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the private calendar
+  1. **Given** the user is in Calendar view                                                               **When** the user clicks the List view                                                                
+**Then** the user should see the List view of the private calendar
+  2. **Given** the user is in List view 	                                                              **When** the user clicks the Calendar view                                                                **Then** the user should see the Calendar view of the private calendar
 ### Story #9-2: Change month in Private Calendar 
 * Feature: Change month in Private Calendar
 * Actors: SNU students
