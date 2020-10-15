@@ -101,68 +101,68 @@ Acceptance Test:
 Given the user has signed in 							When the user clicks “Log out” button						 then the user is logged out and redirected to the main page.
 ### Story #6: My Page
 ### Story #6-1: See My Page
-Feature: See My page
-Actors: SNU students
-Precondition: User has signed in
-Trigger: User clicks “My page” button from the profile menu
-Scenario:
-My page shows three tabs, Profile, Change password, Preference. As “Profile” is chosen as default, my page shows name, ID, university, department, and email.
-The user clicks a Change password tab.
-My page shows a form for current password, new password, confirm new password.
-The user clicks a Preferences tab.
-My page shows a dropdown menu for language and buttons for background color.
-The user clicks a Profile tab.
-My page shows name, ID, university, department, and email (again).
-Acceptance Test:
-Given the user has signed in 							When the user clicks “My page” button from the profile menu 		Then the user should be redirected to my page and “Profile” should be chosen as default.
-Given the user has signed in 							When the user clicks a Profile tab in my page	 				Then my page should display name, ID, university, department, and email.
-Given the user has signed in 							When the user clicks a Change password tab in my page	 		Then my page should display a form for current password, new password, confirm new password.
-Given the user has signed in 							When the user clicks a Preference tab in my page		 		Then my page should display a dropdown menu for language and buttons for background color.
+* Feature: See My page
+* Actors: SNU students
+* Precondition: User has signed in
+* Trigger: User clicks “My page” button from the profile menu
+* Scenario:
+  1. My page shows three tabs, Profile, Change password, Preference. As “Profile” is chosen as default, my page shows name, ID, university, department, and email.
+  2. The user clicks a Change password tab.
+  3. My page shows a form for current password, new password, confirm new password.
+  4. The user clicks a Preferences tab.
+  5. My page shows a dropdown menu for language and buttons for background color.
+  6. The user clicks a Profile tab.
+  7. My page shows name, ID, university, department, and email (again).
+* Acceptance Test:
+  1. Given the user has signed in 							When the user clicks “My page” button from the profile menu 		Then the user should be redirected to my page and “Profile” should be chosen as default.
+  2. Given the user has signed in 							When the user clicks a Profile tab in my page	 				Then my page should display name, ID, university, department, and email.
+  3. Given the user has signed in 							When the user clicks a Change password tab in my page	 		Then my page should display a form for current password, new password, confirm new password.
+  4. Given the user has signed in 							When the user clicks a Preference tab in my page		 		Then my page should display a dropdown menu for language and buttons for background color.
 ### Story #6-2: Modify Profile
 * Feature: Modify Profile
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User clicks “My page” button from the profile menu or clicks “Profile” tab from My page
 * Scenario:
-The user modifies name or department, or profile image by clicking the pencil icon and choosing a new image.
-The user clicks the “Complete” button.
-The modification is saved.
+  1. The user modifies name or department, or profile image by clicking the pencil icon and choosing a new image.
+  2. The user clicks the “Complete” button.
+  3. The modification is saved.
 * Exception:
-The user leaves blank in name.
+  1. The user leaves blank in name.
 * Acceptance Test:
-Given the user has signed in 							When the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button 								Then the user’s name should become “Park Jisung” 	
-Given the user has signed in 							When the user modify profile image from an apple image to an orange image and clicks the “Complete” button 							Then the user’s profile image should become an orange image.	
-Given the user has signed in 							When the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button 			Then the user’s department should become Mathematical Sciences.
+  1. Given the user has signed in 							When the user modify name from “Son Heungmin” to “Park Jisung” and clicks the “Complete” button 								Then the user’s name should become “Park Jisung” 	
+  2. Given the user has signed in 							When the user modify profile image from an apple image to an orange image and clicks the “Complete” button 							Then the user’s profile image should become an orange image.	
+  3. Given the user has signed in 							When the user modify department from Computer Science and Engineering to Mathematical Sciences and clicks the “Complete” button 			Then the user’s department should become Mathematical Sciences.
 ### Story #6-3: Change password
 * Feature: Change password
 * Actors: SNU students
 * Precondition: User has signed in and is in the My page
 * Trigger: User clicks “Change password” tab from My page
 * Scenario:
-The page shows a form for the current password, new password, and confirm new password.
-The user fills the current password to the current password box and new password to both the new password and the confirm new password box.
-The user clicks the “Complete” button.
-The modification is saved.
+  1. The page shows a form for the current password, new password, and confirm new password.
+  2. The user fills the current password to the current password box and new password to both the new password and the confirm new password box.
+  3. The user clicks the “Complete” button.
+  4. The modification is saved.
 * Exception:
-The current password is not correct.
-New password or New password confirmation is blank.
-Values in New password and New password confirmation are different.
-Values in Current password and New password are same.
+  1. The current password is not correct.
+  2. New password or New password confirmation is blank.
+  3. Values in New password and New password confirmation are different.
+  4. Values in Current password and New password are same.
 * Acceptance Test:
-Given the user whose password is “examplepw” has signed in 		When the user fills out the form in Change Password tab (“examplepw”, “examplepw2”, “examplepw2” respectively)					Then the user’s password should become “examplepw2”.
+  1. Given the user whose password is “examplepw” has signed in 		When the user fills out the form in Change Password tab (“examplepw”, “examplepw2”, “examplepw2” respectively)					Then the user’s password should become “examplepw2”.
 ### Story #6-4: Change Preferences
 * Feature: Change preferences
 * Actors: SNU students
 * Precondition: User has signed in and is in the My page
 * Trigger: User clicks “Preference” tab from My page
 * Scenario:
-The page shows a form for language and background color.
-The user chooses language from a dropdown menu.
-The user chooses a background color.
-The user clicks the “Complete” button.
-The modification is saved.
+  1. The page shows a form for language and background color.
+  2. The user chooses language from a dropdown menu.
+  3. The user chooses a background color.
+  4. The user clicks the “Complete” button.
+  5. The modification is saved.
 * Acceptance Test:
-Given the user whose language is Korean and background color is white has signed in 										When the user chooses language as English and background color as green Then the user’s language should become English and background color should become green.
+  1. Given the user whose language is Korean and background color is white has signed in 										When the user chooses language as English and background color as green Then the user’s language should become English and background color should become green.
 ### Story #7: Public Calendar Page
 ### Story #7-1: Change view in Public Calendar 
 * Feature: Change view in Public Calendar
@@ -265,11 +265,11 @@ The bring count of the event increases by one and the event is brought to the us
 The user, who has brought the event, clicks “unbring” button of the event.
 The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
 * Acceptance Test: 
-Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
-Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
-Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
-Given an event whose bring count is 6, and the user who has not brought the event 						               				When the user clicks “bring” button of the event 				Then the user’s bring should be saved and the bring count of the event should be 7.
-Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
+  1. Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
+  2. Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
+  3. Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
+  4. Given an event whose bring count is 6, and the user who has not brought the event 						               				When the user clicks “bring” button of the event 				Then the user’s bring should be saved and the bring count of the event should be 7.
+  5. Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #8: Details Page
 ### Story #8-1: See event details
 * Feature: See details of events
@@ -277,29 +277,29 @@ Given an event whose bring count is 7, and the user who has brought the event 		
 * Precondition: User has signed in
 * Trigger: User clicks the event in the list view or date modal window or events of the week of the public calendar page.
 * Scenario:
-The user clicks the event.
-The user is redirected to an event detail page.
-The event detail page shows title, category, group, place, date, time, content, image, tag, and the last editor of the event and like/unlike, bring/unbring, report buttons.
+  1. The user clicks the event.
+  2. The user is redirected to an event detail page.
+  3. The event detail page shows title, category, group, place, date, time, content, image, tag, and the last editor of the event and like/unlike, bring/unbring, report buttons.
 * Acceptance Test: 
-Given the user who has signed in	 and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”			                         When the user clicks the event A					                         Then the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
+  1. Given the user who has signed in	 and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”			                         When the user clicks the event A					                         Then the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00~19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-2: Post new event
 * Feature: Posts new event in Public Calendar
 * Actors: SNU event hosts
 * Precondition: User has signed in and is a member of at least one group
 * Trigger: User clicks Post Button in the calendar/list view or date modal window of the public calendar page.
 * Scenario:
-The user clicks Post Button.
-The user is redirected to an upload event page.
-The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
-The user fills the form. The category and group form is a dropdown menu so that the user can only choose valid options.
-The user clicks the Save button.
-The new event is saved.
-The user is redirected to the saved event’s detail page.
-The new event is displayed in the public calendar.
+  1. The user clicks Post Button.
+  2. The user is redirected to an upload event page.
+  3. The upload event page shows a form for title, category, group, place, date, time, content, image, tag.
+  4. The user fills the form. The category and group form is a dropdown menu so that the user can only choose valid options.
+  5. The user clicks the Save button.
+  6. The new event is saved.
+  7. The user is redirected to the saved event’s detail page.
+  8. The new event is displayed in the public calendar.
 * Exception:
-The user does not fill out one of the following: title, category, group, and date. 
+  1. The user does not fill out one of the following: title, category, group, and date. 
 * Acceptance Test: 
-Given the user “Son Heungmin” who is a member of group “Zero”               When the user fills out the form(title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020) and clicks Post button 	           Then the user should be redirected to the new event’s detail page and the event should be displayed in the public calendar and the detail of event should be as follows - title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020, last editor : “Son Heungmin”.
+  1. Given the user “Son Heungmin” who is a member of group “Zero”               When the user fills out the form(title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020) and clicks Post button 	           Then the user should be redirected to the new event’s detail page and the event should be displayed in the public calendar and the detail of event should be as follows - title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020, last editor : “Son Heungmin”.
 ### Story #8-3: Edit event
 * Feature: Edit a detail of an event
 * Actors: SNU event hosts
