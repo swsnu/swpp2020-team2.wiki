@@ -1,12 +1,12 @@
 # Welcome to the swpp2020-team2 wiki!
 
-**Our project is Almanac, university events promotion and scheduling website**
+**Almanac, University Events Promotion and Scheduling Service**
 
 ### Team member:
-Kim Jaewoo
-Shin Dongmin
-Oh Seungtaek
-Lee Raegeon
+* Kim Jaewoo
+* Shin Dongmin
+* Oh Seungtaek
+* Lee Raegeon
 
 ## Proposal
 [Proposal](https://github.com/swsnu/swpp2020-team2/wiki/Proposal)
