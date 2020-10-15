@@ -618,5 +618,48 @@ The user leaves blank in the reason for reporting.
 Acceptance Test: 
 Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
 
-
 ## User Interface Requirements
+1.1 Home Page
+
+1.2 Reset Password Page
+
+1.3 Sign in as Guest Page
+
+2.1 Sign up Page
+
+3.1 My Page
+
+3.2 My page Profile
+
+3.3 My Page Change password
+
+3.4 My Page Preference
+
+4.1 Public Calendar Calendar View
+
+4.2 Public Calendar Day
+
+4.3 Public Calendar List View
+
+5.1 Details Page
+
+5.2 Details Page Modify
+
+6.1 Private Calendar Calendar View
+
+7.1 Group Search Page View Groups
+
+7.2 Group Search Page Search Groups
+
+8.1 Group Details Page
+
+9.1 Create Group Page
+
+9.2 Group Setting Page Modify Profile
+
+9.3 Group Setting Page Manage Members
+
+9.4 Group Setting Page Privacy
+
+10.1 Report Page
+
