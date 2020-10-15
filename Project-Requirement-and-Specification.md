@@ -184,18 +184,18 @@ Given the user is in List view 	                                                
 * Precondition: User has signed in and is in the Calendar view of the public calendar page
 * Trigger: User signs in or clicks public calendar tab
 * Scenario:
-The user clicks the next month button.
-The public calendar shows the events of the next month.
-The user clicks the previous month button.
-The public calendar shows the events of the previous month.
-The user clicks the year number.
-The public calendar shows the year box.
-The user changes year in the year box.
-The public calendar shows the events of the corresponding year and month.
-The user clicks the month number.
-The public calendar shows the month box.
-The user changes month in the month box.
-The public calendar shows the events of the corresponding year and month.
+  1. The user clicks the next month button.
+  2. The public calendar shows the events of the next month.
+  3. The user clicks the previous month button.
+  4. The public calendar shows the events of the previous month.
+  5. The user clicks the year number.
+  6. The public calendar shows the year box.
+  7. The user changes year in the year box.
+  8. The public calendar shows the events of the corresponding year and month.
+  9. The user clicks the month number.
+  10. The public calendar shows the month box.
+  11. The user changes month in the month box.
+  12. The public calendar shows the events of the corresponding year and month.
 * Acceptance Test:
   1. Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
   2. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
@@ -335,42 +335,43 @@ The modification is saved.
   2. Given an event whose like count is four, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be three.
 ### Story #9: Private Calendar Page
 ### Story #9-1: Change view in Private Calendar 
-Feature: Change view in Private Calendar
-Actors: SNU students
-Precondition: User has signed in, not as a guest, and is in the private calendar page
-Trigger: User clicks private calendar tab
-Scenario:
-The private calendar page shows “options” on the left, calendar in the middle and “Upcoming events” on the right. The calendar only shows the events the user brought.
-The user clicks “Calendar” button in the View menu on the left.
-The private calendar page shows events in Calendar view.
-The user clicks “List” button in the View menu on the left.
-The private calendar page shows events in List view.
-Acceptance Test:
-Given the user is in Calendar view                                                               When the user clicks the List view                                                                Then the user should see the List view of the private calendar
-Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the private calendar
+* Feature: Change view in Private Calendar
+* Actors: SNU students
+* Precondition: User has signed in, not as a guest, and is in the private calendar page
+* Trigger: User clicks private calendar tab
+* Scenario:
+  1. The private calendar page shows “options” on the left, calendar in the middle and “Upcoming events” on the right. The calendar only shows the events the user brought.
+  2. The user clicks “Calendar” button in the View menu on the left.
+  3. The private calendar page shows events in Calendar view.
+  4. The user clicks “List” button in the View menu on the left.
+  5. The private calendar page shows events in List view.
+* Acceptance Test:
+  1. Given the user is in Calendar view                                                               When the user clicks the List view                                                                
+Then the user should see the List view of the private calendar
+  2. Given the user is in List view 	                                                              When the user clicks the Calendar view                                                                Then the user should see the Calendar view of the private calendar
 ### Story #9-2: Change month in Private Calendar 
-Feature: Change month in Private Calendar
-Actors: SNU students
-Precondition: User has signed in, not as a guest, and is in the Calendar view of the private calendar page
-Trigger: User signs in or clicks private calendar tab
-Scenario:
-The user clicks the next month button.
-The private calendar shows the events of the next month.
-The user clicks the previous month button.
-The private calendar shows the events of the previous month.
-The user clicks the year number.
-The private calendar shows the year box.
-The user changes year in the year box.
-The private calendar shows the events of the corresponding year and month.
-The user clicks the month number.
-The private calendar shows the month box.
-The user changes month in the month box.
-The private calendar shows the events of the corresponding year and month.
-Acceptance Test:
-Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
-Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
-Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
-Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
+* Feature: Change month in Private Calendar
+* Actors: SNU students
+* Precondition: User has signed in, not as a guest, and is in the Calendar view of the private calendar page
+* Trigger: User signs in or clicks private calendar tab
+* Scenario:
+  1. The user clicks the next month button.
+  2. The private calendar shows the events of the next month.
+  3. The user clicks the previous month button.
+  4. The private calendar shows the events of the previous month.
+  5. The user clicks the year number.
+  6. The private calendar shows the year box.
+  7. The user changes year in the year box.
+  8. The private calendar shows the events of the corresponding year and month.
+  9. The user clicks the month number.
+  10. The private calendar shows the month box.
+  11. The user changes month in the month box.
+  12. The private calendar shows the events of the corresponding year and month.
+* Acceptance Test:
+  1. Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
+  2. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
+  3. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
+  4. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
 ### Story #9-3: Filtering in Private Calendar
 * Feature: Filter in Private Calendar
 * Actors: SNU students
@@ -390,41 +391,41 @@ Given the user is in Calendar view which shows September, 2020 	                
   11. The user selects date range for filtering options.
   12. The private calendar shows only the events in the corresponding date range.
 * Acceptance Test:
-Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “apple” in Including form 					Then only the former event should be displayed.
-Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “Hi” and ”apple” in Including form 			Then only the former event should be displayed.
-Given three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    When the user writes “Hi” in Including form 		                       	Then only events A and C should be displayed.
-Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “와플”, “장터”                                                                                                         When the user selects “그림” in tags form 					Then only the former event should be displayed.
-Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “그림”, “장터”                                                                                                         When the user selects “그림” and “전시회" in tags form 		              	Then only the former event should be displayed.
-Given the user liked the group “Zero” but not “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “like” option in Group form 				Then only the former event should be displayed.
-Given the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “my” option in Group form 				Then only the former event should be displayed.
-Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
-Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
+  1. Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “apple” in Including form 					Then only the former event should be displayed.
+  2. Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “Hi” and ”apple” in Including form 			Then only the former event should be displayed.
+  3. Given three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    When the user writes “Hi” in Including form 		                       	Then only events A and C should be displayed.
+  4. Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “와플”, “장터”                                                                                                         When the user selects “그림” in tags form 					Then only the former event should be displayed.
+  5. Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “그림”, “장터”                                                                                                         When the user selects “그림” and “전시회" in tags form 		              	Then only the former event should be displayed.
+  6. Given the user liked the group “Zero” but not “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “like” option in Group form 				Then only the former event should be displayed.
+  7. Given the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “my” option in Group form 				Then only the former event should be displayed.
+  8. Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
+  9. Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
 ### Story #9-4: Sorting in Private Calendar 
-Feature: Sort in Private Calendar
-Actors: SNU students
-Precondition: User has signed in, not as a guest and is in the Private Calendar page.
-Trigger: User clicks the private calendar page.
-Scenario:
-When no option is selected, all the brought events (of the month if in the calendar view) are displayed in the private calendar.
-The user selects “recent first” from a dropdown menu for sorting options.
-The events should be sorted by the date.
-The user selects “most liked first” from a dropdown menu for sorting options.
-The events should be sorted by the like count.
-The user selects “most brought first” from a dropdown menu for sorting options.
-The events should be sorted by the bring count.
-The user selects “AI recommendation” from a dropdown menu for sorting options.
-The events should be sorted by AI recommendation.
-Acceptance Test:
-Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
-Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
-Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
-Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
+* Feature: Sort in Private Calendar
+* Actors: SNU students
+* Precondition: User has signed in, not as a guest and is in the Private Calendar page.
+* Trigger: User clicks the private calendar page.
+* Scenario:
+  1. When no option is selected, all the brought events (of the month if in the calendar view) are displayed in the private calendar.
+  2. The user selects “recent first” from a dropdown menu for sorting options.
+  3. The events should be sorted by the date.
+  4. The user selects “most liked first” from a dropdown menu for sorting options.
+  5. The events should be sorted by the like count.
+  6. The user selects “most brought first” from a dropdown menu for sorting options.
+  7. The events should be sorted by the bring count.
+  8. The user selects “AI recommendation” from a dropdown menu for sorting options.
+  9. The events should be sorted by AI recommendation.
+* Acceptance Test:
+  1. Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
+  2. Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
+  3. Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
+  4. Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
 ### Story #9-5: Date in Private Calendar
-Feature: Shows all events in a specific date in Private Calendar
-Actors: SNU students
-Precondition: User is signed in, not as a guest, and is in the Calendar view of the Private Calendar tab.
-Trigger: User clicks a date in the calendar view of the private calendar page.
-Scenario:
+* Feature: Shows all events in a specific date in Private Calendar
+* Actors: SNU students
+* Precondition: User is signed in, not as a guest, and is in the Calendar view of the Private Calendar tab.
+* Trigger: User clicks a date in the calendar view of the private calendar page.
+* Scenario:
 The modal window shows the list of events of the chosen date maintaining filtering and sorting options. Each event has buttons for like/unlike, unbring and report. Like and bring buttons have numbers to show how many liked/brought the events.
 The user, who has not liked the event, clicks “like” button of the event.
 The user’s like is saved and the like count of the event increases by one.
@@ -432,50 +433,50 @@ The user, who has liked the event, clicks “unlike” button of the event.
 The user’s unlike is saved and the like count of the event decreases by one.
 The user, who has brought the event, clicks “unbring” button of the event.
 The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
-Acceptance Test: 
+* Acceptance Test: 
 Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
 Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
 Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
 Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved, which eliminates the event from the private calendar, and the bring count of the event should be 6.
 ### Story #9-6: Bring/Unbring event
-Feature: Bring/Unbring an event
-Actors: SNU observers
-Precondition: User has signed
-Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks bring/unbring button.
-Scenario:
+* Feature: Bring/Unbring an event
+* Actors: SNU observers
+* Precondition: User has signed
+* Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks bring/unbring button.
+* Scenario:
 The user, who has not brought the event, clicks “bring” button of the event.
 The bring count of the event increases by one and the event is brought to the user’s private calendar.
 The user, who has brought the event, clicks “unbring” button of the event.
 The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
-Exception:
+* Exception:
 The user has signed in as a guest.
-Acceptance Test:
+* Acceptance Test:
 Given an event whose bring count is 6, and the user who has not brought the event 						               				When the user clicks “bring” button of the event 				Then the user’s bring should be saved and the bring count of the event should be 7.
 Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #10: Group Search Page
 ### Story #10-1: View Groups
-Feature: Shows groups
-Actors: SNU students
-Precondition: User has signed in.
-Trigger: User clicks the group tab.
-Scenario:
-The user clicks the group tab.
-The user is redirected to the group search page.
-The group search page shows search input bar, My Groups, Liked Groups, Other Recommended Groups, and Create group button.
-Acceptance Test: 
-Given the user is a member of group “UPnL”  and liked the group, and is a member of group “Zero” but did not like the group, and is not a member of “wafflestudio” but liked the group, and is not a member of “HIS” and not liked the group										When the user clicks the group tab	 					Then the user should be redirected to the group home page and the group home page should show “UPnL” and “Zero” in My Groups, “UPnL” and “wafflestudio” in Liked Groups and “HIS” in Other Recommended Groups.
+* Feature: Shows groups
+* Actors: SNU students
+* Precondition: User has signed in.
+* Trigger: User clicks the group tab.
+* Scenario:
+  1. The user clicks the group tab.
+  2. The user is redirected to the group search page.
+  3. The group search page shows search input bar, My Groups, Liked Groups, Other Recommended Groups, and Create group button.
+* Acceptance Test: 
+  1. Given the user is a member of group “UPnL”  and liked the group, and is a member of group “Zero” but did not like the group, and is not a member of “wafflestudio” but liked the group, and is not a member of “HIS” and not liked the group										When the user clicks the group tab	 					Then the user should be redirected to the group home page and the group home page should show “UPnL” and “Zero” in My Groups, “UPnL” and “wafflestudio” in Liked Groups and “HIS” in Other Recommended Groups.
 ### Story #10-2: Search Groups
-Feature: Search groups
-Actors: SNU students
-Precondition: User has signed in and in the group search page.
-Trigger: User writes single or multiple words in the search bar and types Enter or clicks the Search button.
-Scenario:
-The user writes single or multiple words in the search bar and types Enter or clicks the Search button.
-The user is redirected to the group search page.
-The group search page shows the groups of which title or description includes all of the words.
-Acceptance Test: 
-Given the group “Zero” of which description is “this is automated driving club”, and the group “wafflestudio” of which description is “this is wafflestudio zero”, and the group “HIS” of which description is “the dance club one”   When the user searches “zero” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
-Given the group “Zero” of which description is “Everyone come for waffles”, and the group “wafflestudio” of which description is “this is an app dev club”, and the group “HIS” of which description is “the dance club one”             When the user searches “waffle” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
+* Feature: Search groups
+* Actors: SNU students
+* Precondition: User has signed in and in the group search page.
+* Trigger: User writes single or multiple words in the search bar and types Enter or clicks the Search button.
+* Scenario:
+  1. The user writes single or multiple words in the search bar and types Enter or clicks the Search button.
+  2. The user is redirected to the group search page.
+  3. The group search page shows the groups of which title or description includes all of the words.
+* Acceptance Test: 
+  1. Given the group “Zero” of which description is “this is automated driving club”, and the group “wafflestudio” of which description is “this is wafflestudio zero”, and the group “HIS” of which description is “the dance club one”   When the user searches “zero” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
+  2. Given the group “Zero” of which description is “Everyone come for waffles”, and the group “wafflestudio” of which description is “this is an app dev club”, and the group “HIS” of which description is “the dance club one”             When the user searches “waffle” in the search bar	 	 		Then the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
 ### Story #11: Group Details Page
 ### Story #11-1: View group details
 * Feature: Shows details of groups
