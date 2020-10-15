@@ -661,10 +661,10 @@ Given the user “Park Jisung” who is an administrator of the group “Zero”
 * **9.1** Create Group Page
 ![Create Group Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
 * **9.2** Group Setting Page Modify Profile
-
+![Group Setting Page Modify Profile](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.5%20gruop%20setting%20-%20profile.jpg)
 * **9.3** Group Setting Page Manage Members
-
+![Group Setting Page Manage Members](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.6%20group%20setting%20-%20manage%20members.jpg)
 * **9.4** Group Setting Page Privacy
-
+![Group Setting Page Privacy](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.7%20group%20setting%20-%20privacy.jpg)
 * **10.1** Report Page
-
+![Report Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
