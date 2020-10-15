@@ -582,37 +582,37 @@ Given the user who is an administrator of the group which has two join applicati
 * Precondition: User is a king of the group.
 * Trigger: User clicks the Manage members tab in the group setting page
 * Scenario:
-The user clicks the Manage members tab in the group setting page.
-The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
-The user clicks “Administrator” button of a member who is not an administrator.
-The corresponding user becomes an administrator.
-The user clicks “Administrator” button of a member who is an administrator.
-The corresponding user is not an administrator anymore.
+  1. The user clicks the Manage members tab in the group setting page.
+  2. The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
+  3. The user clicks “Administrator” button of a member who is not an administrator.
+  4. The corresponding user becomes an administrator.
+  5. The user clicks “Administrator” button of a member who is an administrator.
+  6. The corresponding user is not an administrator anymore.
 * Acceptance Test: 
 Given the user who is a king of the group “Zero” of which members includes an administrator “Park Jisung” and a normal member “Son Heungmin”	When the user clicks “administrator” buttons of both members		Then “Park Jisung” should be a normal member and “Son Heungmin” should be an administrator of the group.
 ### Story #12-5: Change privacy
-Feature: Change privacy settings
-Actors: SNU students
-Precondition: User is an administrator of the group
-Trigger: User clicks the Privacy tab in the group setting page
-Scenario:
-The user clicks the Privacy tab in the group setting page.
-The Privacy tab of the group setting page shows a dropdown menu for “Who can see group members”.
-The user changes the privacy setting.
-The change is saved.
-Acceptance Test: 
+* Feature: Change privacy settings
+* Actors: SNU students
+* Precondition: User is an administrator of the group
+* Trigger: User clicks the Privacy tab in the group setting page
+* Scenario:
+  1. The user clicks the Privacy tab in the group setting page.
+  2. The Privacy tab of the group setting page shows a dropdown menu for “Who can see group members”.
+  3. The user changes the privacy setting.
+  4. The change is saved.
+* Acceptance Test: 
 Given the user “Park Jisung” who is an administrator of the group “Zero”, and the user “Son Heungmin” who is not a member of the group “Zero”		 When “Park Jisung” changes the privacy setting to “Only members”		Then “Park Jisung” should be able to see the members of the group and “Son Heungmin” should not be able to see the members of the group.
 ### Story #13: Report Page
-Feature: Report an event or a group
-Actors: SNU students
-Precondition: User has signed in
-Trigger: User clicks “report” button of the event or the group.
-Scenario:
-The user clicks “report” button of the event or the group.
-The report modal window shows report target and a form for reason for reporting.
-The user fills out the form and clicks “report” button.
-The report is sent to an administrator of Almanac.
-Exception:
+* Feature: Report an event or a group
+* Actors: SNU students
+* Precondition: User has signed in
+* Trigger: User clicks “report” button of the event or the group.
+* Scenario:
+  1. The user clicks “report” button of the event or the group.
+  2. The report modal window shows report target and a form for reason for reporting.
+  3. The user fills out the form and clicks “report” button.
+  4. The report is sent to an administrator of Almanac.
+* Exception:
 The user leaves blank in the reason for reporting.
 Acceptance Test: 
 Given the user who has signed in 						When the user fills out the form of report and clicks “report” button		Then the report should be sent to an administrator of Almanac.
@@ -640,19 +640,19 @@ Given the user who has signed in 						When the user fills out the form of repor
 
 * **4.3** Public Calendar List View
 
-* 5.1 Details Page
+* **5.1** Details Page
 
-* 5.2 Details Page Modify
+* **5.2** Details Page Modify
 
-* 6.1 Private Calendar Calendar View
+* **6.1** Private Calendar Calendar View
 
-* 7.1 Group Search Page View Groups
+* **7.1** Group Search Page View Groups
 
-* 7.2 Group Search Page Search Groups
+* **7.2** Group Search Page Search Groups
 
-* 8.1 Group Details Page
+* **8.1** Group Details Page
 
-* 9.1 Create Group Page
+* **9.1** Create Group Page
 
 * **9.2** Group Setting Page Modify Profile
 
