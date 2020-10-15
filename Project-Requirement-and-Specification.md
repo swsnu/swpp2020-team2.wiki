@@ -670,43 +670,41 @@ Initially, Almanac will only target Seoul National University students. This ser
 ![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.5%20reset%20password%20-%20invalid.jpg)
 * **1.3** Sign in as Guest Page
 ![Sign in as Guest Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.6%20sign%20in%20as%20a%20guest.jpg)
-* **2.1** Sign up Page
+* **1.4** Sign up Page
 ![Sign up Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/2.%20sign%20up.jpg)
-* **3.1** My Page
+* **2.1** My Page
 ![My Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.1%20my%20page.jpg)
-* **3.2** My Page Profile
+* **2.2** My Profile Page
 ![My Page Profile](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.2%20setting%20-%20profile.jpg)
-* **3.3** My Page Change password
+* **2.3** My Change password Page
 ![My Page Change password](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.3%20setting%20-%20change%20password.jpg)
-* **3.4** My Page Preference
+* **2.4** My Preference Page
 ![My Page Preference](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.4%20setting%20-%20preference.jpg)
-* **4.1** Public Calendar Page Calendar View
+* **3.1** Public Calendar Calendar View Page
 ![Public Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.1%20public%20calendar%20main.jpg)
-* **4.2** Public Calendar Page Day
 ![Public Calendar Day](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.2%20public%20calendar%20-%20day.jpg)
-* **4.3** Public Calendar Page List View
+* **3.2** Public Calendar List View Page
 ![Public Calendar List View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20list.jpg)
-* **5.1** Details Page
+* **4.1** Details Page
 ![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.4%20public%20calendar%20detail1.jpg)
 ![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.5%20public%20calendar%20detail2.jpg)
-* **5.2** Details Page Modify
+* **4.2** Details Modify Page
 ![Details Page Modify](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.6%20public%20calendar%20upload%20event.jpg)
-* **6.1** Private Calendar Page Calendar View
+* **5.1** Private Calendar Calendar View Page
 ![Private Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
-* **7.1** Group Search Page View Groups
+* **6.1** Group Search Page
 ![Group Search Page View Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.1%20group%20home.jpg)
-* **7.2** Group Search Page Search Groups
 ![Group Search Page Search Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.2%20gruop%20search.jpg)
-* **8.1** Group Details Page
+* **7.1** Group Details Page
 ![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.3%20group%20detail1.jpg)
 ![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.4%20group%20detail2.jpg)
-* **9.1** Create Group Page
+* **8.1** Create Group Page
 ![Create Group Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
-* **9.2** Group Setting Page Modify Profile
+* **9.1** Group Setting Modify Profile Page
 ![Group Setting Page Modify Profile](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.5%20gruop%20setting%20-%20profile.jpg)
-* **9.3** Group Setting Page Manage Members
+* **9.2** Group Setting Manage Members Page
 ![Group Setting Page Manage Members](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.6%20group%20setting%20-%20manage%20members.jpg)
-* **9.4** Group Setting Page Privacy
+* **9.3** Group Setting Privacy Page
 ![Group Setting Page Privacy](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.7%20group%20setting%20-%20privacy.jpg)
 * **10.1** Report Page
 ![Report Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
