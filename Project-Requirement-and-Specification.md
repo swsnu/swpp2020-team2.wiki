@@ -677,20 +677,30 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 102 | go-sign-in-as-guest-button | 1.3 |
 | 103 | sign-in-button | 2.1 |
 | 104 | sign-in-as-guest-button | 2.1 |
-| 105 | go-terms-button2 | 13.1 |
+| 105 | go-terms-text-button | 13.1 |
 | 106 | sign-up-button | 2.1 |
+| 4 | go-public-calendar-button | 3.1 |
+| 5 | go-private-calendar-button | 5.1 |
+| 6 | go-group-search-button | 6.1 |
+| 7 | go-my-button | 2.1 |
+| 8 | log-out-button | 1.1 |
+| 107 | go-my-profile-set-button | 2.2 |
+| 9 | go-back-my-button | 2.1 |
+| 10 | go-my-profile-button | 2.2 |
+| 11 | go-my-change-password-button | 2.3 |
+| 12 | go-my-preference-button | 2.4 |
 
 ### Relation of Pages
 | Page | Page-changing Elements |
 | --- | --- |
 | 1.1 | 1, 2, 3, 101, 102, 103 |
-| 1.2 | |
-| 1.3 | 104 |
-| 1.4 | 105, 106 |
-| 2.1 |  |
-| 2.2 |  |
-| 2.3 | |
-| 2.4 | |
+| 1.2 | 1, 2, 3 |
+| 1.3 | 1, 2, 3, 104 |
+| 1.4 | 1, 2, 3, 105, 106 |
+| 2.1 | 1, 2, 3, 4, 5, 6, 7, 8, 107 |
+| 2.2 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| 2.3 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| 2.4 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
 | 3.1 | 36, 38 (4.2), 12 (4.1), 39 (10.1) |
 | 3.2 | |
 | 4.1 | |
