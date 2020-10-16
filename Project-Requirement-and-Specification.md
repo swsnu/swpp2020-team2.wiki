@@ -665,11 +665,17 @@ Initially, Almanac will only target Seoul National University students. This ser
 
 
 ### Page-changing Elements
+* Multi page elements (1-100)
+* Single page elements (101-)
+
 | No | Name | Destination |
 | --- | --- | --- |
 | 1 | go-about-button | 11.1 |
 | 2 | go-privacy-button | 12.1 |
 | 3 | go-terms-button | 13.1 |
+| 101 | go-reset-password-button | 1.2 |
+| 102 | go-sign-in-as-guest-button | 1.3 |
+| 103 | sign-in-as-guest-button | 2.1 |
 
 ### Relation of Pages
 | Page | Page-changing Elements |
