@@ -663,7 +663,6 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **13** Terms
   * **13.1** Terms Page
 
-
 ### Page-changing Elements
 * Multi page elements (1-100)
 * Single page elements (101-)
@@ -689,6 +688,11 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 10 | go-my-profile-button | 2.2 |
 | 11 | go-my-change-password-button | 2.3 |
 | 12 | go-my-preference-button | 2.4 |
+| 13 | go-public-calendar-calendar-view-button | 3.1 |
+| 14 | go-public-calendar-list-view-button | 3.2 |
+| 15 | create-event-button | 4.2 |
+| 16 | go-details-button | 4.1 |
+| 17 | go-report-button | 10.1 |
 
 ### Relation of Pages
 | Page | Page-changing Elements |
@@ -701,8 +705,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 2.2 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
 | 2.3 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
 | 2.4 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
-| 3.1 | 36, 38 (4.2), 12 (4.1), 39 (10.1) |
-| 3.2 | |
+| 3.1 | 1, 2, 3, 4, 5, 6, 7, 8, 13, 14, 15, 16, 17 |
+| 3.2 | 1, 2, 3, 4, 5, 6, 7, 8, 13, 14, 15, 16, 17 |
 | 4.1 | |
 | 4.2 | |
 | 5.1 | |
