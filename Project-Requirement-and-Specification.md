@@ -648,7 +648,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   * **6.1** Group Search Page
 * **7** Group Details
   * **7.1** Group Details Page
-* **8** Create Setting Page
+* **8** Create Group
   * **8.1** Create Group Page
 * **9** Create Setting
   * **9.1** Group Setting Modify Profile Page
