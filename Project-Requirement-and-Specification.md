@@ -675,17 +675,20 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 3 | go-terms-button | 13.1 |
 | 101 | go-reset-password-button | 1.2 |
 | 102 | go-sign-in-as-guest-button | 1.3 |
-| 103 | sign-in-as-guest-button | 2.1 |
+| 103 | sign-in-button | 2.1 |
+| 104 | sign-in-as-guest-button | 2.1 |
+| 105 | go-terms-button2 | 13.1 |
+| 106 | sign-up-button | 2.1 |
 
 ### Relation of Pages
 | Page | Page-changing Elements |
 | --- | --- |
-| 1.1 | 21 (1.2), 22 (1.3), 23 (2.1), 24 (email) |
-| 1.2 | 25 (email) |
-| 1.3 | 26 (2.1) |
-| 1.4 | 28 (2.1) |
-| 2.1 | 4 (3.1), 5 (5.1), 6 (6.1), 8.1 (2.1), 8.2 (1.1), 29 (2.2) |
-| 2.2 | 9 (2.2), 10 (2.3), 11 (2.4) |
+| 1.1 | 1, 2, 3, 101, 102, 103 |
+| 1.2 | |
+| 1.3 | 104 |
+| 1.4 | 105, 106 |
+| 2.1 |  |
+| 2.2 |  |
 | 2.3 | |
 | 2.4 | |
 | 3.1 | 36, 38 (4.2), 12 (4.1), 39 (10.1) |
