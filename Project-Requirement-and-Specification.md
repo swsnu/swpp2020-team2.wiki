@@ -1,14 +1,14 @@
 # Almanac
 Project Requirement and Specification Document
 
-2020/10/15 version 1.0
+2020/10/17 version 1.0
 
 ## Project Abstract
 Almanac integrates all types of student-hosting events, posted to the page by groups. Almanac consists of three main highest logical divisions: **public calendar**, **private calendar** and **group**. Any university member can make an Almanac account using email, and access to the according university’s public calendar. The registered events are classified in 8 categories, such as performance, market, competition or seminar. Public calendar has two view styles, calendar view and list view. In calendar view, each event is expressed as a colored icon of categories on its date. In list view, the events are displayed as a list. The events can be filtered or sorted by the options chosen by the user. They can access the detail pages of events, containing title, group, place and contents, by clicking the date and the event sequentially. Also, on the right side, events of the week are displayed in order of popularity. One can like an event or bring an event to one’s private calendar. Users as hosts can organize groups, such as clubs and student councils, in order to post events. Users as observers can like groups and notice hosting events in group pages. Almanac has a recommendation system for suggesting groups or events to users.
 
 ## Document Revision History
 
-> Rev. 1.0 2020-10-15 - initial version
+> Rev. 1.0 2020-10-17 - initial version
 
 ## Customer
 Currently, student-hosting events in the university are announced on the official website or a group chat room of each department. These are shared only through the ear of acquaintances or SNS services. As a result, even if there is an event that one is interested in, one does not know unless one has acquaintances around one. Because of the need to gather information on the student-hosting events in one place, we would like to provide Almanac to:
@@ -693,6 +693,10 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 15 | create-event-button | 4.2 |
 | 16 | go-details-button | 4.1 |
 | 17 | go-report-button | 10.1 |
+| 108 | go-back-calendar-button | 3.1/3.2/5.1/5.2 |
+| 109 | go-details-modify-button | 4.2 |
+| 110 | go-back-details-button | 4.1? |
+| 111 | save-event-button | 4.1? |
 
 ### Relation of Pages
 | Page | Page-changing Elements |
@@ -707,8 +711,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 2.4 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
 | 3.1 | 1, 2, 3, 4, 5, 6, 7, 8, 13, 14, 15, 16, 17 |
 | 3.2 | 1, 2, 3, 4, 5, 6, 7, 8, 13, 14, 15, 16, 17 |
-| 4.1 | |
-| 4.2 | |
+| 4.1 | 1, 2, 3, 4, 5, 6, 7, 8, 17, 108, 109 |
+| 4.2 | 1, 2, 3, 4, 5, 6, 7, 8, 110, 111 |
 | 5.1 | |
 | 6.1 | |
 | 7.1 | |
