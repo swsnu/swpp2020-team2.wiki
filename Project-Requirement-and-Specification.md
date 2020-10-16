@@ -663,8 +663,16 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **13** Terms
   * **13.1** Terms Page
 
+
+### Page-changing Elements
+| No | Name | Destination |
+| --- | --- | --- |
+| 1 | go-about-button | 11.1 |
+| 2 | go-privacy-button | 12.1 |
+| 3 | go-terms-button | 13.1 |
+
 ### Relation of Pages
-| Page | Buttons |
+| Page | Page-changing Elements |
 | --- | --- |
 | 1.1 | 21 (1.2), 22 (1.3), 23 (2.1), 24 (email) |
 | 1.2 | 25 (email) |
