@@ -656,6 +656,12 @@ Initially, Almanac will only target Seoul National University students. This ser
   * **9.3** Group Setting Privacy Page
 * **10** Report
   * **10.1** Report Page
+* **11** About
+  * **11.1** About Page
+* **12** Privacy
+  * **12.1** Privacy Page
+* **13** Terms
+  * **13.1** Terms Page
 
 ### Relation of Pages
 | Page | Buttons |
@@ -680,6 +686,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 9.2 | |
 | 9.3 | |
 | 10.1 | |
+| 11.1 | |
+| 12.1 | |
+| 13.1 | |
 
 ### Page Designs
 * **1.1** Home Page
@@ -729,3 +738,6 @@ Initially, Almanac will only target Seoul National University students. This ser
 ![Group Setting Page Privacy](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.7%20group%20setting%20-%20privacy.jpg)
 * **10.1** Report Page
 ![Report Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
+* **11.1** About Page
+* **12.1** Privacy Page
+* **13.1** Terms Page
