@@ -28,7 +28,6 @@ Initially, Almanac will only target Seoul National University students. This ser
 * SNU students: SNU hosts + SNU observers
 * SNU hosts: host and register events
 * SNU observers: see and bring events
-* Administrators: take care of reports
 
 ### Story #1: Sign up
 * 🏁 Feature: Sign up (make a new account)
@@ -576,13 +575,13 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Trigger: User clicks the Manage members tab in the group setting page.
 * Scenario:
   1. The user clicks the Manage members tab in the group setting page.
-  2. The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
+  2. The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, expel button.
   3. The user clicks “accept” button of a join application.
   4. The corresponding user of the join application becomes a member of the group.
   5. The user clicks “reject” button of a join application.
   6. The join application is rejected.
 * Acceptance Test: 
-  1. Given the user who is an administrator of the group which has two join applications from “Park Jisung” and “Son Heungmin”				When the user clicks “accept” button for “Park Jisung” and “reject” button for “Son Heungmin”				 					Then only “Park Jisung” should become a member of the group.
+  1. **Given** the user who is an administrator of the group which has two join applications from `Park Jisung` and `Son Heungmin`				**When** the user clicks “accept” button for `Park Jisung` and “reject” button for `Son Heungmin`				 					**Then** only `Park Jisung` should become a member of the group.
 ### Story #12-4: Authorization for administrator
 * Feature: Make members administrators
 * Actors: SNU students
@@ -590,13 +589,13 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Trigger: User clicks the Manage members tab in the group setting page
 * Scenario:
   1. The user clicks the Manage members tab in the group setting page.
-  2. The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, (퇴출 영어로?) button.
+  2. The Manage members tab of the group setting page shows the list of join applications which consists of user name, email, department, accept button, reject button. It also shows the list of members which consists of user name, email, department, Administrator button, expel button.
   3. The user clicks “Administrator” button of a member who is not an administrator.
   4. The corresponding user becomes an administrator.
   5. The user clicks “Administrator” button of a member who is an administrator.
   6. The corresponding user is not an administrator anymore.
 * Acceptance Test: 
-  1. Given the user who is a king of the group “Zero” of which members includes an administrator “Park Jisung” and a normal member “Son Heungmin”	When the user clicks “administrator” buttons of both members		Then “Park Jisung” should be a normal member and “Son Heungmin” should be an administrator of the group.
+  1. **Given** the user who is a king of the group "Zero” of which members includes an administrator `Park Jisung` and a normal member `Son Heungmin`	**When** the user clicks “administrator” buttons of both members		**Then** `Park Jisung` should be a normal member and `Son Heungmin` should be an administrator of the group.
 ### Story #12-5: Change privacy
 * Feature: Change privacy settings
 * Actors: SNU students
@@ -608,7 +607,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. The user changes the privacy setting.
   4. The change is saved.
 * Acceptance Test: 
-  1. **Given** the user “Park Jisung” who is an administrator of the group “Zero”, and the user “Son Heungmin” who is not a member of the group “Zero”		 **When** “Park Jisung” changes the privacy setting to “Only members”		**Then** “Park Jisung” should be able to see the members of the group and “Son Heungmin” should not be able to see the members of the group.
+  1. **Given** the user `Park Jisung` who is an administrator of the group “Zero”, and the user `Son Heungmin` who is not a member of the group “Zero”		 **When** `Park Jisung` changes the privacy setting to “Only members”		**Then** `Park Jisung` should be able to see the members of the group and `Son Heungmin` should not be able to see the members of the group.
 ### Story #13: Report Page
 * Feature: Report an event or a group
 * Actors: SNU students
