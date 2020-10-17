@@ -642,6 +642,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **4** Details
   * **4.1** Details Page
   * **4.2** Details Modify Page
+  * **4.3** Details Create Page
 * **5** Private Calendar
   * **5.1** Private Calendar Calendar View Page
   * **5.2** Private Calendar List View Page
@@ -713,7 +714,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 3.2 | 1, 2, 3, 4, 5, 6, 7, 8, 13, 14, 15, 16 |
 | 4.1 | 1, 2, 3, 4, 5, 6, 7, 8, 108, 109 |
 | 4.2 | 1, 2, 3, 4, 5, 6, 7, 8, 110, 111 |
+| 4.3 | 1, 2, 3, 4, 5, 6, 7, 8, 110, 111 |
 | 5.1 | |
+| 5.2 | |
 | 6.1 | |
 | 7.1 | |
 | 8.1 | |
@@ -727,8 +730,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 ### Page Designs
 * **1.1** Home Page
 ![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.1%20home.jpg)
-![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.2%20valid%20sign%20up.jpg)
-![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.3%20invalid%20sign%20up.jpg)
+![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.2%20sign%20up%20-%20valid.jpg)
+![Home Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.3%20sign%20up%20-%20invalid.jpg)
 * **1.2** Reset Password Page
 ![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.4%20reset%20password%20-%20valid.jpg)
 ![Reset Password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/1.5%20reset%20password%20-%20invalid.jpg)
@@ -745,20 +748,22 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **2.4** My Preference Page
 ![My Preference Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.4%20setting%20-%20preference.jpg)
 * **3.1** Public Calendar Calendar View Page
-![Public Calendar Calendar View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.1%20public%20calendar%20main.jpg)
+![Public Calendar Calendar View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.1%20public%20calendar%20-%20main.jpg)
   * **3.1.1** Day Modal Window ❗
 ![Day Modal Window](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.2%20public%20calendar%20-%20day.jpg)
 * **3.2** Public Calendar List View Page
-![Public Calendar List View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20list.jpg)
+![Public Calendar List View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20-%20list.jpg)
 * **4.1** Details Page
-![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.4%20public%20calendar%20detail1.jpg)
-![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.5%20public%20calendar%20detail2.jpg)
+![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.4%20public%20calendar%20-%20detail1.jpg)
+![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.5%20public%20calendar%20-%20detail2.jpg)
 * **4.2** Details Modify Page
-![Details Modify Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.6%20public%20calendar%20upload%20event.jpg)
+![Details Modify Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.6%20public%20calendar%20-%20edit%20event.jpg)
+* **4.3** Details Create Page
+![Details Create Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.7%20public%20calendar%20-%20create%20event.jpg)
 * **5.1** Private Calendar Calendar View Page
-![Private Calendar Calendar View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
+![Private Calendar Calendar View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.1%20private%20calendar%20-%20main.jpg)
 * **5.2** Private Calendar List View Page
-![Private Calendar List View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
+![Private Calendar List View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.3%20private%20calendar%20-%20list.jpg)
 * **6.1** Group Search Page
 ![Group Search Page View Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.1%20group%20home.jpg)
 ![Group Search Page Search Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.2%20gruop%20search.jpg)
