@@ -644,6 +644,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   * **4.2** Details Modify Page
 * **5** Private Calendar
   * **5.1** Private Calendar Calendar View Page
+  * **5.2** Private Calendar List View Page
 * **6** Group Search
   * **6.1** Group Search Page
 * **7** Group Details
@@ -720,7 +721,6 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 9.1 | |
 | 9.2 | |
 | 9.3 | |
-| 10.1 | |
 | 11.1 | |
 | 12.1 | |
 | 13.1 | |
@@ -740,24 +740,26 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **2.1** My Page
 ![My Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.1%20my%20page.jpg)
 * **2.2** My Profile Page
-![My Page Profile](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.2%20setting%20-%20profile.jpg)
+!My Profile Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.2%20setting%20-%20profile.jpg)
 * **2.3** My Change password Page
-![My Page Change password](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.3%20setting%20-%20change%20password.jpg)
+![My Change password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.3%20setting%20-%20change%20password.jpg)
 * **2.4** My Preference Page
-![My Page Preference](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.4%20setting%20-%20preference.jpg)
+![My Preference Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.4%20setting%20-%20preference.jpg)
 * **3.1** Public Calendar Calendar View Page
-![Public Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.1%20public%20calendar%20main.jpg)
+![Public Calendar Calendar View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.1%20public%20calendar%20main.jpg)
   * **3.1.1** Day Modal Window ❗
-![Public Calendar Day Modal Window](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.2%20public%20calendar%20-%20day.jpg)
+![Day Modal Window](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.2%20public%20calendar%20-%20day.jpg)
 * **3.2** Public Calendar List View Page
-![Public Calendar List View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20list.jpg)
+![Public Calendar List View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.3%20public%20calendar%20list.jpg)
 * **4.1** Details Page
 ![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.4%20public%20calendar%20detail1.jpg)
 ![Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.5%20public%20calendar%20detail2.jpg)
 * **4.2** Details Modify Page
-![Details Page Modify](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.6%20public%20calendar%20upload%20event.jpg)
+![Details Modify Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/4.6%20public%20calendar%20upload%20event.jpg)
 * **5.1** Private Calendar Calendar View Page
-![Private Calendar Calendar View](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
+![Private Calendar Calendar View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
+* **5.2** Private Calendar List View Page
+![Private Calendar List View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.%20private%20calendar.jpg)
 * **6.1** Group Search Page
 ![Group Search Page View Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.1%20group%20home.jpg)
 ![Group Search Page Search Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.2%20gruop%20search.jpg)
@@ -767,11 +769,11 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **8.1** Create Group Page
 ![Create Group Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
 * **9.1** Group Setting Modify Profile Page
-![Group Setting Page Modify Profile](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.5%20gruop%20setting%20-%20profile.jpg)
+![Group Setting Modify Profile Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.5%20gruop%20setting%20-%20profile.jpg)
 * **9.2** Group Setting Manage Members Page
-![Group Setting Page Manage Members](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.6%20group%20setting%20-%20manage%20members.jpg)
+![Group Setting Manage Members Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.6%20group%20setting%20-%20manage%20members.jpg)
 * **9.3** Group Setting Privacy Page
-![Group Setting Page Privacy](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.7%20group%20setting%20-%20privacy.jpg)
+![Group Setting Privacy Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.7%20group%20setting%20-%20privacy.jpg)
   * **10.1.1** Report Modal Window ❗
 ![Report Modal Window](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
 * **11.1** About Page
