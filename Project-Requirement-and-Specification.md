@@ -704,6 +704,11 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 18 | go-private-calendar-list-view-button | 5.2 |
 | 114 | go-create-group-button | 8.1 |
 | 115 | go-group-setting-modify-profile-button | 9.1 |
+| 116 | create-group-button | 7.1 |
+| 19 | go-back-group-details-button | 7.1 |
+| 20 | go-group-setting-modify-profile-button | 9.1 |
+| 21 | go-group-setting-manage-members-button | 9.2 |
+| 22 | go-group-setting-privacy-button | 9.3 |
 
 ### Relation of Pages
 | Page | Page-changing Elements |
@@ -725,13 +730,13 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 5.2 | 1, 2, 3, 4, 5, 6, 7, 8, 15, 16, 17, 18 |
 | 6.1 | 1, 2, 3, 4, 5, 6, 7, 8, 114 |
 | 7.1 | 1, 2, 3, 4, 5, 6, 7, 8, 115 |
-| 8.1 | |
-| 9.1 | |
-| 9.2 | |
-| 9.3 | |
-| 11.1 | |
-| 12.1 | |
-| 13.1 | |
+| 8.1 | 1, 2, 3, 4, 5, 6, 7, 8, 116 |
+| 9.1 | 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21, 22 |
+| 9.2 | 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21, 22 |
+| 9.3 | 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21, 22 |
+| 11.1 | 1, 2, 3 |
+| 12.1 | 1, 2, 3 |
+| 13.1 | 1, 2, 3 |
 
 ### Page Designs
 * **1.1** Home Page
