@@ -202,10 +202,10 @@ Initially, Almanac will only target Seoul National University students. This ser
   11. The user changes month in the month box.
   12. The public calendar shows the events of the corresponding year and month.
 * Acceptance Test:
-  1. Given the user is in Calendar view which shows September, 2020                                                            When the user clicks the next month button                                                                Then the user should see the events of October, 2020.
-  2. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the previous month button                                                                Then the user should see the events of August, 2020.
-  3. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
-  4. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
+  1. **Given** the user is in Calendar view which shows September, 2020                                                            **When** the user clicks the next month button                                                                **Then** the user should see the events of October, 2020.
+  2. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the previous month button                                                                **Then** the user should see the events of August, 2020.
+  3. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the year box and changes year to 2018                                                               **Then** the user should see the events of September, 2018.
+  4. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the month box and changes month to January                                                               **Then** the user should see the events of January, 2020.
 ### Story #7-3: Filtering in Public Calendar
 * 🏁 Feature: Filter in Public Calendar
 * Actors: SNU students
