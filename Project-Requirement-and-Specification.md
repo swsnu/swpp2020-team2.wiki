@@ -637,6 +637,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   * **2.4** My Preference Page
 * **3** Public Calendar
   * **3.1** Public Calendar Calendar View Page
+  * **3.1.1** Day Modal Window
   * **3.2** Public Calendar List View Page
 * **4** Details
   * **4.1** Details Page
@@ -654,7 +655,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   * **9.2** Group Setting Manage Members Page
   * **9.3** Group Setting Privacy Page
 * **10** Report
-  * **10.1** Report Page
+  * **10.1.1** Report Modal Window
 * **11** About
   * **11.1** About Page
 * **12** Privacy
