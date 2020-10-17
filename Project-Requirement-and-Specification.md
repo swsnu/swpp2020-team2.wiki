@@ -274,7 +274,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   2. **Given** an event whose like count is 3, and the user who has not liked the event yet                                            						**When** the user clicks “like” button of the event 					**Then** the user’s like should be saved and the like count of the event should be 4.
   3. **Given** an event whose like count is 4, and the user who has liked the event **When** the user clicks “unlike” button of the event 				**Then** the user’s unlike should be saved and the like count of the event should be 3.
   4. **Given** an event whose bring count is 6, and the user who has not brought the event 						               				**When** the user clicks “bring” button of the event 				**Then** the user’s bring should be saved and the bring count of the event should be 7.
-  5. Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
+  5. **Given** an event whose bring count is 7, and the user who has brought the event 											**When** the user clicks “unbring” button of the event 				**Then** the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #8: Details Page
 ### Story #8-1: See event details
 * 🏁 Feature: See details of events
@@ -396,15 +396,15 @@ Initially, Almanac will only target Seoul National University students. This ser
   11. The user selects date range for filtering options.
   12. The private calendar shows only the events in the corresponding date range.
 * Acceptance Test:
-  1. Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “apple” in Including form 					Then only the former event should be displayed.
-  2. Given two events whose details are respectively “Hi apple”, and “Hi orange” When the user writes “Hi” and ”apple” in Including form 			Then only the former event should be displayed.
-  3. Given three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    When the user writes “Hi” in Including form 		                       	Then only events A and C should be displayed.
-  4. Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “와플”, “장터”                                                                                                         When the user selects “그림” in tags form 					Then only the former event should be displayed.
-  5. Given an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “그림”, “장터”                                                                                                         When the user selects “그림” and “전시회" in tags form 		              	Then only the former event should be displayed.
-  6. Given the user liked the group “Zero” but not “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “like” option in Group form 				Then only the former event should be displayed.
-  7. Given the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						When the user selected “my” option in Group form 				Then only the former event should be displayed.
-  8. Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
-  9. Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
+  1. **Given** two events whose details are respectively “Hi apple”, and “Hi orange” **When** the user writes “apple” in Including form 					**Then** only the former event should be displayed.
+  2. **Given** two events whose details are respectively “Hi apple”, and “Hi orange” **When** the user writes “Hi” and ”apple” in Including form 			**Then** only the former event should be displayed.
+  3. **Given** three events A, B, C whose details are respectively “High fidelity”, “Photograph Internet” and “Highlight dance”                                                                    **When** the user writes “Hi” in Including form 		                       	**Then** only events A and C should be displayed.
+  4. **Given** an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “와플”, “장터”                                                                                                         **When** the user selects “그림” in tags form 					**Then** only the former event should be displayed.
+  5. **Given** an event whose only tags are “그림”, “전시회”, and the other event whose only tags are “그림”, “장터”                                                                                                         **When** the user selects “그림” and “전시회" in tags form 		              	**Then** only the former event should be displayed.
+  6. **Given** the user liked the group “Zero” but not “UPnL” and two events are respectively from “Zero” and “UPnL” 						**When** the user selected “like” option in Group form 				**Then** only the former event should be displayed.
+  7. **Given** the user is a member of “Zero” but not of “UPnL” and two events are respectively from “Zero” and “UPnL” 						**When** the user selected “my” option in Group form 				**Then** only the former event should be displayed.
+  8. **Given** the user who has liked event A, not B                                                    **When** the user selected “like” in event filter options 				**Then** only event A should be displayed.
+  9. **Given** the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     **When** the user selected the date range from 20th September 2020, to 25th September 2020									**Then** only the former event should be displayed.
 ### Story #9-4: Sorting in Private Calendar 
 * 🏁 Feature: Sort in Private Calendar
 * Actors: SNU students
@@ -439,10 +439,10 @@ Initially, Almanac will only target Seoul National University students. This ser
   6. The user, who has brought the event, clicks “unbring” button of the event.
   7. The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
 * Acceptance Test: 
-  1. Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
-  2. Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
-  3. Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
-  4. Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved, which eliminates the event from the private calendar, and the bring count of the event should be 6.
+  1. **Given** the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	**When** the user clicks the date 12th September 					**Then** only A should be displayed.
+  2. **Given** an event whose like count is 3, and the user who has not liked the event yet                                            						**When** the user clicks “like” button of the event 					**Then** the user’s like should be saved and the like count of the event should be 4.
+  3. **Given** an event whose like count is 4, and the user who has liked the event **When** the user clicks “unlike” button of the event 				**Then** the user’s unlike should be saved and the like count of the event should be 3.
+  4. **Given** an event whose bring count is 7, and the user who has brought the event 											**When** the user clicks “unbring” button of the event 				**Then** the user’s unbring should be saved, which eliminates the event from the private calendar, and the bring count of the event should be 6.
 ### Story #9-6: Bring/Unbring event
 * 🏁 Feature: Bring/Unbring an event
 * Actors: SNU observers
@@ -495,7 +495,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The group’s privacy setting does not accept the user to see group members.
 * Acceptance Test:  
-  1. Given the group “Zero” of which description is “This is zero”, profile image is “Zero.jpg”, members are “Son Heungmin”, “Park Jisung”, and events are “Car Seminar” and “Robot Seminar”							When the user clicks the group “Zero”	 					Then the details of the group should be displayed.
+  1. **Given** the group “Zero” of which description is “This is zero”, profile image is “Zero.jpg”, members are “Son Heungmin”, “Park Jisung”, and events are “Car Seminar” and “Robot Seminar”							**When** the user clicks the group “Zero”	 					**Then** the details of the group should be displayed.
 ### Story #11-2: Join group
 * 🏁 Feature: Join a group
 * Actors: SNU students
@@ -519,8 +519,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user has signed in as a guest.
 * Acceptance Test:
-  1. Given a group whose like count is three, and the user who has not liked the group yet                                            						When the user clicks “like” button of the group 					Then the user’s like should be saved and the like count of the group should be four.
-  2. Given an group whose like count is four, and the user who has liked the group When the user clicks “unlike” button of the group 				Then the user’s unlike should be saved and the like count of the group should be three.
+  1. **Given** a group whose like count is three, and the user who has not liked the group yet                                            						**When** the user clicks “like” button of the group 					**Then** the user’s like should be saved and the like count of the group should be four.
+  2. **Given** an group whose like count is four, and the user who has liked the group **When** the user clicks “unlike” button of the group 				**Then** the user’s unlike should be saved and the like count of the group should be three.
 ### Story #11-4: Group Notification
 * 🏁 Feature: Get or Do not get notifications from the group
 * Actors: SNU students
