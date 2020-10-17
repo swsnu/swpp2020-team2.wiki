@@ -765,15 +765,15 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **5.2** Private Calendar List View Page
 ![Private Calendar List View Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/5.3%20private%20calendar%20-%20list.jpg)
 * **6.1** Group Search Page
-![Group Search Page View Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.1%20group%20home.jpg)
-![Group Search Page Search Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.2%20gruop%20search.jpg)
+![Group Search Page View Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.1%20group%20-%20home.jpg)
+![Group Search Page Search Groups](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.2%20group%20-%20search.jpg)
 * **7.1** Group Details Page
-![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.3%20group%20detail1.jpg)
-![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.4%20group%20detail2.jpg)
+![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.3%20group%20-%20detail1.jpg)
+![Group Details Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.4%20group%20-%20detail2.jpg)
 * **8.1** Create Group Page
-![Create Group Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20make%20group.jpg)
+![Create Group Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.8%20create%20group.jpg)
 * **9.1** Group Setting Modify Profile Page
-![Group Setting Modify Profile Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.5%20gruop%20setting%20-%20profile.jpg)
+![Group Setting Modify Profile Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.5%20group%20setting%20-%20profile.jpg)
 * **9.2** Group Setting Manage Members Page
 ![Group Setting Manage Members Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/6.6%20group%20setting%20-%20manage%20members.jpg)
 * **9.3** Group Setting Privacy Page
