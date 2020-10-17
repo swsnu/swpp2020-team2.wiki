@@ -703,8 +703,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 17 | go-private-calendar-calendar-view-button | 5.1 |
 | 18 | go-private-calendar-list-view-button | 5.2 |
 | 114 | go-create-group-button | 8.1 |
-| 115 | go-group-setting-modify-profile-button | 9.1 |
-| 116 | create-group-button | 7.1 |
+| 115 | go-group-details-button | 7.1 |
+| 116 | go-group-setting-modify-profile-button | 9.1 |
+| 117 | create-group-button | 7.1 |
 | 19 | go-back-group-details-button | 7.1 |
 | 20 | go-group-setting-modify-profile-button | 9.1 |
 | 21 | go-group-setting-manage-members-button | 9.2 |
@@ -728,9 +729,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 4.3 | 1, 2, 3, 4, 5, 6, 7, 8, 112, 113 |
 | 5.1 | 1, 2, 3, 4, 5, 6, 7, 8, 15, 16, 17, 18 |
 | 5.2 | 1, 2, 3, 4, 5, 6, 7, 8, 15, 16, 17, 18 |
-| 6.1 | 1, 2, 3, 4, 5, 6, 7, 8, 114 |
-| 7.1 | 1, 2, 3, 4, 5, 6, 7, 8, 115 |
-| 8.1 | 1, 2, 3, 4, 5, 6, 7, 8, 116 |
+| 6.1 | 1, 2, 3, 4, 5, 6, 7, 8, 114, 115 |
+| 7.1 | 1, 2, 3, 4, 5, 6, 7, 8, 116 |
+| 8.1 | 1, 2, 3, 4, 5, 6, 7, 8, 117 |
 | 9.1 | 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21, 22 |
 | 9.2 | 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21, 22 |
 | 9.3 | 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21, 22 |
