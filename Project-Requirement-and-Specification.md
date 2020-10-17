@@ -742,7 +742,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * **2.1** My Page
 ![My Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.1%20my%20page.jpg)
 * **2.2** My Profile Page
-!My Profile Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.2%20setting%20-%20profile.jpg)
+![My Profile Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.2%20setting%20-%20profile.jpg)
 * **2.3** My Change password Page
 ![My Change password Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/3.3%20setting%20-%20change%20password.jpg)
 * **2.4** My Preference Page
