@@ -699,7 +699,9 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 110 | go-back-details-button | 4.1 |
 | 111 | edit-event-button | 4.1 |
 | 112 | go-back-calendar-button2 | 3.1/3.2/5.1/5.2 |
-| 113 | create-event-button | 4.1 |
+| 113 | create-event-button2 | 4.1 |
+| 17 | go-private-calendar-calendar-view-button | 5.1 |
+| 18 | go-private-calendar-list-view-button | 5.2 |
 
 ### Relation of Pages
 | Page | Page-changing Elements |
@@ -717,8 +719,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 | 4.1 | 1, 2, 3, 4, 5, 6, 7, 8, 108, 109 |
 | 4.2 | 1, 2, 3, 4, 5, 6, 7, 8, 110, 111 |
 | 4.3 | 1, 2, 3, 4, 5, 6, 7, 8, 112, 113 |
-| 5.1 | |
-| 5.2 | |
+| 5.1 | 1, 2, 3, 4, 5, 6, 7, 8, 15, 16, 17, 18 |
+| 5.2 | 1, 2, 3, 4, 5, 6, 7, 8, 15, 16, 17, 18 |
 | 6.1 | |
 | 7.1 | |
 | 8.1 | |
