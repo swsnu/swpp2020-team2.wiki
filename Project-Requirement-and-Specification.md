@@ -250,10 +250,10 @@ Initially, Almanac will only target Seoul National University students. This ser
   8. The user selects “AI recommendation” from a dropdown menu for sorting options.
   9. The events should be sorted by AI recommendation.
 * Acceptance Test:
-  1. Given three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         When the user selects “recent first” for sorting options                                      Then the events should be displayed in order as follows B, A, C.
-  2. Given three events A, B, C, whose like counts are respectively 100, 5, 20                                         When the user selects “most liked first” for sorting options                                      Then the events should be displayed in order as follows A, C, B.
-  3. Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
-  4. Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
+  1. **Given** three events A, B, C, whose dates are respectively 21st September 2020, 30th September 2020, 12th September 2020                                         **When** the user selects “recent first” for sorting options                                      **Then** the events should be displayed in order as follows B, A, C.
+  2. **Given** three events A, B, C, whose like counts are respectively 100, 5, 20                                         **When** the user selects “most liked first” for sorting options                                      **Then** the events should be displayed in order as follows A, C, B.
+  3. **Given** three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           **When** the user selects “most brought first” for sorting options                                      **Then** the events should be displayed in order as follows C, B, A.
+  4. **Given** the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       **When** the user selects “AI recommendation” for sorting options                                      **Then** the former event should have higher possibility to come first.
 ### Story #7-5: Date in Public Calendar
 * 🏁 Feature: Shows all events in a specific date in Public Calendar
 * Actors: SNU students
@@ -270,10 +270,10 @@ Initially, Almanac will only target Seoul National University students. This ser
   8. The user, who has brought the event, clicks “unbring” button of the event.
   9. The bring count of the event decreases by one and the bringing of the event is cancelled in the user’s private calendar.
 * Acceptance Test: 
-  1. Given the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	When the user clicks the date 12th September 					Then only A should be displayed.
-  2. Given an event whose like count is 3, and the user who has not liked the event yet                                            						When the user clicks “like” button of the event 					Then the user’s like should be saved and the like count of the event should be 4.
-  3. Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
-  4. Given an event whose bring count is 6, and the user who has not brought the event 						               				When the user clicks “bring” button of the event 				Then the user’s bring should be saved and the bring count of the event should be 7.
+  1. **Given** the filtering options of which selected tag is “공연”, two events on 12th September, A and B, whose only tags are respectively “공연” and “장터”	**When** the user clicks the date 12th September 					**Then** only A should be displayed.
+  2. **Given** an event whose like count is 3, and the user who has not liked the event yet                                            						**When** the user clicks “like” button of the event 					**Then** the user’s like should be saved and the like count of the event should be 4.
+  3. **Given** an event whose like count is 4, and the user who has liked the event **When** the user clicks “unlike” button of the event 				**Then** the user’s unlike should be saved and the like count of the event should be 3.
+  4. **Given** an event whose bring count is 6, and the user who has not brought the event 						               				**When** the user clicks “bring” button of the event 				**Then** the user’s bring should be saved and the bring count of the event should be 7.
   5. Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #8: Details Page
 ### Story #8-1: See event details
