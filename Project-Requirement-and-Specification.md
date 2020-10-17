@@ -53,7 +53,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. **Given** the user has chosen “Seoul National University” and written `example@snu.ac.kr` in an email address form **When** the user clicks sign up button **Then** the user should see “The link for signing up is sent to your email” and the mail which contains the sign up link should be sent to `example@snu.ac.kr`.
   2. **Given** the user has given ID not already taken, same password to password and password confirmation, name, department to create an account **When** the user clicks a submit button **Then** the account with given information(ID, password, name, department) should be created and the user should be logged in and redirected to the public calendar page.
 ### Story #2: Sign in
-* Feature: Sign in
+* 🏁 Feature: Sign in
 * Actors: SNU students
 * Precondition: User who has an account has not signed in yet
 * Trigger: User accesses the main page
@@ -67,7 +67,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test:
   1. **Given** the user has created an account of which ID is `exampleid`, password is `examplepw` and filled out the form (`exampleid` and `examplepw` respectively) **When** the user clicks sign in button **Then** the user should be logged in with the corresponding account and redirected to the public calendar page.
 ### Story #3: Change password when forgotten
-* Feature: Change password when the user forgets his/her own password
+* 🏁 Feature: Change password when the user forgets his/her own password
 * Actors: SNU students
 * Precondition: User who has an account has not signed in yet
 * Trigger: User clicks “Forgot Password?” link in the main page
@@ -82,7 +82,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. **Given** the user has not logged in yet **When** the user clicks “Forgot Password?” link in the main page **Then** the user should be redirected to reset password page.
   2. **Given** the user has created an account of which ID is `exampleid` and email is `example@snu.ac.kr` and filled out the form (`exampleid` and `example@snu.ac.kr` respectively) in the reset password page **When** the user clicks the submit button **Then** the mail that contains temporary new password should be sent to `example@snu.ac.kr`
 ### Story #4: Sign in as guest
-* Feature: Sign in as guest
+* 🏁 Feature: Sign in as guest
 * Actors: Anyone interested in university events
 * Precondition: User has not signed in yet
 * Trigger: User clicks “Sign in as guest” link in the main page.
@@ -96,7 +96,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. **Given** the user has not been signed in yet **When** the user clicks sign in as a guest button **Then** the user should be redirected to the sign in as a guest page.
   2. **Given** the user choose SNU from dropdown menu **When** the user clicks sign in button **Then** the user should be logged in as a guest and redirected to the public calendar page
 ### Story #5: Log out
-* Feature: Log out
+* 🏁 Feature: Log out
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User clicks “Log out” button from the profile menu
@@ -106,7 +106,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. **Given** the user has signed in **When** the user clicks “Log out” button	**Then** the user is logged out and redirected to the main page.
 ### Story #6: My Page
 ### Story #6-1: See My Page
-* Feature: See My page
+* 🏁 Feature: See My page
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User clicks “My page” button from the profile menu
@@ -124,7 +124,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. **Given** the user has signed in **When** the user clicks a Change password tab in my page	**Then** my page should display a form for current password, new password, confirm new password.
   4. **Given** the user has signed in **When** the user clicks a Preference tab in my page **Then** my page should display a dropdown menu for language and buttons for background color.
 ### Story #6-2: Modify Profile
-* Feature: Modify Profile
+* 🏁 Feature: Modify Profile
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User clicks “My page” button from the profile menu or clicks “Profile” tab from My page
@@ -139,7 +139,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   2. **Given** the user has signed in **When** the user modify profile image from an apple image to an orange image and clicks the “Complete” button **Then** the user’s profile image should become an orange image.	
   3. **Given** the user has signed in **When** the user modify department from 'Computer Science and Engineering' to 'Mathematical Sciences' and clicks the “Complete” button **Then** the user’s department should become Mathematical Sciences.
 ### Story #6-3: Change password
-* Feature: Change password
+* 🏁 Feature: Change password
 * Actors: SNU students
 * Precondition: User has signed in and is in the My page
 * Trigger: User clicks “Change password” tab from My page
@@ -156,7 +156,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test:
   1. **Given** the user whose password is `examplepw` has signed in **When** the user fills out the form in Change Password tab (`examplepw`, `examplepw2`, `examplepw2` respectively) **Then** the user’s password should become `examplepw2`.
 ### Story #6-4: Change Preferences
-* Feature: Change preferences
+* 🏁 Feature: Change preferences
 * Actors: SNU students
 * Precondition: User has signed in and is in the My page
 * Trigger: User clicks “Preference” tab from My page
@@ -170,7 +170,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. **Given** the user whose language is Korean and background color is white has signed in **When** the user chooses language as English and background color as green **Then** the user’s language should become English and background color should become green.
 ### Story #7: Public Calendar Page
 ### Story #7-1: Change view in Public Calendar 
-* Feature: Change view in Public Calendar
+* 🏁 Feature: Change view in Public Calendar
 * Actors: SNU students
 * Precondition: User has signed in and is in the public calendar page
 * Trigger: User signs in or clicks public calendar tab
@@ -184,7 +184,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. **Given** the user is in Calendar view **When** the user clicks the List view **Then** the user should see the List view of the public calendar
   2. **Given** the user is in List view **When** the user clicks the Calendar view **Then** the user should see the Calendar view of the public calendar
 ### Story #7-2: Change month in Public Calendar 
-* Feature: Change month in Public Calendar
+* 🏁 Feature: Change month in Public Calendar
 * Actors: SNU students
 * Precondition: User has signed in and is in the Calendar view of the public calendar page
 * Trigger: User signs in or clicks public calendar tab
@@ -207,7 +207,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the year box and changes year to 2018                                                               Then the user should see the events of September, 2018.
   4. Given the user is in Calendar view which shows September, 2020 	                                                              When the user clicks the month box and changes month to January                                                               Then the user should see the events of January, 2020.
 ### Story #7-3: Filtering in Public Calendar
-* Feature: Filter in Public Calendar
+* 🏁 Feature: Filter in Public Calendar
 * Actors: SNU students
 * Precondition: User has signed in and is in the Public Calendar page.
 * Trigger: User signs in or clicks public calendar tab.
@@ -235,7 +235,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   8. **Given** the user who has liked event A, not B                                                    **When** the user selected “like” in event filter options 				**Then** only event A should be displayed.
   9. **Given** the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     **When** the user selected the date range from 20th September 2020, to 25th September 2020									**Then** only the former event should be displayed.
 ### Story #7-4: Sorting in Public Calendar 
-* Feature: Sort in Public Calendar
+* 🏁 Feature: Sort in Public Calendar
 * Actors: SNU students
 * Precondition: User has signed in and is in the Public Calendar page.
 * Trigger: User clicks List button in the public calendar page.
@@ -255,7 +255,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. Given three events A, B, C, which were brought by respectively 10, 20, 30 users                                                                                                           When the user selects “most brought first” for sorting options                                      Then the events should be displayed in order as follows C, B, A.
   4. Given the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터”                                       When the user selects “AI recommendation” for sorting options                                      Then the former event should have higher possibility to come first.
 ### Story #7-5: Date in Public Calendar
-* Feature: Shows all events in a specific date in Public Calendar
+* 🏁 Feature: Shows all events in a specific date in Public Calendar
 * Actors: SNU students
 * Precondition: User has signed in and is in the Calendar view of the Public Calendar tab.
 * Trigger: User clicks a date in the calendar view of the public calendar page.
@@ -277,7 +277,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   5. Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #8: Details Page
 ### Story #8-1: See event details
-* Feature: See details of events
+* 🏁 Feature: See details of events
 * Actors: SNU observers
 * Precondition: User has signed in
 * Trigger: User clicks the event in the list view or date modal window or events of the week of the public calendar page.
@@ -288,7 +288,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test: 
   1. **Given** the user who has signed in and the event A of which detail is as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin” **When** the user clicks the event A **Then** the user should be redirected to the details page of event A and the page shows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-2: Post new event
-* Feature: Posts new event in Public Calendar
+* 🏁 Feature: Posts new event in Public Calendar
 * Actors: SNU event hosts
 * Precondition: User has signed in and is a member of at least one group
 * Trigger: User clicks Post Button in the calendar/list view or date modal window of the public calendar page.
@@ -306,7 +306,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test: 
   1. **Given** the user “Son Heungmin” who is a member of group “Zero”               **When** the user fills out the form(title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020) and clicks Post button 	           **Then** the user should be redirected to the new event’s detail page and the event should be displayed in the public calendar and the detail of event should be as follows - title : “Robot Seminar”, category : “Seminar”, group: “Zero”, date: 26th October 2020, last editor : “Son Heungmin”.
 ### Story #8-3: Edit event
-* Feature: Edit a detail of an event
+* 🏁 Feature: Edit a detail of an event
 * Actors: SNU event hosts
 * Precondition: User has signed in and is a member of at least one group that has posted an event.
 * Trigger: User is in the event detail page of an event posted by the user’s group and clicks the “edit” button.
@@ -322,7 +322,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test:
   1. **Given** the user “Son Heungmin” who is a member of group “Zero”, and the event of which detail is as follows - title : “Robot Seminar”, category : “Festival”, group : “Zero”, place : “301-203”, date : 25th October 2020,  time : 15:00-17:00, content : “Hi robot”, image : None, tag : None, last editor : “Park Jisung”		                                                                               	**When** the user modifies the title to “Car Seminar”, the category to “Seminar”, the place to “301-204”, the date to 26th October 2020, the time to 17:00-19:00, the content to “Hi Car”, the image to “Example.jpg”, the tag to “Car”											**Then** the event should be modified as follows - title : “Car Seminar”, category : “Seminar”, group : “Zero”, place : “301-204”, date : 26th October 2020,  time : 17:00-19:00, content : “Hi Car”, image : “Example.jpg”, tag : “Car”, last editor : “Son Heungmin”
 ### Story #8-4: Like/Unlike event
-* Feature: Like/Unlike an event
+* 🏁 Feature: Like/Unlike an event
 * Actors: SNU observers
 * Precondition: User has signed in
 * Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks like/unlike button.
@@ -340,7 +340,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   2. **Given** an event whose like count is four, and the user who has liked the event **When** the user clicks “unlike” button of the event 				**Then** the user’s unlike should be saved and the like count of the event should be three.
 ### Story #9: Private Calendar Page
 ### Story #9-1: Change view in Private Calendar 
-* Feature: Change view in Private Calendar
+* 🏁 Feature: Change view in Private Calendar
 * Actors: SNU students
 * Precondition: User has signed in, not as a guest, and is in the private calendar page
 * Trigger: User clicks private calendar tab
@@ -355,7 +355,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 **Then** the user should see the List view of the private calendar
   2. **Given** the user is in List view 	                                                              **When** the user clicks the Calendar view                                                                **Then** the user should see the Calendar view of the private calendar
 ### Story #9-2: Change month in Private Calendar 
-* Feature: Change month in Private Calendar
+* 🏁 Feature: Change month in Private Calendar
 * Actors: SNU students
 * Precondition: User has signed in, not as a guest, and is in the Calendar view of the private calendar page
 * Trigger: User signs in or clicks private calendar tab
@@ -378,7 +378,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the year box and changes year to 2018                                                               **Then** the user should see the events of September, 2018.
   4. **Given** the user is in Calendar view which shows September, 2020 	                                                              **When** the user clicks the month box and changes month to January                                                               **Then** the user should see the events of January, 2020.
 ### Story #9-3: Filtering in Private Calendar
-* Feature: Filter in Private Calendar
+* 🏁 Feature: Filter in Private Calendar
 * Actors: SNU students
 * Precondition: User has signed in, not as a guest and is in the Privacy Calendar page.
 * Trigger: User clicks private calendar tab.
@@ -406,7 +406,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   8. Given the user who has liked event A, not B                                                    When the user selected “like” in event filter options 				Then only event A should be displayed.
   9. Given the user is in the List view and two events have dates respectively 21st September 2020, 30th September 2020                                                     When the user selected the date range from 20th September 2020, to 25th September 2020									Then only the former event should be displayed.
 ### Story #9-4: Sorting in Private Calendar 
-* Feature: Sort in Private Calendar
+* 🏁 Feature: Sort in Private Calendar
 * Actors: SNU students
 * Precondition: User has signed in, not as a guest and is in the Private Calendar page.
 * Trigger: User clicks the private calendar page.
@@ -426,7 +426,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. **Given** three events A, B, C, which were brought by respectively 10, 20, 30 users **When** the user selects “most brought first” for sorting options **Then** the events should be displayed in order as follows C, B, A.
   4. **Given** the user has liked only the events whose tags includes “공연”, and an event whose only tag is “공연”, and the other event whose only tag is “장터” **When** the user selects “AI recommendation” for sorting options **Then** the former event should have higher possibility to come first.
 ### Story #9-5: Date in Private Calendar
-* Feature: Shows all events in a specific date in Private Calendar
+* 🏁 Feature: Shows all events in a specific date in Private Calendar
 * Actors: SNU students
 * Precondition: User is signed in, not as a guest, and is in the Calendar view of the Private Calendar tab.
 * Trigger: User clicks a date in the calendar view of the private calendar page.
@@ -444,7 +444,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   3. Given an event whose like count is 4, and the user who has liked the event When the user clicks “unlike” button of the event 				Then the user’s unlike should be saved and the like count of the event should be 3.
   4. Given an event whose bring count is 7, and the user who has brought the event 											When the user clicks “unbring” button of the event 				Then the user’s unbring should be saved, which eliminates the event from the private calendar, and the bring count of the event should be 6.
 ### Story #9-6: Bring/Unbring event
-* Feature: Bring/Unbring an event
+* 🏁 Feature: Bring/Unbring an event
 * Actors: SNU observers
 * Precondition: User has signed
 * Trigger: User is in the event detail page of an event or date modal window of the public calendar page and clicks bring/unbring button.
@@ -460,7 +460,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   2. **Given** an event whose bring count is 7, and the user who has brought the event 											**When** the user clicks “unbring” button of the event 				**Then** the user’s unbring should be saved and the bring count of the event should be 6.
 ### Story #10: Group Search Page
 ### Story #10-1: View Groups
-* Feature: Shows groups
+* 🏁 Feature: Shows groups
 * Actors: SNU students
 * Precondition: User has signed in.
 * Trigger: User clicks the group tab.
@@ -471,7 +471,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test: 
   1. **Given** the user is a member of group “UPnL”  and liked the group, and is a member of group “Zero” but did not like the group, and is not a member of “wafflestudio” but liked the group, and is not a member of “HIS” and not liked the group										**When** the user clicks the group tab	 					**Then** the user should be redirected to the group home page and the group home page should show “UPnL” and “Zero” in My Groups, “UPnL” and “wafflestudio” in Liked Groups and “HIS” in Other Recommended Groups.
 ### Story #10-2: Search Groups
-* Feature: Search groups
+* 🏁 Feature: Search groups
 * Actors: SNU students
 * Precondition: User has signed in and in the group search page.
 * Trigger: User writes single or multiple words in the search bar and types Enter or clicks the Search button.
@@ -484,7 +484,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   2. **Given** the group “Zero” of which description is “Everyone come for waffles”, and the group “wafflestudio” of which description is “this is an app dev club”, and the group “HIS” of which description is “the dance club one”             **When** the user searches “waffle” in the search bar	 	 		**Then** the group “Zero” and “wafflestudio”, but not “HIS” should be displayed.
 ### Story #11: Group Details Page
 ### Story #11-1: View group details
-* Feature: Shows details of groups
+* 🏁 Feature: Shows details of groups
 * Actors: SNU students
 * Precondition: User has signed in and is in the group tab
 * Trigger: User clicks a group in the group home page or the group search page.
@@ -497,7 +497,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test:  
   1. Given the group “Zero” of which description is “This is zero”, profile image is “Zero.jpg”, members are “Son Heungmin”, “Park Jisung”, and events are “Car Seminar” and “Robot Seminar”							When the user clicks the group “Zero”	 					Then the details of the group should be displayed.
 ### Story #11-2: Join group
-* Feature: Join a group
+* 🏁 Feature: Join a group
 * Actors: SNU students
 * Precondition: User has signed in and is not a member of the group
 * Trigger: User is in the group detail page of a group and clicks the Join button.
@@ -507,7 +507,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test:
   1. **Given** a group “Zero” and the user who is not a member of the group “Zero”                                            **When** the user clicks the “join” button of the group detail page of “Zero”		**Then** the join application is sent to the group “Zero”.
 ### Story #11-3: Like/Unlike group
-* Feature: Like/Unlike a group
+* 🏁 Feature: Like/Unlike a group
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User is in the group detail page of a group and clicks the Like/Unlike button.
@@ -522,7 +522,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   1. Given a group whose like count is three, and the user who has not liked the group yet                                            						When the user clicks “like” button of the group 					Then the user’s like should be saved and the like count of the group should be four.
   2. Given an group whose like count is four, and the user who has liked the group When the user clicks “unlike” button of the group 				Then the user’s unlike should be saved and the like count of the group should be three.
 ### Story #11-4: Group Notification
-* Feature: Get or Do not get notifications from the group
+* 🏁 Feature: Get or Do not get notifications from the group
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User is in the group detail page of a group and clicks the Notify/Unnotify button.
@@ -538,7 +538,7 @@ Initially, Almanac will only target Seoul National University students. This ser
   2. **Given** the user who gets notification from the group “Zero” of which notification count is 4                                                                                      **When** the user clicks the unnotify button of the group and the group post an event											**Then** the notification count of the group should be 3 and the user does not get notified about the event.
 ### Story #12: Group Setting Page
 ### Story #12-1: Create group
-* Feature: Creates new group
+* 🏁 Feature: Creates new group
 * Actors: SNU students
 * Precondition: User has signed in and is in the group search page
 * Trigger: User clicks the Create group button.
@@ -555,7 +555,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test:
   1. **Given** the user has signed in not as a guest                                                             **When** the user fills out the group name, description, and profile image as “Example”, “This is example”, “example.jpg”					**Then** the new group should be created and the user should be redirected to the group detail page which shows as follows - group name : “Example”, description : “This is example”, profile image : “example.jpg”.
 ### Story #12-2: Modify Profile
-* Feature: Modify Profile of the group
+* 🏁 Feature: Modify Profile of the group
 * Actors: SNU students
 * Precondition: User has signed in and is a member of the group
 * Trigger: User clicks the Setting button in the group detail page of the group or clicks the Profile tab in the group setting page.
@@ -569,7 +569,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test: 
   1. Given the user who is a member of the group “Zero” of which description is “This is zero”, and profile image is “Zero.jpg”					When the user modifies the group name to “One”, description to “This is one”, and profile image to “One.jpg”		 					Then the details of the group is modified as follows - name : “One”, description : “This is one”, profile image : “One.jpg”
 ### Story #12-3: Accept/Reject join application
-* Feature: Accept or reject “join application”
+* 🏁 Feature: Accept or reject “join application”
 * Actors: SNU students
 * Precondition: User is an administrator of the group
 * Trigger: User clicks the Manage members tab in the group setting page.
@@ -583,7 +583,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test: 
   1. **Given** the user who is an administrator of the group which has two join applications from `Park Jisung` and `Son Heungmin`				**When** the user clicks “accept” button for `Park Jisung` and “reject” button for `Son Heungmin`				 					**Then** only `Park Jisung` should become a member of the group.
 ### Story #12-4: Authorization for administrator
-* Feature: Make members administrators
+* 🏁 Feature: Make members administrators
 * Actors: SNU students
 * Precondition: User is a king of the group.
 * Trigger: User clicks the Manage members tab in the group setting page
@@ -597,7 +597,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test: 
   1. **Given** the user who is a king of the group "Zero” of which members includes an administrator `Park Jisung` and a normal member `Son Heungmin`	**When** the user clicks “administrator” buttons of both members		**Then** `Park Jisung` should be a normal member and `Son Heungmin` should be an administrator of the group.
 ### Story #12-5: Change privacy
-* Feature: Change privacy settings
+* 🏁 Feature: Change privacy settings
 * Actors: SNU students
 * Precondition: User is an administrator of the group
 * Trigger: User clicks the Privacy tab in the group setting page
@@ -609,7 +609,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Acceptance Test: 
   1. **Given** the user `Park Jisung` who is an administrator of the group “Zero”, and the user `Son Heungmin` who is not a member of the group “Zero”		 **When** `Park Jisung` changes the privacy setting to “Only members”		**Then** `Park Jisung` should be able to see the members of the group and `Son Heungmin` should not be able to see the members of the group.
 ### Story #13: Report Page
-* Feature: Report an event or a group
+* 🏁 Feature: Report an event or a group
 * Actors: SNU students
 * Precondition: User has signed in
 * Trigger: User clicks “report” button of the event or the group.
