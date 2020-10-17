@@ -782,5 +782,8 @@ Initially, Almanac will only target Seoul National University students. This ser
 ![Report Modal Window](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/7.1%20report%20event.jpg)
 ![Report Modal Window](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/7.2%20report%20group.jpg)
 * **11.1** About Page
+![About Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/8.1%20About.jpg)
 * **12.1** Privacy Page
+![Privacy Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/8.2%20Privacy.jpg)
 * **13.1** Terms Page
+![Terms Page](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/8.3%20Terms.jpg)
