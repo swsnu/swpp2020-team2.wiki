@@ -567,7 +567,7 @@ Initially, Almanac will only target Seoul National University students. This ser
 * Exception:
   1. The user leaves blank in the group name. 
 * Acceptance Test: 
-  1. Given the user who is a member of the group “Zero” of which description is “This is zero”, and profile image is “Zero.jpg”					When the user modifies the group name to “One”, description to “This is one”, and profile image to “One.jpg”		 					Then the details of the group is modified as follows - name : “One”, description : “This is one”, profile image : “One.jpg”
+  1. **Given** the user who is a member of the group “Zero” of which description is “This is zero”, and profile image is “Zero.jpg”					**When** the user modifies the group name to “One”, description to “This is one”, and profile image to “One.jpg”		 					**Then** the details of the group is modified as follows - name : “One”, description : “This is one”, profile image : “One.jpg”
 ### Story #12-3: Accept/Reject join application
 * 🏁 Feature: Accept or reject “join application”
 * Actors: SNU students
