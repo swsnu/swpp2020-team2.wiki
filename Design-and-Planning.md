@@ -1,9 +1,6 @@
-# Design and Planning Document
+# Almanac
+Design and Planning Document
 
-## Project Name
-Almanac
-
-## Design and Planning Document
 > Rev. 1.0 2020-10-27 - initial version
 
 ## System Architecture
