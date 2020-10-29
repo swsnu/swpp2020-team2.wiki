@@ -58,7 +58,7 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 * **13** Terms
   * **13.1** Terms Page
 
-**Design Details**<br />
+## Frontend Design
 
 ## Backend Design
 ### API
