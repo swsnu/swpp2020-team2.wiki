@@ -9,6 +9,7 @@ Design and Planning Document
 
 ## System Architecture
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide2.JPG)
+Almanac uses React as frontend and Django as backend. nginx and gUnicorn are used as a web server and a web server gateway interface, respectively. Almanac uses SendGrid to send emails to users who wants to sign up or change passwords.
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide3.JPG)
 
 ## Design Details
