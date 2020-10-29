@@ -1,17 +1,11 @@
 # Almanac
 Design and Planning Document
-
-> Rev. 1.0 2020-10-27 - initial version
+> 2020/10/27, Version 1.0
 
 ## System Architecture
 ### Model:
 
 ### View:
-
-Project Name<br />
-Design and Planning Document <br />
-??/??/??, <br />
-Version major.minor<br />
 
 **Instructions**<br />
 This is a design and planning document template for SWPP. Please fill out this template carefully.  
