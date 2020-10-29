@@ -9,6 +9,7 @@ Design and Planning Document
 
 ## System Architecture
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide2.JPG)
+![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide3.JPG)
 
 ## Design Details
 ### Model:
