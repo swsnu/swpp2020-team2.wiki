@@ -396,7 +396,7 @@ The concentration of frontend and backend in each sprint differs, and our member
 |Privacy|View “privacy”|1|0.5|5|||
 |Terms|View “terms”|1|0.5|5|||
 
-**Testing Plan**<br />
+## **Testing Plan**<br />
 
-**Registering Issues**<br />
+## **Registering Issues**<br />
 
