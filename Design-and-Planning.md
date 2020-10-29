@@ -84,7 +84,15 @@ Here you should describe the **high-level architecture** of your system: the maj
 
 | **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-|||||||
+|User|/signup|X|Create new user|X|X|
+||/signin|X|Log in|X|X|
+||/signout|Log out|X|X|X|
+||/user/:id|Get specific user|X|X|X|
+||/user/:id/like_event/:eventid|X|X|Like/Unlike specific event|X|
+||/user/:id/bring_event/:eventid|X|X|Bring/Unbring specific event|X|
+||/user/:id/like_group/:groupid|X|X|Like/Unlike specific group|X|
+||/user/:id/get_notification/:groupid|X|X|Get/Unget notification of specific group|X|
+||/user/:id/join/:groupid|X|X|Join/Unjoin specific group|X|
 
 
 **Implementation Plan**<br />
