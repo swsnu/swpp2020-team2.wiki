@@ -59,6 +59,187 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
   * **13.1** Terms Page
 
 ## Frontend Design
+### Frontend Components
+(image about components & relations)
+(descriptions of each components)
+ 
+### Frontend Algorithms
+#### Components
+1. main
+- onClickSignin(username: string, password: string) : Call backend signin api, if it is accepted, redirect to PublicCalendar page. If not, alert the user.
+- onClickSignup() : Call Email api to send the user signUpLink corresponding the one’s university. 
+- onClickChangePassword() : Redirect to ResetPassword page.
+- onClickGuestSignI() : Redirect to GuestSignIn page.
+ 
+2. ResetPassword
+- onClickConfirm() : Change a password. 
+ 
+3. GuestSignIn
+- onClickConfirm()
+ 
+4. Signup
+-onClickConfirm()
+-onClickTerms()
+ 
+4. MyPage
+-onClickSetting()
+ 
+5. PersonalSettingProfile
+-onClickUploadImage()
+-onClickConfirm()
+-onClickBack()
+ 
+6. PersonalSettingPassword
+-onClickConfirm()
+-onClickBack()
+ 
+7. PersonalSettingPreference
+-onClickConfirm()
+-onClickBack()
+ 
+8.PublicCalendar
+-onClickCreateEvent()
+ 
+9.PrivateCalendar
+ 
+10.EventDetail
+-onClickEditEvent()
+-onClickBringEvent()
+-onClickLikeEvent
+-onClickReportEvent
+-onClickDeleteEvent
+-onClickBack()
+ 
+11.CreateEvent
+-onClickUploadImage
+-onClickCreateEvent
+-onClickBack()
+ 
+12. EditEvent
+-onClickUploadImage
+-onClickEditEvent
+-onClickBack()
+ 
+13. GroupHome
+-onClickSearch
+-onClickCreateGroup
+ 
+14. SearchGroup
+-onClickSearch
+ 
+15.CreateGroup
+-onClickUploadImage
+-onClickCreateGroup
+ 
+16. GroupDetail
+- onClickLikeGroup
+- onClickNoticeGroup
+- onClickJoinGroup
+- onClickReportGroup
+- onClickGroupSetting
+ 
+17. GroupSettingProfile
+- onClickUploadImage
+- onClickConfirm
+- onClickBack
+ 
+18.GroupSettingMembers
+- onClickConfirm
+- onClickBack
+ 
+19. GroupSettingPrivacy
+- onClickConfirm
+- onClickBack
+ 
+20. About
+21. Privacy
+22. Terms
+ 
+ 
+#### Subcomponents
+1. BottomBar
+- onClickAbout()
+- onClickPrivacy()
+- onClickTerms()
+ 
+2. TopBar
+-onClickPublic()
+-onClickPrivate()
+-onClickGroup()
+-onClickMyPage()
+-onClickSignOut()
+ 
+3. Notification
+-onClickCheck()
+ 
+4. ColorButton
+-onClickColorButton()
+ 
+5. CalendarView
+--onClickPrevMonth()
+-onClickNextMonth()
+ 
+6. ListView
+ 
+7. CalendarSideBar
+ 
+8. Event
+- onClickBringEvent()
+- onClickLikeEvent()
+- onClickReportEvent()
+- onClickEventDetail()
+ 
+9. Group
+- onClickLikeGroup()
+- onClickNoticeGroup()
+- onClickJoinGroup()
+- onClickReportGroup()
+- onClickGroupDetail()
+ 
+10. PersonalSettingSidebar
+- onClickProfile()
+- onClickChangePassword()
+- onClickPreference()
+ 
+11. GroupSettingSidebar
+- onClickProfile()
+- onClickMembers()
+- onClickPrivacy()
+ 
+12. ReportEvent
+- onClickReportEvent()
+ 
+13. ReportGroup
+- onClickReportGroup()
+ 
+#### Service
+1. UserService
+- signUp
+- signIn
+- signOut
+- getUserById
+- changePassword
+- changeProfileImage
+- changeName
+- changeDepartment
+- changeLanguage
+- changeBackgroundColor
+ 
+2. EventService
+- getEventById
+- getEventByDay
+- createEvent
+- editEvent
+- deleteEvent
+ 
+3. GroupService
+- getGroupById
+- createGroup
+- changeName
+- changeDescription
+- changeImage
+- changeMembers
+- changePrivacy
 
 ## Backend Design
 ### API
