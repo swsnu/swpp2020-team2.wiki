@@ -1,6 +1,6 @@
 # Almanac
 Design and Planning Document
-> 2020/10/27, Version 1.0
+2020/10/27 version 1.0
 
 ## System Architecture
 ### Model:
