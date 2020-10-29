@@ -1,11 +1,55 @@
 # Almanac
 Design and Planning Document
+
 2020/10/27 version 1.0
+
+## Document Revision History
+
+> Rev. 1.0 2020-10-27 - initial version
 
 ## System Architecture
 ### Model:
 
 ### View:
+* **1** Sign in/up
+  * **1.1** Home Page
+  * **1.2** Reset Password Page
+  * **1.3** Sign in as Guest Page
+  * **1.4** Sign up Page
+* **2** My
+  * **2.1** My Page
+  * **2.2** My Profile Page
+  * **2.3** My Change password Page
+  * **2.4** My Preference Page
+* **3** Public Calendar
+  * **3.1** Public Calendar Calendar View Page
+  * **3.1.1** Day Modal Window
+  * **3.2** Public Calendar List View Page
+* **4** Details
+  * **4.1** Details Page
+  * **4.2** Details Modify Page
+  * **4.3** Details Create Page
+* **5** Private Calendar
+  * **5.1** Private Calendar Calendar View Page
+  * **5.2** Private Calendar List View Page
+* **6** Group Search
+  * **6.1** Group Search Page
+* **7** Group Details
+  * **7.1** Group Details Page
+* **8** Create Group
+  * **8.1** Create Group Page
+* **9** Create Setting
+  * **9.1** Group Setting Modify Profile Page
+  * **9.2** Group Setting Manage Members Page
+  * **9.3** Group Setting Privacy Page
+* **10** Report
+  * **10.1.1** Report Modal Window
+* **11** About
+  * **11.1** About Page
+* **12** Privacy
+  * **12.1** Privacy Page
+* **13** Terms
+  * **13.1** Terms Page
 
 **Instructions**<br />
 This is a design and planning document template for SWPP. Please fill out this template carefully.  
