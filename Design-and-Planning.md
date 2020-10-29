@@ -8,8 +8,11 @@ Design and Planning Document
 > Rev. 1.0 2020-10-27 - initial version
 
 ## System Architecture
+![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide2.JPG)
+
+## Design Details
 ### Model:
-https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide1.JPG
+![E-R diagram](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide1.JPG)
 
 ### View:
 * **1** Sign in/up
