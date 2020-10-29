@@ -346,10 +346,10 @@ Here are the relations between services and components.
 
 
 **Implementation Plan**<br />
-In our service, the key feature is writing and posting events in the public calendar. To implement this, the group feature must be implemented in advance since the event host is a member of a group. Due to priority, tasks on the same page, such as sorting and filtering in the public calendar, are separately assigned to sprints. Tasks in sprints are assigned in order to remove dependencies.
-Every feature needed for writing and posting events in the public calendar are assigned to sprint 3. After accomplishing sprint 3, the user could create a group and manage group members. Also, the user could write an event as the host. At this point, models and api in the backend are almost implemented except the filtering, sorting, and recommendation system.
-Several features for user’s convenience are assigned to sprint 4. Like, bring, and getting notification features enable users to express interests in events and groups. Then, the private calendar displays the user’s customized calendar. Since there are a few tasks in the backend, we will mainly focus on the frontend.
-The remaining features are assigned to sprint 5. They contain the challenging features such as filtering, sorting, and recommendation system. Also, report, about, privacy, terms are additional features for completeness of our service. 
+In our service, the key feature is writing and posting events in the public calendar. To implement this, the group feature must be implemented in advance since the event host is a member of a group. Due to priority, tasks on the same page, such as sorting and filtering in the public calendar, are separately assigned to sprints. Tasks in sprints are assigned in order to remove dependencies.    
+Every feature needed for writing and posting events in the public calendar are assigned to sprint 3. After accomplishing sprint 3, the user could create a group and manage group members. Also, the user could write an event as the host. At this point, models and api in the backend are almost implemented except the filtering, sorting, and recommendation system.    
+Several features for user’s convenience are assigned to sprint 4. Like, bring, and getting notification features enable users to express interests in events and groups. Then, the private calendar displays the user’s customized calendar. Since there are a few tasks in the backend, we will mainly focus on the frontend.    
+The remaining features are assigned to sprint 5. They contain the challenging features such as filtering, sorting, and recommendation system. Also, report, about, privacy, terms are additional features for completeness of our service.     
 The concentration of frontend and backend in each sprint differs, and our members will develop both frontend and backend.
 
 | **Page** | **Feature** | **Difficulties** | **Time (hours)** | **Sprints** | **Person** | **Challenge** |
