@@ -60,8 +60,7 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 
 ## Frontend Design
 ### Frontend Components
-(image about components & relations)
-(descriptions of each components)
+![frontend components](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Components.jpg)
  
 ### Frontend Algorithms
 #### Components
@@ -211,7 +210,11 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
  
 13. ReportGroup
 - onClickReportGroup()
- 
+
+### Frontend Relations
+![frontend components relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Component%20Diagram.jpg) 
+![frontend components & services relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Service%20Component%20Diagram.vpd.jpg)
+
 #### Service
 1. UserService
 - signUp
@@ -240,6 +243,7 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 - changeImage
 - changeMembers
 - changePrivacy
+
 
 ## Backend Design
 ### API
