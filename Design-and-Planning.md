@@ -60,6 +60,7 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 
 ## Frontend Design
 ### Frontend Components
+Here is frontend components, subcomponents, and services. The attributes and the methods of each component are listed in each box.
 ![frontend components](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Components.jpg)
  
 ### Frontend Algorithms
@@ -212,7 +213,9 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 - onClickReportGroup()
 
 ### Frontend Relations
+Here are the relations between components
 ![frontend components relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Component%20Diagram.jpg) 
+Here are the relations between services and components
 ![frontend components & services relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Service%20Component%20Diagram.vpd.jpg)
 
 #### Service
