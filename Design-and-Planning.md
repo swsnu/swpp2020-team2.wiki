@@ -346,6 +346,51 @@ Here are the relations between services and components.
 
 
 **Implementation Plan**<br />
+In our service, the key feature is writing and posting events in the public calendar. To implement this, the group feature must be implemented in advance since the event host is a member of a group. Due to priority, tasks on the same page, such as sorting and filtering in the public calendar, are separately assigned to sprints. Tasks in sprints are assigned in order to remove dependencies.
+Every feature needed for writing and posting events in the public calendar are assigned to sprint 3. After accomplishing sprint 3, the user could create a group and manage group members. Also, the user could write an event as the host. At this point, models and api in the backend are almost implemented except the filtering, sorting, and recommendation system.
+Several features for user’s convenience are assigned to sprint 4. Like, bring, and getting notification features enable users to express interests in events and groups. Then, the private calendar displays the user’s customized calendar. Since there are a few tasks in the backend, we will mainly focus on the frontend.
+The remaining features are assigned to sprint 5. They contain the challenging features such as filtering, sorting, and recommendation system. Also, report, about, privacy, terms are additional features for completeness of our service. 
+The concentration of frontend and backend in each sprint differs, and our members will develop both frontend and backend.
+
+| **Page** | **Feature** | **Difficulties** | **Time (hours)** | **Sprints** | **Person** | **Challenge** |
+| ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
+|Sign in/up|Sign up|2|1|3||Sign up via email link|
+||Sign in with id and password|1|0.5|3|||
+||Sign in as a guest|1|0.5|3|||
+||Change password when forgotten|1|0.5|3||Send temporary password to email|
+|My Page|Click profile menu, my page button and go to my page|1|0.5|4|||
+||Modify profile|1|0.5|4|||
+||Change password|1|0.5|4|||
+||Change preferences|1|0.5|4|||
+|Public calendar|Go to public calendar and change view (calendar view/ list view)|2|3|3|||
+||Change month in calendar view|1|1|3|||
+||Filtering|4|1d|5||Filter with chosen options|
+||Sorting|5|7d|5||AI recommendation|
+||View modal window of specific date|3|2|3|||
+|Details|View event details|2|1|3|||
+||Post new event|3|2|3|||
+||Edit event|3|2|3|||
+||Like/unlike event|1|0.5|4|||
+||Bring/unbring event|2|1|4|||
+|Private Calendar|Go to public calendar and change view (calendar view/ list view)|2|3|4|||
+||Change month in calendar view|1|1|4|||
+||Filtering|4|1d|5||Filter with chosen options|
+||Sorting|5|7d|5||AI recommendation|
+|Group Search|Go to group search page and view my groups|2|3|3|||
+||View liked groups, and recommended groups|5|3d|5||Categorize groups and sort by likes, recommendation|
+||Search groups|4|3|5||Search with keywords|
+|Group Details|Go to group details page and view group details|2|1|3|||
+||Join group|2|1|3|||
+||Like/Unlike group|1|0.5|4|||
+||Get/Unget notification|3|3|4||Send notification of posted event to notified users|
+|Create Group|Create new group|2|1|3|||
+|Group Setting|Modify profile|1|0.5|3|||
+||Manage members|1|2|3|||
+||Change privacy|1|0.5|4|||
+|Report|Report event/group|2|1|5|||
+|About|View “about”|1|0.5|5|||
+|Privacy|View “privacy”|1|0.5|5|||
+|Terms|View “terms”|1|0.5|5|||
 
 **Testing Plan**<br />
 
