@@ -93,6 +93,38 @@ Here you should describe the **high-level architecture** of your system: the maj
 ||/user/:id/like_group/:groupid|X|X|Like/Unlike specific group|X|
 ||/user/:id/get_notification/:groupid|X|X|Get/Unget notification of specific group|X|
 ||/user/:id/join/:groupid|X|X|Join/Unjoin specific group|X|
+|Event|/event/upload|X|Upload new event|X|X|
+||/event/:id|Get specific event|X|Edit specific event|X|
+||/event/date|Get event list by date|X|X|X|
+||/event/group|Get event list by group|X|X|Delete all events of specific group|
+||/event/category|Get event list by category|X|X|X|
+||/event/tag|Get event list by tag|X|X|X|
+||/event|Get list of all events|X|X|X|
+|Category|/category|X|Create new category|X|X|
+||/category/name|Get specific category by name|X|X|X|
+||/category/:id|Get specific category|X|X|Delete specific category|
+|Tag|/tag|X|Create new tag|X|X|
+||/tag/name|Get specific tag by name|X|X|X|
+||/tag:id|Get specific tag|X|X|Delete specific tag|
+|Department|/department|X|Create new department|X|
+||/department/name|Get department by name|X|X|X|
+||/department/:id|Get specific department|X|X|Delete specific department|
+|University|/university|X|Create new university|X|X|
+||/university/:id|Get specific university|X|X|Delete specific university|
+||/university/:name|Get university by name|X|X|X|
+|Image|/image|X|Create new image|X|X|
+||/image/:id|Get specific image|X|X|Delete specific image|
+|Group|/group|Get list of all groups|X|X|X|
+||/group/create|X|Create new group|X|X|
+||/group/:id|Get specific group|X|X|Delete specific group|
+|Event_report|/event_report|Get list of all event reports|Create new event report|X|X|
+||/event_report/:id|Get specific event report|X|X|Delete specific event report|
+||/event_report/event/:id|Get list of event reports by event|X|X|X|
+|Group_report|/group_report|Get list of all group reports|Create new group report|X|X|
+||/group_report/:id|Get specific group report|X|X|Delete specific group report|
+||/group_report/group/:id|Get list of group reports by group|X|X|X|
+|Image|/image|X|Create new image|X|X|
+||/image/:id|Get specific image|X|X|Delete specific image|
 
 
 **Implementation Plan**<br />
