@@ -80,7 +80,8 @@ Here you should describe the **high-level architecture** of your system: the maj
 
 **Design Details**<br />
 
-###Backend Design
+## Backend Design
+### API
 
 | **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
@@ -125,6 +126,53 @@ Here you should describe the **high-level architecture** of your system: the maj
 ||/group_report/group/:id|Get list of group reports by group|X|X|X|
 |Image|/image|X|Create new image|X|X|
 ||/image/:id|Get specific image|X|X|Delete specific image|
+
+### Model
+
+| **Model** | **Field name** | **Type** |
+| ---------- | ---------- | ---------- |
+|User|username|Char Field(max_length = 20)|
+||first_name|Text Field|
+||last_name|Text Field|
+||password|Char Field(max_length = 20)|
+||email|Text Field|
+||university|Foreign Key(University)|
+||department|Foreign Key(Department)|
+||profile|Foreign Key(Image)|
+||likes|ManyToMany Field(Event)|
+||brings|ManyToMany Field(Event)|
+||gets_notification|ManyToMany Field(Group)|
+|Event|title|Char Field(max_length = 64)|
+||category|Foreign Key(Category)|
+||group|Foreign Key(Group)|
+||place|Text Field|
+||date|Date Field|
+||begin_time|Time Field|
+||end_time|Time Field|
+||content|Text Field|
+||image|Foreign Key(Image)|
+||count_liked|Integer Field|
+||count_brought|Integer Field|
+|Category|name|Char Field(max_length = 20)|
+|Tag|name|Char Field(max_length = 20)|
+|Group|name|Char Field(max_length = 20)|
+||member|ManyToMany Field(User)|
+||admin|ManyToMany Field(User)|
+||king|ManyToMany Field(User)|
+||description|Text Field|
+||count_liked|Integer Field|
+||count_notification|Integer Field|
+||profile|Foreign Key(Image)|
+||privacy|Integer Field|
+|Event_Report|event|Foreign Key(Event)|
+||reporter|Foreign Key(User)|
+||content|Text Field|
+|Group_Report|group|Foreign Key(Group)|
+||reporter|Foreign Key(User)|
+||content|Text Field|
+|Department|name|Char Field(max_length = 20)|
+|University|name|Char Field(max_length = 20)|
+|Image|image|Image Field|
 
 
 **Implementation Plan**<br />
