@@ -24,19 +24,19 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
   * **1.3** Sign in as Guest Page (/guest_signin)
   * **1.4** Sign up Page (/signup)
 * **2** My
-  * **2.1** My Page (/)
-  * **2.2** My Profile Page
-  * **2.3** My Change password Page
-  * **2.4** My Preference Page
+  * **2.1** My Page (/mypage)
+  * **2.2** My Profile Page (/mypage/profile)
+  * **2.3** My Change password Page (/mypage/password)
+  * **2.4** My Preference Page (/mypage/preference)
 * **3** Public Calendar
-  * **3.1** Public Calendar Page
+  * **3.1** Public Calendar Page (/public)
   * **3.1.1** Day Modal Window
 * **4** Details
-  * **4.1** Details Page
-  * **4.2** Details Modify Page
-  * **4.3** Details Create Page
+  * **4.1** Details Page (/details/:event_id)
+  * **4.2** Details Modify Page (/details/modify/:event_id)
+  * **4.3** Details Create Page (/details/create)
 * **5** Private Calendar
-  * **5.1** Private Calendar Page
+  * **5.1** Private Calendar Page (/private)
 * **6** Group Search
   * **6.1** Group Home Page
   * **6.2** Group Search Page
