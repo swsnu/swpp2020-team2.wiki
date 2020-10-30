@@ -271,7 +271,7 @@ Here are backend design details. We use the models which we describe above (in d
 ||/user/:id/join/:groupid|X|X|Join/Unjoin specific group|X|
 ||/user/:id/change_password|X|X|Change password of specific user|X|
 ||/user/:id/change_profile|X|X|Change profile of specific user|X|
-||/user/:id/change_bgcolor|X|X|Change background color of specific user|X|
+||/user/:id/change_background|X|X|Change background color of specific user|X|
 ||/user/:id/change_language|X|X|Change language of specific user|X|
 |Event|/event/upload|X|Upload new event|X|X|
 ||/event/:id|Get specific event|X|Edit specific event|X|
