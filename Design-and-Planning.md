@@ -19,7 +19,7 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 
 ### View:
 * **1** Sign in/up
-  * **1.1** Home Page (/home)
+  * **1.1** Home Page (/home, /)
   * **1.2** Reset Password Page (/reset_password)
   * **1.3** Sign in as Guest Page (/guest_signin)
   * **1.4** Sign up Page (/signup)
@@ -38,24 +38,24 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 * **5** Private Calendar
   * **5.1** Private Calendar Page (/private)
 * **6** Group Search
-  * **6.1** Group Home Page
-  * **6.2** Group Search Page
+  * **6.1** Group Home Page (/group/home)
+  * **6.2** Group Search Page (/group/search)
 * **7** Group Details
-  * **7.1** Group Details Page
+  * **7.1** Group Details Page (/group/details/:group_id)
 * **8** Create Group
-  * **8.1** Create Group Page
+  * **8.1** Create Group Page (/group/create)
 * **9** Create Setting
-  * **9.1** Group Setting Modify Profile Page
-  * **9.2** Group Setting Manage Members Page
-  * **9.3** Group Setting Privacy Page
+  * **9.1** Group Setting Modify Profile Page (/group/profile/:group_id)
+  * **9.2** Group Setting Manage Members Page (/group/members/:group_id)
+  * **9.3** Group Setting Privacy Page (/group/privacy/:group_id)
 * **10** Report
   * **10.1.1** Report Modal Window
 * **11** About
-  * **11.1** About Page
+  * **11.1** About Page (/about)
 * **12** Privacy
-  * **12.1** Privacy Page
+  * **12.1** Privacy Page (/privacy)
 * **13** Terms
-  * **13.1** Terms Page
+  * **13.1** Terms Page (/terms)
 
 ### Controller:
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/controller.png)
