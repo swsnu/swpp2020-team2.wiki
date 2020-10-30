@@ -19,8 +19,8 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 
 ### View:
 * **1** Sign in/up
-  * **1.1** Home Page
-  * **1.2** Reset Password Page
+  * **1.1** Home Page (/home)
+  * **1.2** Reset Password Page (/)
   * **1.3** Sign in as Guest Page
   * **1.4** Sign up Page
 * **2** My
