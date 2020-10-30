@@ -295,6 +295,10 @@ Here are backend design details. We use the models which we describe above (in d
 |Group|/group|Get list of all groups|X|X|X|
 ||/group/create|X|Create new group|X|X|
 ||/group/:id|Get specific group|X|X|Delete specific group|
+||/group/:id/admin/:userid|X|X|Authorize/Deauthorize administrator|X|
+||/group/:id/king/:userid|X|X|Change king to specific user|X|
+||/group/:id/change_profile|X|X|Change profile image|X|
+||/group/:id/change_privacy|X|X|Change privacy|X|
 |Event_report|/event_report|Get list of all event reports|Create new event report|X|X|
 ||/event_report/:id|Get specific event report|X|X|Delete specific event report|
 ||/event_report/event/:id|Get list of event reports by event|X|X|X|
