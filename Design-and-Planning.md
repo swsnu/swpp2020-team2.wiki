@@ -195,7 +195,7 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickGroupDetail() : Redirect to GroupSettingProfile page.
 
 10. GroupCalendar
-- onClickEvent() : Redirect to GroupDetail page of selected event.
+- onClickEvent() : Redirect to EventDetail page of selected event.
  
 11. PersonalSettingSidebar
 - onClickProfile() : Redirect to PersonalSettingProfile page.
