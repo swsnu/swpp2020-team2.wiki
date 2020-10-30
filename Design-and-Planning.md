@@ -24,6 +24,7 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 The above are the diagram of relations of views (pages).
 * **1** Sign in/up
   * **1.1** Home Page (/home, /)
+    * This page handles sign in and sign up.
   * **1.2** Reset Password Page (/reset_password)
   * **1.3** Sign in as Guest Page (/guest_signin)
   * **1.4** Sign up Page (/signup)
