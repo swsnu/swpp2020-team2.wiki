@@ -81,28 +81,28 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickConfirm() : Redirect to Main page.
 - onClickTerms() : Redirect to Terms page.
  
-4. MyPage
+5. MyPage
 - onClickSetting() : Redirect to PersonalSettingProfile page.
  
-5. PersonalSettingProfile
+6. PersonalSettingProfile
 - onClickUploadImage() : Call Filesystem api.
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to MyPage page.
  
-6. PersonalSettingPassword
+7. PersonalSettingPassword
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to MyPage page.
  
-7. PersonalSettingPreference
+8. PersonalSettingPreference
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to MyPage page.
  
-8.PublicCalendar
+9.PublicCalendar
 - onClickCreateEvent() : Redirect to CreateEvent page.
  
-9.PrivateCalendar
+10.PrivateCalendar
  
-10.EventDetail
+11.EventDetail
 - onClickEditEvent(userId:number, eventId: number) : Redirect to EditEvent page.
 - onClickBringEvent(userId:number, eventId: number) : The selected event would be saved into PrivateCalendar.
 - onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in.
@@ -110,50 +110,50 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickDeleteEvent(userId:number, eventId: number) : The event would be deleted from the user’s event list. Redirect to Mycalendar page.
 - onClickBack() : Redirect to previous page.
  
-11.CreateEvent
+12.CreateEvent
 - onClickUploadImage() : Upload the images corresponding to the new event.  Call Filesystem Api. 
 - onClickCreateEvent() : The event is saved. Redirect to EventDetail page corresponding to the new event.
 - onClickBack() : Redirect to PublicCalendar page.
  
-12. EditEvent
+13. EditEvent
 - onClickUploadImage() : Upload the images corresponding to the event.  Call Filesystem Api. 
 - onClickEditEvent() : The event is saved. Redirect to EventDetail page corresponding to the modified event.
 - onClickBack() : Redirect to EventDetail page.
  
-13. GroupHome
+14. GroupHome
 - onClickSearch(searchTerm: string) : Redirect to SearchGroup page with searchTerm input value.
 - onClickCreateGroup(userId:number) : Redirect to CreateGroup page.
  
-14. SearchGroup
+15. SearchGroup
 - onClickSearch(searchTerm: string) : Redirect to SearchGroup page with searchTerm input value.
  
-15.CreateGroup
+16.CreateGroup
 - onClickUploadImage() : Upload the ProfileImage corresponding to a new group.  Call Filesystem Api. 
 - onClickCreateGroup() : A new group is saved. Redirect to GroupDetail page corresponding to the new group.
  
-16. GroupDetail
+17. GroupDetail
 - onClickLikeGroup(userId:number, groupId: number) : The selected group would be an element of LikeGroupList of the user who is logged in.
 - onClickNoticeGroup(userId:number, groupId: number) : The selected group would be an element of NoticeGroupList of the user who is logged in.
 - onClickJoinGroup(userId:number, groupId: number) : The logged in user sends a request to the group managers to be a member of the group.
 - onClickReportGroup(userId:number, groupId: number) : If user thinks the group has a problem, the user can report the group to app’s managers. Redirect to ReportGroup page. 
 - onClickGroupSetting(userId:number, groupId: number) : Redirect to GroupSettingProfile page.
  
-17. GroupSettingProfile
+18. GroupSettingProfile
 - onClickUploadImage() : Upload the ProfileImage corresponding to the selected group. Call Filesystem Api. 
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to the GroupDetail. If user doesn’t click the onClickConfirm(), the information would not be changed as modified information.
  
-18.GroupSettingMembers
+19.GroupSettingMembers
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to GroupDetail page.
  
-19. GroupSettingPrivacy
+20. GroupSettingPrivacy
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to GroupDetail page.
  
-20. About
-21. Privacy
-22. Terms
+21. About
+22. Privacy
+23. Terms
  
  
 #### Subcomponents
@@ -242,8 +242,8 @@ Here are the relations between services and components.
 - deleteEvent(eventId: numver) -> Promise<status: boolean, reason: enum, event: object>: Call Backend Api to delete the event, and return the result.
  
 3. GroupService
-- getGroupById(grouptId: number) -> Promise<status:boolean, reason:enum, group: object>: Call Backend Api, and return the result.
-- createGroup -> Promise<status:boolean, reason:enum, groupId: number>: Call Backend Api to create a new group, and return the result.
+- getGroupById(groupId: number) -> Promise<status:boolean, reason:enum, group: object>: Call Backend Api, and return the result.
+- createGroup() -> Promise<status:boolean, reason:enum, groupId: number>: Call Backend Api to create a new group, and return the result.
 - changeName(groupId: number, name: string) -> Promise<status:boolean, reason:enum>: Call Backend Api to edit the event, and return the result.
 - changeDescription(groupId: number, description: string) ->Promise<status:boolean, reason:enum>: Call Backend Api to edit the event, and return the result.
 - changeImage(groupId: number, photo: image) ->Promise<status:boolean, reason:enum>: Call Backend Api to edit the GroupProfileImage, and return the result.
