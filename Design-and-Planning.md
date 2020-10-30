@@ -29,18 +29,17 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
   * **2.3** My Change password Page
   * **2.4** My Preference Page
 * **3** Public Calendar
-  * **3.1** Public Calendar Calendar View Page
+  * **3.1** Public Calendar Page
   * **3.1.1** Day Modal Window
-  * **3.2** Public Calendar List View Page
 * **4** Details
   * **4.1** Details Page
   * **4.2** Details Modify Page
   * **4.3** Details Create Page
 * **5** Private Calendar
-  * **5.1** Private Calendar Calendar View Page
-  * **5.2** Private Calendar List View Page
+  * **5.1** Private Calendar Page
 * **6** Group Search
-  * **6.1** Group Search Page
+  * **6.1** Group Home Page
+  * **6.2** Group Search Page
 * **7** Group Details
   * **7.1** Group Details Page
 * **8** Create Group
