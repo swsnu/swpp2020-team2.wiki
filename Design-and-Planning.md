@@ -283,7 +283,7 @@ Here are backend design details. We use the models which we describe above (in d
 |Tag|/tag|X|Create new tag|X|X|
 ||/tag/name|Get specific tag by name|X|X|X|
 ||/tag:id|Get specific tag|X|X|Delete specific tag|
-|Department|/department|X|Create new department|X|
+|Department|/department|X|Create new department|X|X|
 ||/department/name|Get department by name|X|X|X|
 ||/department/:id|Get specific department|X|X|Delete specific department|
 |University|/university|X|Create new university|X|X|
