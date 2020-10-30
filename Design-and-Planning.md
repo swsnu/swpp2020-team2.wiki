@@ -67,89 +67,89 @@ Here is frontend components, subcomponents, and services. The attributes and the
 #### Components
 1. main
 - onClickSignin(username: string, password: string) : Call backend signin api, if it is accepted, redirect to PublicCalendar page. If not, alert the user.
-- onClickSignup() : Call Email api to send the user signUpLink corresponding the one’s university. 
+- onClickSignup(username: string, password: string,universityId: number, departmentId: number, firstName: string, lastName: string) : Call Email api to send the user signUpLink corresponding the one’s university. 
 - onClickChangePassword() : Redirect to ResetPassword page.
-- onClickGuestSignI() : Redirect to GuestSignIn page.
+- onClickGuestSigIn() : Redirect to GuestSignIn page.
  
 2. ResetPassword
-- onClickConfirm() : Change a password. 
+- onClickConfirm(userId: number, password: string) : Change a password. 
  
 3. GuestSignIn
-- onClickConfirm()
+- onClickConfirm(universityId: number) : Redirect to PublicCalnedar page.
  
 4. Signup
--onClickConfirm()
--onClickTerms()
+- onClickConfirm() : Redirect to Main page.
+- onClickTerms() : Redirect to Terms page.
  
 4. MyPage
--onClickSetting()
+- onClickSetting() : Redirect to PersonalSettingProfile page.
  
 5. PersonalSettingProfile
--onClickUploadImage()
--onClickConfirm()
--onClickBack()
+- onClickUploadImage() : Call Filesystem api.
+- onClickConfirm() : Save the modified information.
+- onClickBack() : Redirect to MyPage page.
  
 6. PersonalSettingPassword
--onClickConfirm()
--onClickBack()
+- onClickConfirm() : Save the modified information.
+- onClickBack() : Redirect to MyPage page.
  
 7. PersonalSettingPreference
--onClickConfirm()
--onClickBack()
+- onClickConfirm() : Save the modified information.
+- onClickBack() : Redirect to MyPage page.
  
 8.PublicCalendar
--onClickCreateEvent()
+- onClickCreateEvent() : Redirect to CreateEvent page.
  
 9.PrivateCalendar
  
 10.EventDetail
--onClickEditEvent()
--onClickBringEvent()
--onClickLikeEvent
--onClickReportEvent
--onClickDeleteEvent
--onClickBack()
+- onClickEditEvent(userId:number, eventId: number) : Redirect to EditEvent page.
+- onClickBringEvent(userId:number, eventId: number) : The selected event would be saved into PrivateCalendar.
+- onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in.
+- onClickReportEvent(userId:number, eventId: number) : If user thinks the event has the problem, the user can report the event to app’s managers. Redirect to ReportEvent page. 
+- onClickDeleteEvent(userId:number, eventId: number) : The event would be deleted from the user’s event list. Redirect to Mycalendar page.
+- onClickBack() : Redirect to previous page.
  
 11.CreateEvent
--onClickUploadImage
--onClickCreateEvent
--onClickBack()
+- onClickUploadImage() : Upload the images corresponding to the new event.  Call Filesystem Api. 
+- onClickCreateEvent() : The event is saved. Redirect to EventDetail page corresponding to the new event.
+- onClickBack() : Redirect to PublicCalendar page.
  
 12. EditEvent
--onClickUploadImage
--onClickEditEvent
--onClickBack()
+- onClickUploadImage() : Upload the images corresponding to the event.  Call Filesystem Api. 
+- onClickEditEvent() : The event is saved. Redirect to EventDetail page corresponding to the modified event.
+- onClickBack() : Redirect to EventDetail page.
  
 13. GroupHome
--onClickSearch
--onClickCreateGroup
+- onClickSearch(searchTerm: string) : Redirect to SearchGroup page with searchTerm input value.
+- onClickCreateGroup(userId:number) : Redirect to CreateGroup page.
  
 14. SearchGroup
--onClickSearch
+- onClickSearch(searchTerm: string) : Redirect to SearchGroup page with searchTerm input value.
  
 15.CreateGroup
--onClickUploadImage
--onClickCreateGroup
+- onClickUploadImage() : Upload the ProfileImage corresponding to a new group.  Call Filesystem Api. 
+- onClickCreateGroup() : A new group is saved. Redirect to GroupDetail page corresponding to the new group.
  
 16. GroupDetail
-- onClickLikeGroup
-- onClickNoticeGroup
-- onClickJoinGroup
-- onClickReportGroup
-- onClickGroupSetting
+- onClickLikeGroup(userId:number, groupId: number) : The selected group would be an element of LikeGroupList of the user who is logged in.
+- onClickNoticeGroup(userId:number, groupId: number) : The selected group would be an element of NoticeGroupList of the user who is logged in.
+- onClickJoinGroup(userId:number, groupId: number) : The logged in user sends a request to the group managers to be a member of the group.
+- onClickReportGroup(userId:number, groupId: number) : If user thinks the group has a problem, the user can report the group to app’s managers. Redirect to ReportGroup page. 
+- onClickGroupSetting(userId:number, groupId: number) : Redirect to GroupSettingProfile page.
  
 17. GroupSettingProfile
-- onClickUploadImage
-- onClickConfirm
-- onClickBack
+- onClickUploadImage() : Upload the ProfileImage corresponding to the selected group. Call Filesystem Api. 
+- onClickConfirm() : Save the modified information.
+- onClickBack() : Redirect to the GroupDetail. If user doesn’t click the onClickConfirm(), the information would not be changed as modified information.
  
 18.GroupSettingMembers
-- onClickConfirm
-- onClickBack
+- onClickConfirm() : Save the modified information.
+- onClickBack() : Redirect to GroupDetail page.
  
 19. GroupSettingPrivacy
-- onClickConfirm
-- onClickBack
+- onClickConfirm() : Save the modified information.
+- onClickBack() : Redirect to GroupDetail page.
  
 20. About
 21. Privacy
@@ -158,59 +158,58 @@ Here is frontend components, subcomponents, and services. The attributes and the
  
 #### Subcomponents
 1. BottomBar
-- onClickAbout()
-- onClickPrivacy()
-- onClickTerms()
+- onClickAbout() : Redirect to About page.
+- onClickPrivacy() : Redirect to Privacy page.
+- onClickTerms() : Redirect to Terms page.
  
 2. TopBar
--onClickPublic()
--onClickPrivate()
--onClickGroup()
--onClickMyPage()
--onClickSignOut()
+- onClickPublic() : Redirect to PublicCalendar page.
+- onClickPrivate() : Redirect to PrivateCalendar page.
+- onClickGroup() : Redirect to GroupHome page.
+- onClickMyPage() : Redirect to Mypage page.
+- onClickSignOut() : Redirect to Main page with logging out.
  
 3. Notification
--onClickCheck()
+- onClickCheck(notificationId: number) : Redirect to the Detail page corresponding to the notification.
  
 4. ColorButton
--onClickColorButton()
+- onClickColorButton() : Change the color to the selected color.
  
 5. CalendarView
---onClickPrevMonth()
--onClickNextMonth()
+- onClickPrevMonth() : Change the view to the previous month.
+- onClickNextMonth() : Change the view to the next month.
  
 6. ListView
- 
 7. CalendarSideBar
- 
 8. Event
-- onClickBringEvent()
-- onClickLikeEvent()
-- onClickReportEvent()
-- onClickEventDetail()
+- onClickBringEvent(userId:number, eventId: number) : The selected event would be saved into PrivateCalendar.
+- onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in.
+- onClickReportEvent(userId:number, eventId: number) :  If user thinks the event has the problem, the user can report the event to app’s managers. Redirect to ReportEvent page. 
+- onClickEventDetail() : Redirect to EventDetail page corresponding to the event.
  
 9. Group
-- onClickLikeGroup()
-- onClickNoticeGroup()
-- onClickJoinGroup()
-- onClickReportGroup()
-- onClickGroupDetail()
+- onClickLikeGroup(userId:number, groupId: number) : The selected group would be an element of LikeGroupList of the user who is logged in.
+- onClickNoticeGroup(userId:number, groupId: number) : The selected group would be an element of NoticeGroupList of the user who is logged in.
+- onClickJoinGroup(userId:number, groupId: number) : The logged in user sends a request to the group managers to be a member of the group.
+- onClickReportGroup(userId:number, groupId: number) : If user thinks the group has a problem, the user can report the group to app’s managers. Redirect to ReportGroup page. 
+- onClickGroupDetail() : Redirect to GroupSettingProfile page.
  
 10. PersonalSettingSidebar
-- onClickProfile()
-- onClickChangePassword()
-- onClickPreference()
+- onClickProfile() : Redirect to PersonalSettingProfile page.
+- onClickChangePassword() : Redirect to PersonalSettingPassword page.
+- onClickPreference() : Redirect to PersonalSettingPreference page.
  
 11. GroupSettingSidebar
-- onClickProfile()
-- onClickMembers()
-- onClickPrivacy()
+- onClickProfile() : Redirect to GroupSettingProfile page.
+- onClickMembers() : Redirect to GroupSettingMembers page.
+- onClickPrivacy() : Redirect to GroupSettingPrivacy page.
  
 12. ReportEvent
-- onClickReportEvent()
+- onClickReportEvent() : The event title and content information are saved and sent to app’s manager. Then the modal would be quit.
  
 13. ReportGroup
-- onClickReportGroup()
+- onClickReportGroup() : The group title and content information are saved and sent to app’s manager. Then the modal would be quit.
+ 
 
 ### Frontend Relations
 Here are the relations between components.
@@ -219,34 +218,34 @@ Here are the relations between components.
 Here are the relations between services and components.
 ![frontend components & services relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Service%20Component%20Diagram.vpd.jpg)
 
-#### Service
+#### Services
 1. UserService
-- signUp
-- signIn
-- signOut
-- getUserById
-- changePassword
-- changeProfileImage
-- changeName
-- changeDepartment
-- changeLanguage
-- changeBackgroundColor
+- signUp(username: string, password: string,universityId: number, departmentId: number, firstName: string, lastName: string) -> Promise<{status: boolean, reason: enum, user: object}>: Call Backend Api, and return the result.
+- signIn(username: string, password: string) -> Promise<status: boolean, reason: enum, user: object>: Call Backend Api, and return the result
+- signOut() : Promise<status: boolean, reason: enum, user: object>: Call Backend Api, and return the result.
+- getUserById(userId: number) ->Promise<status: boolean, reason: enum, user: object>: Call Backend Api, and return the user.
+- changePassword(userId: number, password: string) ->Promise<{status: boolean, reason: enum}>: Call Backend Api , and return the result.
+- changeProfileImage(userId: number) ->Promise<{status: boolean, reason: enum, photoId: number}>: Call Backend Api, and return the result.
+- changeName(userId: number, name: string) ->Promise<{status: boolean, reason: enum}>: Call Backend Api, and return the result.
+- changeDepartment(userId: number, departmentId: number) ->Promise<{status: boolean, reason: enum}>: Call Backend Api, and return the result.
+- changeLanguage(userId: number, languageId: number)  ->Promise<{status: boolean, reason: enum}>: Call Backend Api, and return the result.
+- changeBackgroundColor(userId: number, colorId: number)  ->Promise<{status: boolean, reason: enum}>: Call Backend Api, and return the result.
  
 2. EventService
-- getEventById
-- getEventByDay
-- createEvent
-- editEvent
-- deleteEvent
+- getEventById(eventId: number) ->Promise<status: boolean, reason: enum, event: object>: Call Backend Api, and return the event.
+- getEventByDay(year: number, month: number, day: number) ->Promise<status: boolean, reason: enum, events: []>: Call Backend Api, and return the event.
+- createEvent(title: string, groupId: number, date: string, categoryId: number, place: string, startTime: string, endTime: string, photos: image[], Tags: string[]) ->Promise<status: boolean, reason: enum, event: object>: Call Backend Api to create a new event, and return the result.
+- editEvent(eventId: number) ->Promise<status: boolean, reason: enum, event: object>: Call Backend Api to edit the event, and return the result.
+- deleteEvent(eventId: numver) -> Promise<status: boolean, reason: enum, event: object>: Call Backend Api to delete the event, and return the result.
  
 3. GroupService
-- getGroupById
-- createGroup
-- changeName
-- changeDescription
-- changeImage
-- changeMembers
-- changePrivacy
+- getGroupById(grouptId: number) -> Promise<status:boolean, reason:enum, group: object>: Call Backend Api, and return the result.
+- createGroup -> Promise<status:boolean, reason:enum, groupId: number>: Call Backend Api to create a new group, and return the result.
+- changeName(groupId: number, name: string) -> Promise<status:boolean, reason:enum>: Call Backend Api to edit the event, and return the result.
+- changeDescription(groupId: number, description: string) ->Promise<status:boolean, reason:enum>: Call Backend Api to edit the event, and return the result.
+- changeImage(groupId: number, photo: image) ->Promise<status:boolean, reason:enum>: Call Backend Api to edit the GroupProfileImage, and return the result.
+- changeMembers(groupId: number) ->Promise<status:boolean, reason:enum>: Call Backend Api to manage the group members, and return the result.
+- changePrivacy(groupId: number, privacy: string) ->Promise<status:boolean, reason:enum>: Call Backend Api to edit the GroupPrivacy, and return the result.
 
 
 ## Backend Design
