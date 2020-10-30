@@ -364,42 +364,42 @@ The concentration of frontend and backend in each sprint differs, and our member
 
 | **Page** | **Feature** | **Difficulties** | **Time (hours)** | **Sprints** | **Person** | **Challenge** |
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-|Sign in/up|Sign up|2|1|3||Sign up via email link|
-||Sign in with id and password|1|0.5|3|||
-||Sign in as a guest|1|0.5|3|||
-||Change password when forgotten|1|0.5|3||Send temporary password to email|
-|My Page|Click profile menu, my page button and go to my page|1|0.5|4|||
-||Modify profile|1|0.5|4|||
-||Change password|1|0.5|4|||
-||Change preferences|1|0.5|4|||
-|Public calendar|Go to public calendar and change view (calendar view/ list view)|2|3|3|||
-||Change month in calendar view|1|1|3|||
-||Filtering|4|1d|5||Filter with chosen options|
-||Sorting|5|7d|5||AI recommendation|
-||View modal window of specific date|3|2|3|||
-|Details|View event details|2|1|3|||
-||Post new event|3|2|3|||
-||Edit event|3|2|3|||
-||Like/unlike event|1|0.5|4|||
-||Bring/unbring event|2|1|4|||
-|Private Calendar|Go to public calendar and change view (calendar view/ list view)|2|3|4|||
-||Change month in calendar view|1|1|4|||
-||Filtering|4|1d|5||Filter with chosen options|
-||Sorting|5|7d|5||AI recommendation|
-|Group Search|Go to group search page and view my groups|2|3|3|||
-||View liked groups, and recommended groups|5|3d|5||Categorize groups and sort by likes, recommendation|
-||Search groups|4|3|5||Search with keywords|
-|Group Details|Go to group details page and view group details|2|1|3|||
-||Join group|2|1|3|||
-||Like/Unlike group|1|0.5|4|||
-||Get/Unget notification|3|3|4||Send notification of posted event to notified users|
-|Create Group|Create new group|2|1|3|||
-|Group Setting|Modify profile|1|0.5|3|||
-||Manage members|1|2|3|||
-||Change privacy|1|0.5|4|||
-|Report|Report event/group|2|1|5|||
-|About|View “about”|1|0.5|5|||
-|Privacy|View “privacy”|1|0.5|5|||
+|Sign in/up|Sign up|2|1|3|이래건|Sign up via email link|
+||Sign in with id and password|1|0.5|3|이래건||
+||Sign in as a guest|1|0.5|3|이래건||
+||Change password when forgotten|1|0.5|3|이래건|Send temporary password to email|
+|My Page|Click profile menu, my page button and go to my page|1|0.5|4|김재우||
+||Modify profile|1|0.5|4|김재우||
+||Change password|1|0.5|4|김재우||
+||Change preferences|1|0.5|4|김재우||
+|Public calendar|Go to public calendar and change view (calendar view/ list view)|2|3|3|신동민||
+||Change month in calendar view|1|1|3|신동민||
+||Filtering|4|1d|5|김재우, 오승택|Filter with chosen options|
+||Sorting|5|7d|5|김재우, 신동민, 오승택, 이래건|AI recommendation|
+||View modal window of specific date|3|2|3|오승택||
+|Details|View event details|2|1|3|오승택||
+||Post new event|3|2|3|오승택||
+||Edit event|3|2|3|오승택||
+||Like/unlike event|1|0.5|4|이래건||
+||Bring/unbring event|2|1|4|신동민||
+|Private Calendar|Go to public calendar and change view (calendar view/ list view)|2|3|4|신동민||
+||Change month in calendar view|1|1|4|신동민||
+||Filtering|4|1d|5|김재우, 신동민|Filter with chosen options|
+||Sorting|5|7d|5|김재우, 신동민, 오승택, 이래건|AI recommendation|
+|Group Search|Go to group search page and view my groups|2|3|3|오승택||
+||View liked groups, and recommended groups|5|3d|5|오승택, 이래건|Categorize groups and sort by likes, recommendation|
+||Search groups|4|3|5|오승택|Search with keywords|
+|Group Details|Go to group details page and view group details|2|1|3|김재우||
+||Join group|2|1|3|김재우||
+||Like/Unlike group|1|0.5|4|김재우||
+||Get/Unget notification|3|3|4|김재우|Send notification of posted event to notified users|
+|Create Group|Create new group|2|1|3|오승택||
+|Group Setting|Modify profile|1|0.5|3|오승택||
+||Manage members|1|2|3|오승택||
+||Change privacy|1|0.5|4|오승택||
+|Report|Report event/group|2|1|5|김재우||
+|About|View “about”|1|0.5|5|이래건||
+|Privacy|View “privacy”|1|0.5|5|신동민||
 |Terms|View “terms”|1|0.5|5|||
 
 ## **Testing Plan**<br />
