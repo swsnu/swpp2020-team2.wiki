@@ -252,6 +252,7 @@ Here are the relations between services and components.
 
 
 ## Backend Design
+Here are backend design details. We use the models which we describe above (in design details).    
 ### API
 
 | **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
