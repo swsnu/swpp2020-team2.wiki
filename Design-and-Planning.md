@@ -5,7 +5,7 @@ Design and Planning Document
 
 ## Document Revision History
 
-> Rev. 1.0 2020-10-27 - initial version
+> Rev. 1.0 2020-10-31 - initial version
 
 ## System Architecture
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide2.JPG)
@@ -49,7 +49,8 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
   * **9.2** Group Setting Manage Members Page (/group/members/:group_id)
   * **9.3** Group Setting Privacy Page (/group/privacy/:group_id)
 * **10** Report
-  * **10.1.1** Report Modal Window
+  * **10.1.1** Report Event Modal Window
+  * **10.1.2** Report Group Modal Window
 * **11** About
   * **11.1** About Page (/about)
 * **12** Privacy
