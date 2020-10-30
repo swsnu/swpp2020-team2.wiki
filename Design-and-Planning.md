@@ -406,17 +406,17 @@ The concentration of frontend and backend in each sprint differs, and our member
 ### Unit Test
 We will test all components and modules. The code will be tested using the following framework, over 90% coverage.
         
-React: Jest & Enzyme    
-Django: Python unit test    
+ - React: Jest & Enzyme    
+ - Django: Python unit test    
     
 ### Functional Test
 We will test RESTful API through django python unit test as in hw4. Since we use SendGrid to send an email, we will test it too.    
     
-Django: Python unit test    
-SendGrid: manual testing    
+ - Django: Python unit test    
+ - SendGrid: manual testing    
     
 ### Integration Test
 We will use Travis CI for integration tests, including checking coding style.    
       
-Travis CI    
+ - Travis CI    
     
