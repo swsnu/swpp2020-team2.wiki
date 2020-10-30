@@ -27,16 +27,22 @@ The above are the diagram of relations of views (pages).
     * A user can sign in and be redirected to Public Calendar Page.
     * New user receives an email for sign up if he/she provides the valid email.
   * **1.2** Reset Password Page (/reset_password)
-    * A user receives an email which has a link to Public Calendar Page if he/she provides valid ID and email. Then he/she can reset the password.
+    * A user receives an email which has a link to Public Calendar Page if he/she provides valid ID and email.
+    * After that, the user can change password (by visiting My Change password Page).
   * **1.3** Sign in as Guest Page (/guest_signin)
     * A user without email can sign in as guest, and then use the service with limitations.
   * **1.4** Sign up Page (/signup)
     * A user can sign up and be redirected to Public Calendar Page.
 * **2** My
   * **2.1** My Page (/mypage)
+    * A user can show his/her personal information.
   * **2.2** My Profile Page (/mypage/profile)
+    * A user can renew profile image.
+    * A user can modify name or department.
   * **2.3** My Change password Page (/mypage/password)
+    * A user can change password.
   * **2.4** My Preference Page (/mypage/preference)
+    * A user can choose preferences (language and background color).
 * **3** Public Calendar
   * **3.1** Public Calendar Page (/public)
   * **3.1.1** Day Modal Window
