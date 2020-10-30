@@ -395,12 +395,12 @@ The concentration of frontend and backend in each sprint differs, and our member
 ||Get/Unget notification|3|3|4|김재우|Send notification of posted event to notified users|
 |Create Group|Create new group|2|1|3|오승택||
 |Group Setting|Modify profile|1|0.5|3|오승택||
-||Manage members|1|2|3|오승택||
+||Manage members|1|2|3|이래건||
 ||Change privacy|1|0.5|4|오승택||
 |Report|Report event/group|2|1|5|김재우||
 |About|View “about”|1|0.5|5|이래건||
 |Privacy|View “privacy”|1|0.5|5|신동민||
-|Terms|View “terms”|1|0.5|5|||
+|Terms|View “terms”|1|0.5|5|오승택||
 
 ## **Testing Plan**<br />
 
