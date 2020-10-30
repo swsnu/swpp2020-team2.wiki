@@ -219,7 +219,7 @@ Here are the relations between components.
 ![frontend components relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Component%20Diagram.jpg) 
 
 Here are the relations between services and components.
-![frontend components & services relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Service%20Component%20Diagram.vpd.jpg)
+![frontend components & services relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Service%20Component%20Diagram.jpg)
 
 #### Services
 1. UserService
