@@ -214,13 +214,6 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickReportGroup() : The group title and content information are saved and sent to app’s manager. Then the modal would be quit.
  
 
-### Frontend Relations
-Here are the relations between components.
-![frontend components relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Component%20Diagram.jpg) 
-
-Here are the relations between services and components.
-![frontend components & services relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Service%20Component%20Diagram.jpg)
-
 #### Services
 1. UserService
 - signUp(username: string, password: string,universityId: number, departmentId: number, firstName: string, lastName: string) -> Promise<{status: boolean, reason: enum, user: object}>: Call Backend Api, and return the result.
@@ -249,6 +242,14 @@ Here are the relations between services and components.
 - changeImage(groupId: number, photo: image) ->Promise<status:boolean, reason:enum>: Call Backend Api to edit the GroupProfileImage, and return the result.
 - changeMembers(groupId: number) ->Promise<status:boolean, reason:enum>: Call Backend Api to manage the group members, and return the result.
 - changePrivacy(groupId: number, privacy: string) ->Promise<status:boolean, reason:enum>: Call Backend Api to edit the GroupPrivacy, and return the result.
+
+
+### Frontend Relations
+Here are the relations between components.
+![frontend components relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Component%20Diagram.jpg) 
+
+Here are the relations between services and components.
+![frontend components & services relations](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Frontend%20Service%20Component%20Diagram.jpg)
 
 
 ## Backend Design
