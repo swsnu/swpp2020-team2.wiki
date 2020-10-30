@@ -326,6 +326,8 @@ Here are backend design details. We use the models which we describe above (in d
 ||university|Foreign Key(University)|
 ||department|Foreign Key(Department)|
 ||profile|Foreign Key(Image)|
+||background|Foreign Key(Background)|
+||language|Foreign Key(Language)|
 ||likes|ManyToMany Field(Event)|
 ||brings|ManyToMany Field(Event)|
 ||gets_notification|ManyToMany Field(Group)|
