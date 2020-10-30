@@ -309,7 +309,10 @@ Here are backend design details. We use the models which we describe above (in d
 ||/group_report/group/:id|Get list of group reports by group|X|X|X|
 |Image|/image|X|Create new image|X|X|
 ||/image/:id|Get specific image|X|X|Delete specific image|
-
+|Background|/background|X|Create new background|X|X|
+||/background/:id|Get specific background|X|X|Delete specific background|
+|Language|/language|X|Create new language|X|X|
+||/language/:id|Get specific language|X|X|Delete specific language|
 
 ### Model
 
