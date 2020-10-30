@@ -97,12 +97,12 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to MyPage page.
  
-9.PublicCalendar
+9. PublicCalendar
 - onClickCreateEvent() : Redirect to CreateEvent page.
  
-10.PrivateCalendar
+10. PrivateCalendar
  
-11.EventDetail
+11. EventDetail
 - onClickEditEvent(userId:number, eventId: number) : Redirect to EditEvent page.
 - onClickBringEvent(userId:number, eventId: number) : The selected event would be saved into PrivateCalendar.
 - onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in.
@@ -110,7 +110,7 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickDeleteEvent(userId:number, eventId: number) : The event would be deleted from the user’s event list. Redirect to Mycalendar page.
 - onClickBack() : Redirect to previous page.
  
-12.CreateEvent
+12. CreateEvent
 - onClickUploadImage() : Upload the images corresponding to the new event.  Call Filesystem Api. 
 - onClickCreateEvent() : The event is saved. Redirect to EventDetail page corresponding to the new event.
 - onClickBack() : Redirect to PublicCalendar page.
@@ -127,7 +127,7 @@ Here is frontend components, subcomponents, and services. The attributes and the
 15. SearchGroup
 - onClickSearch(searchTerm: string) : Redirect to SearchGroup page with searchTerm input value.
  
-16.CreateGroup
+16. CreateGroup
 - onClickUploadImage() : Upload the ProfileImage corresponding to a new group.  Call Filesystem Api. 
 - onClickCreateGroup() : A new group is saved. Redirect to GroupDetail page corresponding to the new group.
  
@@ -143,7 +143,7 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to the GroupDetail. If user doesn’t click the onClickConfirm(), the information would not be changed as modified information.
  
-19.GroupSettingMembers
+19. GroupSettingMembers
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to GroupDetail page.
  
