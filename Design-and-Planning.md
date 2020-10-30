@@ -18,6 +18,10 @@ Almanac uses **React** as frontend, **Django** as backend, and **MySQL** as data
 The above diagram is the E-R diagram of models in Almanac. In each table, connected to the model's name, there are three columns. First column shows the fields (with <u>underlines</u> for primary keys), second column shows the example values, and third column shows the type of the field (with **bold** if the value should be neither null nor blank)
 
 ### View:
+![diagram1](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide4.JPG)
+![diagram2](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide5.JPG)
+![diagram3](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide6.JPG)
+The above are the diagram of relations of views (pages).
 * **1** Sign in/up
   * **1.1** Home Page (/home, /)
   * **1.2** Reset Password Page (/reset_password)
