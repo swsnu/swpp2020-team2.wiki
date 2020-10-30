@@ -58,6 +58,9 @@ The above diagram is the E-R diagram of models in Almanac. In each table, connec
 * **13** Terms
   * **13.1** Terms Page
 
+### Controller:
+(https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/controller_image.png)
+
 ## Frontend Design
 ### Frontend Components
 Here is frontend components, subcomponents, and services. The attributes and the methods of each component are listed in each box.
