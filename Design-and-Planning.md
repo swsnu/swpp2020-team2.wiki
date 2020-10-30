@@ -193,21 +193,24 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickJoinGroup(userId:number, groupId: number) : The logged in user sends a request to the group managers to be a member of the group.
 - onClickReportGroup(userId:number, groupId: number) : If user thinks the group has a problem, the user can report the group to app’s managers. Redirect to ReportGroup page. 
 - onClickGroupDetail() : Redirect to GroupSettingProfile page.
+
+10. GroupCalendar
+- onClickEvent() : Redirect to GroupDetail page of selected event.
  
-10. PersonalSettingSidebar
+11. PersonalSettingSidebar
 - onClickProfile() : Redirect to PersonalSettingProfile page.
 - onClickChangePassword() : Redirect to PersonalSettingPassword page.
 - onClickPreference() : Redirect to PersonalSettingPreference page.
  
-11. GroupSettingSidebar
+12. GroupSettingSidebar
 - onClickProfile() : Redirect to GroupSettingProfile page.
 - onClickMembers() : Redirect to GroupSettingMembers page.
 - onClickPrivacy() : Redirect to GroupSettingPrivacy page.
  
-12. ReportEvent
+13. ReportEvent
 - onClickReportEvent() : The event title and content information are saved and sent to app’s manager. Then the modal would be quit.
  
-13. ReportGroup
+14. ReportGroup
 - onClickReportGroup() : The group title and content information are saved and sent to app’s manager. Then the modal would be quit.
  
 
