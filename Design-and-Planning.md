@@ -357,6 +357,9 @@ Here are backend design details. We use the models which we describe above (in d
 |Department|name|Char Field(max_length = 20)|
 |University|name|Char Field(max_length = 20)|
 |Image|image|Image Field|
+|Background|background|Integer Field|
+|Language|language|Integer Field|
+
 
 
 ## Implementation Plan
