@@ -265,6 +265,10 @@ Here are the relations between services and components.
 ||/user/:id/like_group/:groupid|X|X|Like/Unlike specific group|X|
 ||/user/:id/get_notification/:groupid|X|X|Get/Unget notification of specific group|X|
 ||/user/:id/join/:groupid|X|X|Join/Unjoin specific group|X|
+||/user/:id/change_password|X|X|Change password of specific user|X|
+||/user/:id/change_profile|X|X|Change profile of specific user|X|
+||/user/:id/change_bgcolor|X|X|Change background color of specific user|X|
+||/user/:id/change_language|X|X|Change language of specific user|X|
 |Event|/event/upload|X|Upload new event|X|X|
 ||/event/:id|Get specific event|X|Edit specific event|X|
 ||/event/date|Get event list by date|X|X|X|
