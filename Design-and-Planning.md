@@ -48,6 +48,7 @@ The above are the diagram of relations of views (pages).
     * A user can see all posted events in Calendar View or List View.
     * A user can filter or sort events in the way he/she wants.
   * **3.1.1** Day Modal Window
+    * A user can see all events of the day he/she chose, in a form of list.
 * **4** Details
   * **4.1** Details Page (/details/:event_id)
     * All details of an event is shown, including title, group, category, date, time, place, content, images and tags.
@@ -83,7 +84,9 @@ The above are the diagram of relations of views (pages).
     * A user can modify privacy setting of the group.
 * **10** Report
   * **10.1.1** Report Event Modal Window
+    * A user can report events with reasons.
   * **10.1.2** Report Group Modal Window
+    * A user can report groups with reasons.
 * **11** About
   * **11.1** About Page (/about)
     * A user can see general information about Almanac.
