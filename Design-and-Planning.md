@@ -61,13 +61,18 @@ The above are the diagram of relations of views (pages).
     * A user can filter or sort events in the way he/she wants.
 * **6** Group Search
   * **6.1** Group Home Page (/group/home)
+    * A user can see all groups in three tabs(groups he/she liked, his/her groups, other groups).
   * **6.2** Group Search Page (/group/search)
+    * A user can search for groups matching with the searched string.
 * **7** Group Details
   * **7.1** Group Details Page (/group/details/:group_id)
+    * A user can see all details of the group.
 * **8** Create Group
   * **8.1** Create Group Page (/group/create)
+    * A user can create a new group.
 * **9** Create Setting
   * **9.1** Group Setting Modify Profile Page (/group/profile/:group_id)
+    * A user can modify profile of the group.
   * **9.2** Group Setting Manage Members Page (/group/members/:group_id)
   * **9.3** Group Setting Privacy Page (/group/privacy/:group_id)
 * **10** Report
