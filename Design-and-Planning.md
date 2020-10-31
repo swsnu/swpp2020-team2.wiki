@@ -50,11 +50,11 @@ The above are the diagram of relations of views (pages).
   * **3.1.1** Day Modal Window
 * **4** Details
   * **4.1** Details Page (/details/:event_id)
-    * All details of an event is shown, including title, category, date, time, place, content, images and tags.
+    * All details of an event is shown, including title, group, category, date, time, place, content, images and tags.
   * **4.2** Details Modify Page (/details/modify/:event_id)
     * A user can modify the details of already posted event.
   * **4.3** Details Create Page (/details/create)
-    * A user can create new event.
+    * A user can create new event with his/her group, if he/she has the admin permission.
 * **5** Private Calendar
   * **5.1** Private Calendar Page (/private)
     * A user can see all brought events in Calendar View or List View.
@@ -70,12 +70,14 @@ The above are the diagram of relations of views (pages).
     * The name, description, events of the groups, and members and their roles are shown.
 * **8** Create Group
   * **8.1** Create Group Page (/group/create)
-    * A user can create a new group.
+    * A user can create a new group and be a king of the group.
 * **9** Create Setting
   * **9.1** Group Setting Modify Profile Page (/group/profile/:group_id)
     * A user can modify group name, description or profile image of the group.
   * **9.2** Group Setting Manage Members Page (/group/members/:group_id)
     * A user can accept or reject join requests.
+    * A king user can give admin permissions to other member, or remove admin permissions from other member.
+    * A king user can expel group members.
     * A king user can give king permission to other member.
   * **9.3** Group Setting Privacy Page (/group/privacy/:group_id)
     * A user can modify privacy setting of the group.
