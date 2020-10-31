@@ -45,13 +45,20 @@ The above are the diagram of relations of views (pages).
     * A user can choose preferences (language and background color).
 * **3** Public Calendar
   * **3.1** Public Calendar Page (/public)
+    * A user can see all posted events in Calendar View or List View.
+    * A user can filter or sort events in the way he/she wants.
   * **3.1.1** Day Modal Window
 * **4** Details
   * **4.1** Details Page (/details/:event_id)
+    * All details of an event is shown, including title, category, date, time, place, content, images and tags.
   * **4.2** Details Modify Page (/details/modify/:event_id)
+    * A user can modify the details of already posted event.
   * **4.3** Details Create Page (/details/create)
+    * A user can create new event.
 * **5** Private Calendar
   * **5.1** Private Calendar Page (/private)
+    * A user can see all brought events in Calendar View or List View.
+    * A user can filter or sort events in the way he/she wants.
 * **6** Group Search
   * **6.1** Group Home Page (/group/home)
   * **6.2** Group Search Page (/group/search)
