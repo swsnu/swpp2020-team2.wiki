@@ -67,23 +67,30 @@ The above are the diagram of relations of views (pages).
 * **7** Group Details
   * **7.1** Group Details Page (/group/details/:group_id)
     * A user can see all details of the group.
+    * The name, description, events of the groups, and members and their roles are shown.
 * **8** Create Group
   * **8.1** Create Group Page (/group/create)
     * A user can create a new group.
 * **9** Create Setting
   * **9.1** Group Setting Modify Profile Page (/group/profile/:group_id)
-    * A user can modify profile of the group.
+    * A user can modify group name, description or profile image of the group.
   * **9.2** Group Setting Manage Members Page (/group/members/:group_id)
+    * A user can accept or reject join requests.
+    * A king user can give king permission to other member.
   * **9.3** Group Setting Privacy Page (/group/privacy/:group_id)
+    * A user can modify privacy setting of the group.
 * **10** Report
   * **10.1.1** Report Event Modal Window
   * **10.1.2** Report Group Modal Window
 * **11** About
   * **11.1** About Page (/about)
+    * A user can see general information about Almanac.
 * **12** Privacy
   * **12.1** Privacy Page (/privacy)
+    * A user can see Privacy information about Almanac.
 * **13** Terms
   * **13.1** Terms Page (/terms)
+    * A user can see Terms information about Almanac.
 
 ### Controller:
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/controller.png)
