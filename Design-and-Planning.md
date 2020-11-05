@@ -314,7 +314,7 @@ Here are backend design details. We use the models which we describe above (in d
 ||/user/:id/change_background|X|X|Change background color of specific user|X|
 ||/user/:id/change_language|X|X|Change language of specific user|X|
 |Event|/event/upload|X|Upload new event|X|X|
-||/event/:id|Get specific event|X|Edit specific event|X|
+||/event/:id|Get specific event|X|Edit specific event|Delete specific event|
 ||/event/date|Get event list by date|X|X|X|
 ||/event/group|Get event list by group|X|X|Delete all events of specific group|
 ||/event/category|Get event list by category|X|X|X|
