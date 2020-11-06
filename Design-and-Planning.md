@@ -147,7 +147,7 @@ Here is frontend components, subcomponents, and services. The attributes and the
 11. EventDetail
 - onClickEditEvent(userId:number, eventId: number) : Redirect to EditEvent page.
 - onClickBringEvent(userId:number, eventId: number) : The selected event would be saved into PrivateCalendar. If the user already brought the event, this method will cancel it.
-- onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in. If the user already liked the event, 
+- onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in. If the user already liked the event, this method will cancel it.
 - onClickReportEvent(userId:number, eventId: number) : If the user thinks the event has the problem, the user can report the event to app’s managers. Bring up ReportEvent modal window.
 - onClickDeleteEvent(userId:number, eventId: number) : The event would be deleted. Redirect to previous page.
 - onClickBack() : Redirect to previous page.
@@ -174,8 +174,8 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickCreateGroup() : A new group is saved. Redirect to GroupDetail page corresponding to the new group.
  
 17. GroupDetail
-- onClickLikeGroup(userId:number, groupId: number) : The selected group would be an element of LikeGroupList of the user who is logged in.
-- onClickNoticeGroup(userId:number, groupId: number) : The selected group would be an element of NoticeGroupList of the user who is logged in.
+- onClickLikeGroup(userId:number, groupId: number) : The selected group would be an element of LikeGroupList of the user who is logged in. If the user already liked the group, this method will cancel it.
+- onClickNoticeGroup(userId:number, groupId: number) : The selected group would be an element of NoticeGroupList of the user who is logged in. If the user already noticed the group, this method will cancel it.
 - onClickJoinGroup(userId:number, groupId: number) : The logged in user sends a request to the group managers to be a member of the group.
 - onClickReportGroup(userId:number, groupId: number) : If the user thinks the group has a problem, the user can report the group to app’s managers. Bring up ReportGroup modal window.
 - onClickGroupSetting(userId:number, groupId: number) : Redirect to GroupSettingProfile page.
