@@ -146,10 +146,10 @@ Here is frontend components, subcomponents, and services. The attributes and the
  
 11. EventDetail
 - onClickEditEvent(userId:number, eventId: number) : Redirect to EditEvent page.
-- onClickBringEvent(userId:number, eventId: number) : The selected event would be saved into PrivateCalendar.
-- onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in.
-- onClickReportEvent(userId:number, eventId: number) : If user thinks the event has the problem, the user can report the event to app’s managers. Redirect to ReportEvent page. 
-- onClickDeleteEvent(userId:number, eventId: number) : The event would be deleted from the user’s event list. Redirect to Mycalendar page.
+- onClickBringEvent(userId:number, eventId: number) : The selected event would be saved into PrivateCalendar. If the user already brought the event, this method will cancel it.
+- onClickLikeEvent(userId:number, eventId: number) : The selected event would be an element of LikeEventList of the user who is logged in. If the user already liked the event, 
+- onClickReportEvent(userId:number, eventId: number) : If the user thinks the event has the problem, the user can report the event to app’s managers. Bring up ReportEvent modal window.
+- onClickDeleteEvent(userId:number, eventId: number) : The event would be deleted. Redirect to previous page.
 - onClickBack() : Redirect to previous page.
  
 12. CreateEvent
@@ -193,9 +193,13 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickConfirm() : Save the modified information.
 - onClickBack() : Redirect to GroupDetail page.
  
-21. About
-22. Privacy
-23. Terms
+21. GroupSettingDelete
+- onClickConfirm() : Delete the group if input is correct.
+- onClickBack() : Redirect to GroupDetail page.
+
+22. About
+23. Privacy
+24. Terms
  
  
 #### Subcomponents
@@ -248,6 +252,7 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickProfile() : Redirect to GroupSettingProfile page.
 - onClickMembers() : Redirect to GroupSettingMembers page.
 - onClickPrivacy() : Redirect to GroupSettingPrivacy page.
+- onClickDelete() : Redirect to GroupSettingDelete page.
  
 13. ReportEvent
 - onClickReportEvent() : The event title and content information are saved and sent to app’s manager. Then the modal would be quit.
