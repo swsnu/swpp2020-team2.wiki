@@ -177,7 +177,7 @@ Here is frontend components, subcomponents, and services. The attributes and the
 - onClickLikeGroup(userId:number, groupId: number) : The selected group would be an element of LikeGroupList of the user who is logged in.
 - onClickNoticeGroup(userId:number, groupId: number) : The selected group would be an element of NoticeGroupList of the user who is logged in.
 - onClickJoinGroup(userId:number, groupId: number) : The logged in user sends a request to the group managers to be a member of the group.
-- onClickReportGroup(userId:number, groupId: number) : If user thinks the group has a problem, the user can report the group to app’s managers. Redirect to ReportGroup page. 
+- onClickReportGroup(userId:number, groupId: number) : If the user thinks the group has a problem, the user can report the group to app’s managers. Bring up ReportGroup modal window.
 - onClickGroupSetting(userId:number, groupId: number) : Redirect to GroupSettingProfile page.
  
 18. GroupSettingProfile
