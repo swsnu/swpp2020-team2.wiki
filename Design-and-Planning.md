@@ -366,7 +366,7 @@ Here are backend design details. We use the models which we describe above (in d
 ||last_name|Text Field|
 ||password|Char Field(max_length = 30)|
 ||email|Text Field|
-|User_Preference|user|Foreign Key(User)|
+|UserPreference|user|Foreign Key(User)|
 ||university|Foreign Key(University)|
 ||department|Foreign Key(Department)|
 ||profile|Foreign Key(Image)|
