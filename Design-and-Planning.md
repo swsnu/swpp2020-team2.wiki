@@ -361,10 +361,10 @@ Here are backend design details. We use the models which we describe above (in d
 
 | **Model** | **Field name** | **Type** |
 | ---------- | ---------- | ---------- |
-|User|username|Char Field(max_length = 20)|
+|User|username|Char Field(max_length = 30)|
 ||first_name|Text Field|
 ||last_name|Text Field|
-||password|Char Field(max_length = 20)|
+||password|Char Field(max_length = 30)|
 ||email|Text Field|
 |User_Preference|user|Foreign Key(User)|
 ||university|Foreign Key(University)|
@@ -387,9 +387,9 @@ Here are backend design details. We use the models which we describe above (in d
 ||content|Text Field|
 ||image|ManyToMany Field(Image)|
 ||last_editor|Foreign Key(User)|
-|Category|name|Char Field(max_length = 20)|
-|Tag|name|Char Field(max_length = 20)|
-|Group|name|Char Field(max_length = 20)|
+|Category|name|Char Field(max_length = 30)|
+|Tag|name|Char Field(max_length = 30)|
+|Group|name|Char Field(max_length = 30)|
 ||member|ManyToMany Field(User)|
 ||admin|ManyToMany Field(User)|
 ||king|Foreign Field(User)|
@@ -402,8 +402,8 @@ Here are backend design details. We use the models which we describe above (in d
 |Group_Report|group|Foreign Key(Group)|
 ||reporter|Foreign Key(User)|
 ||content|Text Field|
-|Department|name|Char Field(max_length = 20)|
-|University|name|Char Field(max_length = 20)|
+|Department|name|Char Field(max_length = 30)|
+|University|name|Char Field(max_length = 30)|
 |Image|image|Image Field|
 |Background|background|Integer Field|
 |Language|language|Integer Field|
