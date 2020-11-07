@@ -374,27 +374,26 @@ Here are backend design details. We use the models which we describe above (in d
 ||language|Foreign Key(Language)|
 ||likes|ManyToMany Field(Event)|
 ||brings|ManyToMany Field(Event)|
+||likes_group|ManyToMany Field(Group)|
 ||gets_notification|ManyToMany Field(Group)|
 |Event|title|Char Field(max_length = 64)|
 ||category|Foreign Key(Category)|
+||tag|ManyToMany Field(Tag)|
 ||group|Foreign Key(Group)|
 ||place|Text Field|
 ||date|Date Field|
 ||begin_time|Time Field|
 ||end_time|Time Field|
 ||content|Text Field|
-||image|Foreign Key(Image)|
-||count_liked|Integer Field|
-||count_brought|Integer Field|
+||image|ManyToMany Field(Image)|
+||last_editor|Foreign Key(User)|
 |Category|name|Char Field(max_length = 20)|
 |Tag|name|Char Field(max_length = 20)|
 |Group|name|Char Field(max_length = 20)|
 ||member|ManyToMany Field(User)|
 ||admin|ManyToMany Field(User)|
-||king|ManyToMany Field(User)|
+||king|Foreign Field(User)|
 ||description|Text Field|
-||count_liked|Integer Field|
-||count_notification|Integer Field|
 ||profile|Foreign Key(Image)|
 ||privacy|Integer Field|
 |Event_Report|event|Foreign Key(Event)|
