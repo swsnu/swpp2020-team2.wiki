@@ -396,10 +396,10 @@ Here are backend design details. We use the models which we describe above (in d
 ||description|Text Field|
 ||profile|Foreign Key(Image)|
 ||privacy|Integer Field|
-|Event_Report|event|Foreign Key(Event)|
+|EventReport|event|Foreign Key(Event)|
 ||reporter|Foreign Key(User)|
 ||content|Text Field|
-|Group_Report|group|Foreign Key(Group)|
+|GroupReport|group|Foreign Key(Group)|
 ||reporter|Foreign Key(User)|
 ||content|Text Field|
 |Department|name|Char Field(max_length = 30)|
