@@ -309,18 +309,18 @@ Here are backend design details. We use the models which we describe above (in d
 ||/signup/activate/:uidb64/:token|X|X|Activate user account|X|
 ||/signin|X|Log in|X|X|
 ||/signout|Log out|X|X|X|
-||/user/:id|Get specific user|X|X|X|
-||/user/:id/like_event/:eventid|X|X|Like/Unlike specific event|X|
-||/user/:id/bring_event/:eventid|X|X|Bring/Unbring specific event|X|
-||/user/:id/like_group/:groupid|X|X|Like/Unlike specific group|X|
-||/user/:id/get_notification/:groupid|X|X|Get/Unget notification of specific group|X|
-||/user/:id/join/:groupid|X|X|Join/Unjoin specific group|X|
-||/user/:id/change_password|X|X|Change password of specific user|X|
-||/user/:id/change_profile|X|X|Change profile of specific user|X|
-||/user/:id/change_background|X|X|Change background color of specific user|X|
-||/user/:id/change_language|X|X|Change language of specific user|X|
+||/user/:user_id|Get specific user|X|X|X|
+||/user/:user_id/like_event/:event_id|X|X|Like/Unlike specific event|X|
+||/user/:user_id/bring_event/:event_id|X|X|Bring/Unbring specific event|X|
+||/user/:user_id/like_group/:group_id|X|X|Like/Unlike specific group|X|
+||/user/:user_id/get_notification/:group_id|X|X|Get/Unget notification of specific group|X|
+||/user/:user_id/join/:group_id|X|X|Join/Unjoin specific group|X|
+||/user/:user_id/change_password|X|X|Change password of specific user|X|
+||/user/:user_id/change_profile|X|X|Change profile of specific user|X|
+||/user/:user_id/change_background|X|X|Change background color of specific user|X|
+||/user/:user_id/change_language|X|X|Change language of specific user|X|
 |Event|/event/upload|X|Upload new event|X|X|
-||/event/:id|Get specific event|X|Edit specific event|Delete specific event|
+||/event/:event_id|Get specific event|X|Edit specific event|Delete specific event|
 ||/event/date|Get event list by date|X|X|X|
 ||/event/group|Get event list by group|X|X|Delete all events of specific group|
 ||/event/category|Get event list by category|X|X|X|
@@ -328,35 +328,35 @@ Here are backend design details. We use the models which we describe above (in d
 ||/event|Get list of all events|X|X|X|
 |Category|/category|X|Create new category|X|X|
 ||/category/name|Get specific category by name|X|X|X|
-||/category/:id|Get specific category|X|X|Delete specific category|
+||/category/:category_id|Get specific category|X|X|Delete specific category|
 |Tag|/tag|X|Create new tag|X|X|
 ||/tag/name|Get specific tag by name|X|X|X|
-||/tag:id|Get specific tag|X|X|Delete specific tag|
+||/tag/:tag_id|Get specific tag|X|X|Delete specific tag|
 |Department|/department|X|Create new department|X|X|
 ||/department/name|Get department by name|X|X|X|
-||/department/:id|Get specific department|X|X|Delete specific department|
+||/department/:department_id|Get specific department|X|X|Delete specific department|
 |University|/university|X|Create new university|X|X|
-||/university/:id|Get specific university|X|X|Delete specific university|
+||/university/:university_id|Get specific university|X|X|Delete specific university|
 ||/university/:name|Get university by name|X|X|X|
 |Image|/image|X|Create new image|X|X|
 ||/image/:id|Get specific image|X|X|Delete specific image|
 |Group|/group|Get list of all groups|X|X|X|
 ||/group/create|X|Create new group|X|X|
-||/group/:id|Get specific group|X|X|Delete specific group|
-||/group/:id/admin/:userid|X|X|Authorize/Deauthorize administrator|X|
-||/group/:id/king/:userid|X|X|Change king to specific user|X|
-||/group/:id/change_profile|X|X|Change profile image|X|
-||/group/:id/change_privacy|X|X|Change privacy|X|
+||/group/:group_id|Get specific group|X|X|Delete specific group|
+||/group/:group_id/admin/:user_id|X|X|Authorize/Deauthorize administrator|X|
+||/group/:group_id/king/:user_id|X|X|Change king to specific user|X|
+||/group/:group_id/change_profile|X|X|Change profile image|X|
+||/group/:group_id/change_privacy|X|X|Change privacy|X|
 |Event_report|/event_report|Get list of all event reports|Create new event report|X|X|
-||/event_report/:id|Get specific event report|X|X|Delete specific event report|
-||/event_report/event/:id|Get list of event reports by event|X|X|X|
+||/event_report/:event_report_id|Get specific event report|X|X|Delete specific event report|
+||/event_report/event/:event_report_id|Get list of event reports by event|X|X|X|
 |Group_report|/group_report|Get list of all group reports|Create new group report|X|X|
-||/group_report/:id|Get specific group report|X|X|Delete specific group report|
-||/group_report/group/:id|Get list of group reports by group|X|X|X|
+||/group_report/:group_report_id|Get specific group report|X|X|Delete specific group report|
+||/group_report/group/:group_report_id|Get list of group reports by group|X|X|X|
 |Background|/background|X|Create new background|X|X|
-||/background/:id|Get specific background|X|X|Delete specific background|
+||/background/:background_id|Get specific background|X|X|Delete specific background|
 |Language|/language|X|Create new language|X|X|
-||/language/:id|Get specific language|X|X|Delete specific language|
+||/language/:language_id|Get specific language|X|X|Delete specific language|
 
 ### Model
 
