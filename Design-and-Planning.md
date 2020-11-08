@@ -404,6 +404,7 @@ Here are backend design details. We use the models which we describe above (in d
 ||content|Text Field|
 |Department|name|Char Field(max_length = 30)|
 |University|name|Char Field(max_length = 30)|
+||domain|Char Field(max_length = 30)|
 |Image|image|Image Field|
 |Background|background|Integer Field|
 |Language|language|Integer Field|
