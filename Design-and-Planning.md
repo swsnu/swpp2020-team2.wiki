@@ -306,6 +306,7 @@ Here are backend design details. We use the models which we describe above (in d
 | **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 |User|/signup|X|Create new user|X|X|
+||/signup/activate/:uidb64/token|X|X|Activate user account|X|
 ||/signin|X|Log in|X|X|
 ||/signout|Log out|X|X|X|
 ||/user/:id|Get specific user|X|X|X|
