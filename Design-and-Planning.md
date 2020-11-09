@@ -334,10 +334,10 @@ All APIs should contain "/api" in front.
 |Tag|/tag|X|Create new tag|X|X|
 ||/tag/name|Get specific tag by name|X|X|X|
 ||/tag/:tag_id|Get specific tag|X|X|Delete specific tag|
-|Department|/department|X|Create new department|X|X|
+|Department|/department|Get all departments|Create new department|X|X|
 ||/department/name|Get department by name|X|X|X|
 ||/department/:department_id|Get specific department|X|X|Delete specific department|
-|University|/university|X|Create new university|X|X|
+|University|/university|Get all universities|Create new university|X|X|
 ||/university/:university_id|Get specific university|X|X|Delete specific university|
 ||/university/:name|Get university by name|X|X|X|
 |Image|/image|X|Create new image|X|X|
