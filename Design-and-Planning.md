@@ -303,6 +303,8 @@ Here are the relations between services and components.
 Here are backend design details. We use the models which we describe above (in design details).    
 ### API
 
+All APIs should contain "/api" in front.
+
 | **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 |User|/signup|X|Create new user|X|X|
