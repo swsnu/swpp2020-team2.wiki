@@ -308,7 +308,7 @@ All APIs should contain "/api" in front.
 | **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 |User|/signup|X|Create new user|X|X|
-||/signup/activate/:uidb64/:token|X|X|Activate user account|X|
+||/signup/activate/:uidb64/:token|Activate user account|X|X|X|
 ||/signin|X|Log in|X|X|
 ||/signout|Log out|X|X|X|
 ||/user/:user_id|Get specific user|X|X|X|
