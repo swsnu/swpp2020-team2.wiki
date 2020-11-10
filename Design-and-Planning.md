@@ -410,8 +410,8 @@ All APIs should contain "/api" in front.
 |University|name|Char Field(max_length = 30)|
 ||domain|Char Field(max_length = 30)|
 |Image|image|Image Field|
-|Background|background|Integer Field|
-|Language|language|Integer Field|
+|Background|background_num|Integer Field|
+|Language|language_num|Integer Field|
 
 
 
