@@ -335,11 +335,11 @@ All APIs should contain "/api" in front.
 ||/tag/name|Get specific tag by name|X|X|X|
 ||/tag/:tag_id|Get specific tag|X|X|Delete specific tag|
 |Department|/department|Get all departments|Create new department|X|X|
-||/department/name|Get department by name|X|X|X|
+||/department/name/:name|Get department by name|X|X|X|
 ||/department/:department_id|Get specific department|X|X|Delete specific department|
 |University|/university|Get all universities|Create new university|X|X|
 ||/university/:university_id|Get specific university|X|X|Delete specific university|
-||/university/:name|Get university by name|X|X|X|
+||/university/name/:name|Get university by name|X|X|X|
 |Image|/image|X|Create new image|X|X|
 ||/image/:id|Get specific image|X|X|Delete specific image|
 |Group|/group|Get list of all groups|X|X|X|
