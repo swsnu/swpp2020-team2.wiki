@@ -311,6 +311,7 @@ All APIs should contain "/api" in front.
 ||/signup/activate/:uidb64/:token|Activate user account|X|X|X|
 ||/signin|X|Log in|X|X|
 ||/signout|Log out|X|X|X|
+||/user/signin|Get logged in user|X|X|X|
 ||/user/:user_id|Get specific user|X|X|X|
 ||/user/:user_id/like_event/:event_id|X|X|Like/Unlike specific event|X|
 ||/user/:user_id/bring_event/:event_id|X|X|Bring/Unbring specific event|X|
