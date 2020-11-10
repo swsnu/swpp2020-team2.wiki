@@ -356,9 +356,9 @@ All APIs should contain "/api" in front.
 |Group_report|/group_report|Get list of all group reports|Create new group report|X|X|
 ||/group_report/:group_report_id|Get specific group report|X|X|Delete specific group report|
 ||/group_report/group/:group_report_id|Get list of group reports by group|X|X|X|
-|Background|/background|X|Create new background|X|X|
+|Background|/background|Get list of all backgrounds|Create new background|X|X|
 ||/background/:background_id|Get specific background|X|X|Delete specific background|
-|Language|/language|X|Create new language|X|X|
+|Language|/language|Get list of all languages|Create new language|X|X|
 ||/language/:language_id|Get specific language|X|X|Delete specific language|
 
 ### Model
