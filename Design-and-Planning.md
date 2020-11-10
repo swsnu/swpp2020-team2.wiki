@@ -341,8 +341,8 @@ All APIs should contain "/api" in front.
 |University|/university|Get all universities|Create new university|X|X|
 ||/university/:university_id|Get specific university|X|X|Delete specific university|
 ||/university/name/:name|Get university by name|X|X|X|
-|Image|/image|X|Create new image|X|X|
-||/image/:id|Get specific image|X|X|Delete specific image|
+|Image|/image|Get all images|Create new image|X|X|
+||/image/:image_id|Get specific image|X|X|Delete specific image|
 |Group|/group|Get list of all groups|X|X|X|
 ||/group/create|X|Create new group|X|X|
 ||/group/:group_id|Get specific group|X|X|Delete specific group|
