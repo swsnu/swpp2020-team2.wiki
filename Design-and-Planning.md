@@ -330,10 +330,10 @@ All APIs should contain "/api" in front.
 ||/event/tag|Get event list by tag|X|X|X|
 ||/event|Get list of all events|X|X|X|
 |Category|/category|X|Create new category|X|X|
-||/category/name|Get specific category by name|X|X|X|
+||/category/name/:name|Get specific category by name|X|X|X|
 ||/category/:category_id|Get specific category|X|X|Delete specific category|
 |Tag|/tag|X|Create new tag|X|X|
-||/tag/name|Get specific tag by name|X|X|X|
+||/tag/name/:name|Get specific tag by name|X|X|X|
 ||/tag/:tag_id|Get specific tag|X|X|Delete specific tag|
 |Department|/department|Get all departments|Create new department|X|X|
 ||/department/name/:name|Get department by name|X|X|X|
