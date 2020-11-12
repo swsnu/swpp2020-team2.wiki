@@ -322,13 +322,6 @@ All APIs should contain "/api" in front.
 ||/user/:user_id/change_profile|X|X|Change profile of specific user|X|
 ||/user/:user_id/change_background|X|X|Change background color of specific user|X|
 ||/user/:user_id/change_language|X|X|Change language of specific user|X|
-|Event|/event/create|X|Create new event|X|X|
-||/event/:event_id|Get specific event|X|Edit specific event|Delete specific event|
-||/event/date|Get event list by date|X|X|X|
-||/event/group|Get event list by group|X|X|Delete all events of specific group|
-||/event/category|Get event list by category|X|X|X|
-||/event/tag|Get event list by tag|X|X|X|
-||/event|Get list of all events|X|X|X|
 |Category|/category|Get all categories|Create new category|X|X|
 ||/category/name/:name|Get specific category by name|X|X|X|
 ||/category/:category_id|Get specific category|X|X|Delete specific category|
@@ -341,8 +334,15 @@ All APIs should contain "/api" in front.
 |University|/university|Get all universities|Create new university|X|X|
 ||/university/:university_id|Get specific university|X|X|Delete specific university|
 ||/university/name/:name|Get university by name|X|X|X|
+|Background|/background|Get list of all backgrounds|Create new background|X|X|
+||/background/:background_id|Get specific background|X|X|Delete specific background|
+|Language|/language|Get list of all languages|Create new language|X|X|
+||/language/:language_id|Get specific language|X|X|Delete specific language|
 |Image|/image|Get all images|Create new image|X|X|
 ||/image/:image_id|Get specific image|X|X|Delete specific image|
+|Event|/event/create|X|Create new event|X|X|
+||/event/:event_id|Get specific event|X|Edit specific event|Delete specific event|
+||/event|Get list of all events|X|X|X|
 |Group|/group|Get list of all groups|X|X|X|
 ||/group/create|X|Create new group|X|X|
 ||/group/:group_id|Get specific group|X|X|Delete specific group|
@@ -357,10 +357,6 @@ All APIs should contain "/api" in front.
 |Group_report|/group_report|Get list of all group reports|Create new group report|X|X|
 ||/group_report/:group_report_id|Get specific group report|X|X|Delete specific group report|
 ||/group_report/group/:group_report_id|Get list of group reports by group|X|X|X|
-|Background|/background|Get list of all backgrounds|Create new background|X|X|
-||/background/:background_id|Get specific background|X|X|Delete specific background|
-|Language|/language|Get list of all languages|Create new language|X|X|
-||/language/:language_id|Get specific language|X|X|Delete specific language|
 
 ### Model
 
