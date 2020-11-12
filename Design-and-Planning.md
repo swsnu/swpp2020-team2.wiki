@@ -346,6 +346,7 @@ All APIs should contain "/api" in front.
 |Group|/group|Get list of all groups|X|X|X|
 ||/group/create|X|Create new group|X|X|
 ||/group/:group_id|Get specific group|X|X|Delete specific group|
+||/group/:group_id/member/:user_id|X|X|Add or expel member|X|
 ||/group/:group_id/admin/:user_id|X|X|Authorize/Deauthorize administrator|X|
 ||/group/:group_id/king/:user_id|X|X|Change king to specific user|X|
 ||/group/:group_id/change_profile|X|X|Change profile image|X|
