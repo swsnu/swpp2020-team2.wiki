@@ -322,7 +322,7 @@ All APIs should contain "/api" in front.
 ||/user/:user_id/change_profile|X|X|Change profile of specific user|X|
 ||/user/:user_id/change_background|X|X|Change background color of specific user|X|
 ||/user/:user_id/change_language|X|X|Change language of specific user|X|
-|Event|/event/upload|X|Upload new event|X|X|
+|Event|/event/create|X|Create new event|X|X|
 ||/event/:event_id|Get specific event|X|Edit specific event|Delete specific event|
 ||/event/date|Get event list by date|X|X|X|
 ||/event/group|Get event list by group|X|X|Delete all events of specific group|
