@@ -317,7 +317,6 @@ All APIs should contain "/api" in front.
 ||/user/:user_id/bring_event/:event_id|X|X|Bring/Unbring specific event|X|
 ||/user/:user_id/like_group/:group_id|X|X|Like/Unlike specific group|X|
 ||/user/:user_id/get_notification/:group_id|X|X|Get/Unget notification of specific group|X|
-||/user/:user_id/join/:group_id|X|X|Join/Unjoin specific group|X|
 ||/user/:user_id/change_password|X|X|Change password of specific user|X|
 ||/user/:user_id/change_profile|X|X|Change profile of specific user|X|
 ||/user/:user_id/change_background|X|X|Change background color of specific user|X|
