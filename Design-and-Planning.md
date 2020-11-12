@@ -317,20 +317,20 @@ All APIs should contain "/api" in front.
 ||/user/:user_id/bring_event/:event_id|X|X|Bring/Unbring specific event|X|
 ||/user/:user_id/like_group/:group_id|X|X|Like/Unlike specific group|X|
 ||/user/:user_id/get_notification/:group_id|X|X|Get/Unget notification of specific group|X|
-||/user/:user_id/join_request/:group_id|X|X|Send join request to specific group|X|
+||/user/:user_id/join_request/:group_id|X|X|Add/Delete join request to specific group|X|
 ||/user/:user_id/change_password|X|X|Change password of specific user|X|
 ||/user/:user_id/change_profile|X|X|Change profile of specific user|X|
 ||/user/:user_id/change_background|X|X|Change background color of specific user|X|
 ||/user/:user_id/change_language|X|X|Change language of specific user|X|
 |Category|/category|Get all categories|Create new category|X|X|
-||/category/name/:name|Get specific category by name|X|X|X|
 ||/category/:category_id|Get specific category|X|X|Delete specific category|
+||/category/name/:name|Get specific category by name|X|X|X|
 |Tag|/tag|Get all tags|Create new tag|X|X|
-||/tag/name/:name|Get specific tag by name|X|X|X|
 ||/tag/:tag_id|Get specific tag|X|X|Delete specific tag|
+||/tag/name/:name|Get specific tag by name|X|X|X|
 |Department|/department|Get all departments|Create new department|X|X|
-||/department/name/:name|Get department by name|X|X|X|
 ||/department/:department_id|Get specific department|X|X|Delete specific department|
+||/department/name/:name|Get department by name|X|X|X|
 |University|/university|Get all universities|Create new university|X|X|
 ||/university/:university_id|Get specific university|X|X|Delete specific university|
 ||/university/name/:name|Get university by name|X|X|X|
@@ -340,9 +340,9 @@ All APIs should contain "/api" in front.
 ||/language/:language_id|Get specific language|X|X|Delete specific language|
 |Image|/image|Get all images|Create new image|X|X|
 ||/image/:image_id|Get specific image|X|X|Delete specific image|
-|Event|/event/create|X|Create new event|X|X|
+|Event|/event|Get list of all events|X|X|X|
+||/event/create|X|Create new event|X|X|
 ||/event/:event_id|Get specific event|X|Edit specific event|Delete specific event|
-||/event|Get list of all events|X|X|X|
 |Group|/group|Get list of all groups|X|X|X|
 ||/group/create|X|Create new group|X|X|
 ||/group/:group_id|Get specific group|X|X|Delete specific group|
