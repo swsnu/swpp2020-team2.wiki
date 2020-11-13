@@ -6,6 +6,7 @@ Design and Planning Document
 ## Document Revision History
 
 > Rev. 1.0 2020-10-31 - initial version
+
 > Rev. 1.1 2020-11-14 - sprint 3 version
 
 ## System Architecture
