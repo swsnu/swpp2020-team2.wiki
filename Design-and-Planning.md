@@ -1,7 +1,7 @@
 # Almanac
 Design and Planning Document
 
-2020/10/27 version 1.0
+2020/11/14 version 1.1
 
 ## Document Revision History
 
