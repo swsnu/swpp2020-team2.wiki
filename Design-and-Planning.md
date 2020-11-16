@@ -355,10 +355,10 @@ All APIs should contain "/api" in front.
 ||/group/:group_id/change_privacy|X|X|Change privacy|X|
 |Event_report|/event_report|Get list of all event reports|Create new event report|X|X|
 ||/event_report/:event_report_id|Get specific event report|X|X|Delete specific event report|
-||/event_report/event/:event_report_id|Get list of event reports by event|X|X|X|
+||/event_report/event/:event_id|Get list of event reports by event|X|X|X|
 |Group_report|/group_report|Get list of all group reports|Create new group report|X|X|
 ||/group_report/:group_report_id|Get specific group report|X|X|Delete specific group report|
-||/group_report/group/:group_report_id|Get list of group reports by group|X|X|X|
+||/group_report/group/:group_id|Get list of group reports by group|X|X|X|
 
 ### Model
 
