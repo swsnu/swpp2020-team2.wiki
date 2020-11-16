@@ -377,6 +377,7 @@ All APIs should contain "/api" in front.
 ||language|Foreign Key(Language)|
 ||likes|ManyToMany Field(Event)|
 ||brings|ManyToMany Field(Event)|
+||join_requests|ManyToMany Field(Group)|
 ||likes_group|ManyToMany Field(Group)|
 ||gets_notification|ManyToMany Field(Group)|
 |Event|title|Char Field(max_length = 64)|
