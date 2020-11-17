@@ -314,7 +314,9 @@ All APIs should contain "/api" in front.
 ||/signin|X|Log in|X|X|
 ||/signout|Log out|X|X|X|
 ||/user/signin|Get logged in user|X|X|X|
+||/user/signin/full|Get full info about logged in user|X|X|X|
 ||/user/:user_id|Get specific user|X|X|X|
+||/user/:user_id/full|Get full info about specific user|X|X|X|
 ||/user/:user_id/like_event/:event_id|X|X|Like/Unlike specific event|X|
 ||/user/:user_id/bring_event/:event_id|X|X|Bring/Unbring specific event|X|
 ||/user/:user_id/like_group/:group_id|X|X|Like/Unlike specific group|X|
@@ -343,6 +345,7 @@ All APIs should contain "/api" in front.
 |Image|/image|Get all images|Create new image|X|X|
 ||/image/:image_id|Get specific image|X|X|Delete specific image|
 |Event|/event|Get list of all events|X|X|X|
+||/event/filtered|Get list of events filtered by requests|X|X|X|
 ||/event/create|X|Create new event|X|X|
 ||/event/:event_id|Get specific event|X|Edit specific event|Delete specific event|
 |Group|/group|Get list of all groups|X|X|X|
