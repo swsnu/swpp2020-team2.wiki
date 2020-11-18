@@ -345,12 +345,16 @@ All APIs should contain "/api" in front.
 |Image|/image|Get all images|Create new image|X|X|
 ||/image/:image_id|Get specific image|X|X|Delete specific image|
 |Event|/event|Get list of all events|X|X|X|
+||/event/simple|Get list of simple info of all events|X|X|X|
 ||/event/filtered|Get list of events filtered by requests|X|X|X|
 ||/event/create|X|Create new event|X|X|
 ||/event/:event_id|Get specific event|X|Edit specific event|Delete specific event|
+||/event/:event_id/full|Get full info about specific event|X|X|X|
 |Group|/group|Get list of all groups|X|X|X|
+||/group/simple|Get list of simple info of all groups|X|X|X|
 ||/group/create|X|Create new group|X|X|
 ||/group/:group_id|Get specific group|X|X|Delete specific group|
+||/group/:group_id/full|Get full info about specific group|X|X|X|
 ||/group/:group_id/member/:user_id|X|X|Add or expel member|X|
 ||/group/:group_id/admin/:user_id|X|X|Authorize/Deauthorize administrator|X|
 ||/group/:group_id/king/:user_id|X|X|Change king to specific user|X|
