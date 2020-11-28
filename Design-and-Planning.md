@@ -9,6 +9,8 @@ Design and Planning Document
 
 > Rev. 1.1 2020-11-14 - sprint 3 version
 
+> Rev. 1.2 2020-11-28 - sprint 4 version
+
 ## System Architecture
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide2.JPG)
 Almanac uses **React** as frontend, **Django** as backend, and **MySQL** as database. **nginx** and **gUnicorn** are used as a web server and a web server gateway interface, respectively. Almanac uses **SendGrid** to send emails to users who wants to sign up or change passwords.
