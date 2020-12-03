@@ -11,7 +11,7 @@ Design and Planning Document
 
 > Rev. 1.2 2020-11-28 - sprint 4 version
 
-> Rev. 1.2 2020-12-11 - sprint 5 version
+> Rev. 1.3 2020-12-11 - sprint 5 version
 
 ## System Architecture
 ![Design Details](https://github.com/swsnu/swpp2020-team2/blob/master/doc/images/Slide2.JPG)
