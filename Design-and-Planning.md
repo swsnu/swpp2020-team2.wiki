@@ -388,6 +388,12 @@ All APIs should contain "/api" in front.
 ||/tag/name/:name|Get specific tag by name|X|X|X|
 ||Input Json|No Json||||
 ||Output Json|{id: 1, name: 'waffle'}||||
+||/tag/recommend|X|Get recommendation about tags|X|X|
+||Input Json||{content: 'Welcome to our event.'}|||
+||Output Json||list of {id: 1}|||
+
+| **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
+| ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 |Department|/department|Get all departments|Create new department|X|X|
 ||Input Json|No Json|{name: 'Computer Science Engineering'}|||
 ||Output Json|list of {id: 1, name: 'Computer Science Engineering'}|{id: 1, name: 'Computer Science Engineering'}|||
@@ -429,7 +435,7 @@ All APIs should contain "/api" in front.
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 |Event|/event|Get list of all events|X|X|X|
 ||Input Json|No Json||||
-||Output Json|list of {id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content'}||||
+||Output Json|list of {id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content', likes: [1], brings: [1]}||||
 ||/event/simple|Get list of simple info of all events|X|X|X|
 ||Input Json|No Json||||
 ||Output Json|list of {id: 1, title: 'Event Title', date: '2020-11-05', category: 1, group: 1, begin_time: '14:20:00', end_time: '16:40:00'}||||
@@ -438,13 +444,16 @@ All APIs should contain "/api" in front.
 ||Output Json||list of {id: 1, title: 'Event Title', date: '2020-11-05', category: 1, group: 1, begin_time: '14:20:00', end_time: '16:40:00'}|||
 ||/event/create|X|Create new event|X|X|
 ||Input Json||{title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content'}|||
-||Output Json||{id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content'}|||
+||Output Json||{id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content', likes: [], brings: []}|||
 ||/event/:event_id/full|Get specific event|X|Edit specific event|Delete specific event|
 ||Input Json|No Json||{title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content'}|No Json|
-||Output Json|{id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content'}||{id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content'}|No Json|
+||Output Json|{id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content', likes: [1], brings: [1]}||{id: 1, title: 'Event Title', place: 'Event Place', date: '2020-11-05', category: 1, tag: [1, 2], group: 1, begin_time: '14:20:00', end_time: '16:40:00', last_editor: 1, image: [], content: 'Event Content', likes: [1], brings: [1]}|No Json|
 ||/event/:event_id|Get simplified info about specific event|X|X|X|
 ||Input Json|No Json||||
 ||Output Json|{id: 1, title: 'Event Title', date: '2020-11-05', category: 1, group: 1, begin_time: '14:20:00', end_time: '16:40:00'}||||
+||/event/recommend|X|Get recommendation about events|X|X|
+||Input Json||{num: 1}|||
+||Output Json||list of {id: 1}|||
 
 | **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE** | 
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
@@ -454,6 +463,9 @@ All APIs should contain "/api" in front.
 ||/group/simple|Get list of simple info of all groups|X|X|X|
 ||Input Json|No Json||||
 ||Output Json|list of {id: 1, name: 'Group Name', king: 1, description: 'Group Description', privacy: 1}||||
+||/group/filtered|X|Get list of groups filtered by requests|X|X|
+||Input Json||{filter_options: {including: ['Waffle'], group: ['like', 'my']}, sort_options: ['likes'], count_options: {from: 20, num: 10}}|||
+||Output Json||list of {id: 1, name: 'Group Name', king: 1, description: 'Group Description', privacy: 1}|||
 ||/group/create|X|Create new group|X|X|
 ||Input Json||{name: 'Group Name', king: 1, description: 'Group Description'}|||
 ||Output Json||{id: 1, name: 'Group Name', king: 1, description: 'Group Description', privacy: 1}|||
